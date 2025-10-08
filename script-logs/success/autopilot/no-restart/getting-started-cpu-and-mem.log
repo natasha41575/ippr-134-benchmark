@@ -1,0 +1,663 @@
+increasing mem 2Gi -> 3Gi and cpu 1000m -> 1150m
+pod/getting-started patched
+waiting for resize to succeed
+Waiting for container 'getting-started' in pod 'getting-started' to have mem request of '3Gi' and cpu request of '1150m'...
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:36 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:36 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi' and cpu request of '1150m'.
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:36 PM UTC 2025
+SUCCESS: Container resources are updated.
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   3Gi
+Expected CPU: 1150m
+Actual CPU:   1150m
+---------------------------------------------------------
+Watch finished for getting-started.
+upscale resize succeeded after 543 ms
+decreasing mem 3Gi -> 2Gi and cpu 1150m -> 1000m
+pod/getting-started patched
+waiting for resize to succeed
+Waiting for container 'getting-started' in pod 'getting-started' to have mem request of '2Gi' and cpu request of '1'...
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:36 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:36 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:37 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:37 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:37 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:37 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:37 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:37 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:38 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:38 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi' and cpu request of '1'.
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:38 PM UTC 2025
+SUCCESS: Container resources are updated.
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   2Gi
+Expected CPU: 1
+Actual CPU:   1
+---------------------------------------------------------
+Watch finished for getting-started.
+downscale resize succeeded after 1883 ms
+increasing mem 2Gi -> 3Gi and cpu 1000m -> 1150m
+pod/getting-started patched
+waiting for resize to succeed
+Waiting for container 'getting-started' in pod 'getting-started' to have mem request of '3Gi' and cpu request of '1150m'...
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:38 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:38 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:39 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:39 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:39 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:39 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:39 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:39 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:40 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi' and cpu request of '1150m'.
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:40 PM UTC 2025
+SUCCESS: Container resources are updated.
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   3Gi
+Expected CPU: 1150m
+Actual CPU:   1150m
+---------------------------------------------------------
+Watch finished for getting-started.
+upscale resize succeeded after 1710 ms
+decreasing mem 3Gi -> 2Gi and cpu 1150m -> 1000m
+pod/getting-started patched
+waiting for resize to succeed
+Waiting for container 'getting-started' in pod 'getting-started' to have mem request of '2Gi' and cpu request of '1'...
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:40 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:40 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:40 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:41 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:41 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:41 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:41 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:41 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:41 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:42 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:42 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi' and cpu request of '1'.
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:42 PM UTC 2025
+SUCCESS: Container resources are updated.
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   2Gi
+Expected CPU: 1
+Actual CPU:   1
+---------------------------------------------------------
+Watch finished for getting-started.
+downscale resize succeeded after 2039 ms
+increasing mem 2Gi -> 3Gi and cpu 1000m -> 1150m
+pod/getting-started patched
+waiting for resize to succeed
+Waiting for container 'getting-started' in pod 'getting-started' to have mem request of '3Gi' and cpu request of '1150m'...
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:42 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:42 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:43 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:43 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:43 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:43 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:43 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:44 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:44 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   2Gi (Waiting...)
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '3Gi' and cpu request of '1150m'.
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:44 PM UTC 2025
+SUCCESS: Container resources are updated.
+Pod: getting-started
+Container: getting-started
+Expected mem: 3Gi
+Actual mem:   3Gi
+Expected CPU: 1150m
+Actual CPU:   1150m
+---------------------------------------------------------
+Watch finished for getting-started.
+upscale resize succeeded after 1842 ms
+decreasing mem 3Gi -> 2Gi and cpu 1150m -> 1000m
+pod/getting-started patched
+waiting for resize to succeed
+Waiting for container 'getting-started' in pod 'getting-started' to have mem request of '2Gi' and cpu request of '1'...
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:44 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:44 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:45 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:45 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:45 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:45 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:45 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:45 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:46 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:46 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   3Gi (Waiting...)
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have mem request of '2Gi' and cpu request of '1'.
+---------------------------------------------------------
+Current Time: Wed Oct  8 08:11:46 PM UTC 2025
+SUCCESS: Container resources are updated.
+Pod: getting-started
+Container: getting-started
+Expected mem: 2Gi
+Actual mem:   2Gi
+Expected CPU: 1
+Actual CPU:   1
+---------------------------------------------------------
+Watch finished for getting-started.
+downscale resize succeeded after 1854 ms

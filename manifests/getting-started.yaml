@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: getting-started
+  labels:
+    app: getting-started
+spec:
+  containers:
+    - name: getting-started
+      image: docker/getting-started
+      resources:
+        limits:
+          memory: "2Gi"
+          cpu: "1000m"
+        requests:
+          memory: "2Gi"
+          cpu: "1000m"
