@@ -1,0 +1,578 @@
+pod/getting-started created
+increasing CPU 1000m -> 1150m
+pod/getting-started patched
+waiting for resize to succeed
+Waiting for container 'getting-started' in pod 'getting-started' to have CPU request of ''...
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:31 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:31 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:31 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:31 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:31 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:31 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:32 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:32 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:32 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:32 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:32 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:33 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:33 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:33 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:33 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:33 PM UTC 2025
+SUCCESS: Container resources are updated.
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1150m
+Container ready: true
+---------------------------------------------------------
+Watch finished for getting-started.
+upscale resize succeeded after 2859 ms
+pod "getting-started" deleted
+pod/getting-started created
+decreasing CPU 1150m -> 1000m
+pod/getting-started patched
+waiting for resize to succeed
+Waiting for container 'getting-started' in pod 'getting-started' to have CPU request of ''...
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:38 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:38 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:38 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:38 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:38 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:38 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:39 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:39 PM UTC 2025
+SUCCESS: Container resources are updated.
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1
+Container ready: true
+---------------------------------------------------------
+Watch finished for getting-started.
+downscale resize succeeded after 1428 ms
+pod "getting-started" deleted
+pod/getting-started created
+increasing CPU 1000m -> 1150m
+pod/getting-started patched
+waiting for resize to succeed
+Waiting for container 'getting-started' in pod 'getting-started' to have CPU request of ''...
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:45 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:45 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:45 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:46 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:46 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:46 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:46 PM UTC 2025
+SUCCESS: Container resources are updated.
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1150m
+Container ready: true
+---------------------------------------------------------
+Watch finished for getting-started.
+upscale resize succeeded after 1235 ms
+pod "getting-started" deleted
+pod/getting-started created
+decreasing CPU 1150m -> 1000m
+pod/getting-started patched
+waiting for resize to succeed
+Waiting for container 'getting-started' in pod 'getting-started' to have CPU request of ''...
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:51 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:51 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:51 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:51 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:51 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:52 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:52 PM UTC 2025
+SUCCESS: Container resources are updated.
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1
+Container ready: true
+---------------------------------------------------------
+Watch finished for getting-started.
+downscale resize succeeded after 1339 ms
+pod "getting-started" deleted
+pod/getting-started created
+increasing CPU 1000m -> 1150m
+pod/getting-started patched
+waiting for resize to succeed
+Waiting for container 'getting-started' in pod 'getting-started' to have CPU request of ''...
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:58 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:58 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:58 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:59 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:59 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:59 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:59 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1 (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1150m'.
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:23:59 PM UTC 2025
+SUCCESS: Container resources are updated.
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1150m
+Actual CPU:   1150m
+Container ready: true
+---------------------------------------------------------
+Watch finished for getting-started.
+upscale resize succeeded after 1331 ms
+pod "getting-started" deleted
+pod/getting-started created
+decreasing CPU 1150m -> 1000m
+pod/getting-started patched
+waiting for resize to succeed
+Waiting for container 'getting-started' in pod 'getting-started' to have CPU request of ''...
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:24:05 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:24:05 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:24:05 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:24:05 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:24:05 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+Press [Ctrl+C] to stop...
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:24:06 PM UTC 2025
+STATUS: Waiting for resource update...
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1150m (Waiting...)
+Container ready: true (Waiting...)
+Watching pod 'getting-started' for container 'getting-started' to have CPU request of '1'.
+---------------------------------------------------------
+Current Time: Wed Oct  8 09:24:06 PM UTC 2025
+SUCCESS: Container resources are updated.
+Pod: getting-started
+Container: getting-started
+Expected CPU: 1
+Actual CPU:   1
+Container ready: true
+---------------------------------------------------------
+Watch finished for getting-started.
+downscale resize succeeded after 1644 ms
+pod "getting-started" deleted

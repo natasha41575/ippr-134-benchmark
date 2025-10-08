@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: getting-started
+  labels:
+    app: getting-started
+spec:
+  containers:
+    - name: getting-started
+      image: docker/getting-started
+      resizePolicy:
+      - resourceName: "cpu"
+        restartPolicy: "RestartContainer"
+      - resourceName: "memory"
+        restartPolicy: "RestartContainer"
+      resources:
+        limits:
+          memory: "3Gi"
+          cpu: "1150m"
+        requests:
+          memory: "3Gi"
+          cpu: "1150m"
