@@ -42,30 +42,97 @@ wait_for_resize_to_finish() {
     echo "Watch finished for $POD_NAME."
 }
 
+wait_for_resize_to_be_deferred() {
+    local local_expected_cpu=$1
+    echo "Waiting for container '$CONTAINER_NAME' in pod '$POD_NAME' to have CPU request of '$expected_cpu'..."
+     
+    while true; do
+        pod_status=$(kubectl get pod "$POD_NAME" --output=json)
+        if echo "$pod_status" | grep -q "Deferred"; then
+            echo "Watching pod '$POD_NAME' for container '$CONTAINER_NAME' to have resizeStatus of 'Deferred'."
+            echo "---------------------------------------------------------"
+            echo "Current Time: $(date)"
+            echo "SUCCESS: Status is deferred."
+            echo "Pod: $POD_NAME"
+            echo "Pod status: $pod_status"
+            break 
+        else
+            echo "Watching pod '$POD_NAME' for container '$CONTAINER_NAME' to have resizeStatus of 'Deferred'."
+            echo "---------------------------------------------------------"
+            echo "Current Time: $(date)"
+            echo "Waiting for resize status to be deferred..."
+            echo "Pod: $POD_NAME"
+            echo "Pod status: $pod_status"
+        fi
+    done
+    
+    echo "Watch finished for $POD_NAME."
+}
+
 for i in {1..3} 
 do
 
-    echo "increasing mem 2Gi -> 3Gi and cpu 1000m -> 1150m"
-    kubectl patch pod "$POD_NAME" \
-    -p '{"spec":{"containers":[{"name":"'"$CONTAINER_NAME"'","resources":{"requests":{"memory":"3Gi", "cpu":"1150m"},"limits":{"memory":"3Gi", "cpu":"1150m"}}}]}}' --subresource=resize
+    kubectl apply -f manifests/ballast-pods.yaml
+    kubectl apply -f manifests/spring-petclinic-rest.yaml
+    sleep 2
 
-    echo "waiting for resize to succeed"
+    echo "increasing mem 2Gi -> 5Gi and cpu 1000m -> 2"
+    kubectl patch pod "$POD_NAME" \
+    -p '{"spec":{"containers":[{"name":"'"$CONTAINER_NAME"'","resources":{"requests":{"memory":"5Gi", "cpu":"2"},"limits":{"memory":"5Gi", "cpu":"2"}}}]}}' --subresource=resize
+
+    echo "waiting for resize to be deferred"
     start_ns=$(date +%s%N)
-    wait_for_resize_to_finish "3Gi" "1150m"
+    wait_for_resize_to_be_deferred
     end_ns=$(date +%s%N)
     duration_ns=$((end_ns - start_ns))
     duration_ms=$((duration_ns / 1000000))
-    echo "upscale resize succeeded after $duration_ms ms"
+    echo "[time to deferred] after $duration_ms ms"
 
-    echo "decreasing mem 3Gi -> 2Gi and cpu 1150m -> 1000m"
-    kubectl patch pod "$POD_NAME" \
-    -p '{"spec":{"containers":[{"name":"'"$CONTAINER_NAME"'","resources":{"requests":{"memory":"2Gi", "cpu":"1000m"},"limits":{"memory":"2Gi", "cpu":"1000m"}}}]}}' --subresource=resize
+    echo "deleting pod to make room for resize"
+    kubectl delete -f manifests/ballast-pods.yaml
 
     echo "waiting for resize to succeed"
     start_ns=$(date +%s%N)
-    wait_for_resize_to_finish "2Gi" "1"  
+    wait_for_resize_to_finish "5Gi" "2"
     end_ns=$(date +%s%N)
     duration_ns=$((end_ns - start_ns))
     duration_ms=$((duration_ns / 1000000))
-    echo "downscale resize succeeded after $duration_ms ms"
+    echo "[deletion] upscale resize succeeded after $duration_ms ms"
+
+
+    kubectl delete -f manifests/spring-petclinic-rest.yaml
+    sleep 2
+
+    kubectl apply -f manifests/ballast-pods.yaml
+    kubectl apply -f manifests/spring-petclinic-rest.yaml
+    sleep 2
+
+    echo "increasing mem 2Gi -> 5Gi and cpu 1000m -> 2"
+    kubectl patch pod "$POD_NAME" \
+    -p '{"spec":{"containers":[{"name":"'"$CONTAINER_NAME"'","resources":{"requests":{"memory":"5Gi", "cpu":"2"},"limits":{"memory":"5Gi", "cpu":"2"}}}]}}' --subresource=resize
+
+    echo "waiting for resize to be deferred"
+    start_ns=$(date +%s%N)
+    wait_for_resize_to_be_deferred
+    end_ns=$(date +%s%N)
+    duration_ns=$((end_ns - start_ns))
+    duration_ms=$((duration_ns / 1000000))
+    echo "[time to deferred] after $duration_ms ms"
+
+    echo "downsizing other pod(s) to make room for resize"
+    kubectl patch pod nginx-1 -p '{"spec":{"containers":[{"name":"nginx","resources":{"requests":{"cpu":"10m", "memory":"10Mi"},"limits":{"cpu":"10m", "memory":"10Mi"}}}]}}' --subresource=resize &
+    kubectl patch pod nginx-2 -p '{"spec":{"containers":[{"name":"nginx","resources":{"requests":{"cpu":"10m", "memory":"10Mi"},"limits":{"cpu":"10m", "memory":"10Mi"}}}]}}' --subresource=resize &
+    kubectl patch pod nginx-3 -p '{"spec":{"containers":[{"name":"nginx","resources":{"requests":{"cpu":"10m", "memory":"10Mi"},"limits":{"cpu":"10m", "memory":"10Mi"}}}]}}' --subresource=resize &
+
+    echo "waiting for resize to succeed"
+    start_ns=$(date +%s%N)
+    wait_for_resize_to_finish "5Gi" "2"
+    end_ns=$(date +%s%N)
+    duration_ns=$((end_ns - start_ns))
+    duration_ms=$((duration_ns / 1000000))
+    echo "[downscale] upscale resize succeeded after $duration_ms ms"
+
+    kubectl delete -f manifests/spring-petclinic-rest.yaml
+    kubectl delete -f manifests/ballast-pods.yaml
+    sleep 2
 done

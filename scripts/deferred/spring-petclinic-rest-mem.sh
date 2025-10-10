@@ -67,9 +67,13 @@ wait_for_resize_to_be_deferred() {
 for i in {1..3} 
 do
 
-    echo "increasing mem 2Gi -> 3Gi"
+    kubectl apply -f manifests/ballast-pods.yaml
+    kubectl apply -f manifests/spring-petclinic-rest.yaml
+    sleep 2
+
+    echo "increasing mem 2Gi -> 5Gi"
     kubectl patch pod "$POD_NAME" \
-    -p '{"spec":{"containers":[{"name":"'"$CONTAINER_NAME"'","resources":{"requests":{"memory":"3Gi"},"limits":{"memory":"3Gi"}}}]}}' --subresource=resize
+    -p '{"spec":{"containers":[{"name":"'"$CONTAINER_NAME"'","resources":{"requests":{"memory":"5Gi"},"limits":{"memory":"5Gi"}}}]}}' --subresource=resize
 
     echo "waiting for resize to be deferred"
     start_ns=$(date +%s%N)
@@ -84,7 +88,7 @@ do
 
     echo "waiting for resize to succeed"
     start_ns=$(date +%s%N)
-    wait_for_resize_to_finish "3Gi"
+    wait_for_resize_to_finish "5Gi"
     end_ns=$(date +%s%N)
     duration_ns=$((end_ns - start_ns))
     duration_ms=$((duration_ns / 1000000))
@@ -96,9 +100,9 @@ do
     kubectl apply -f manifests/ballast-pods.yaml
     kubectl apply -f manifests/spring-petclinic-rest.yaml
 
-    echo "increasing mem 2Gi -> 3Gi"
+    echo "increasing mem 2Gi -> 5Gi"
     kubectl patch pod "$POD_NAME" \
-    -p '{"spec":{"containers":[{"name":"'"$CONTAINER_NAME"'","resources":{"requests":{"memory":"3Gi"},"limits":{"memory":"3Gi"}}}]}}' --subresource=resize
+    -p '{"spec":{"containers":[{"name":"'"$CONTAINER_NAME"'","resources":{"requests":{"memory":"5Gi"},"limits":{"memory":"5Gi"}}}]}}' --subresource=resize
 
     echo "waiting for resize to be deferred"
     start_ns=$(date +%s%N)
@@ -110,13 +114,13 @@ do
    
 
     echo "downsizing other pod(s) to make room for resize"
-    kubectl patch pod nginx-1 -p '{"spec":{"containers":[{"name":"nginx","resources":{"requests":{"memory":"1Ki"},"limits":{"memory":"1Ki"}}}]}}' &
-    kubectl patch pod nginx-2 -p '{"spec":{"containers":[{"name":"nginx","resources":{"requests":{"memory":"1Ki"},"limits":{"memory":"1Ki"}}}]}}' &
-    kubectl patch pod nginx-3 -p '{"spec":{"containers":[{"name":"nginx","resources":{"requests":{"memory":"1Ki"},"limits":{"memory":"1Ki"}}}]}}' &
+    kubectl patch pod nginx-1 -p '{"spec":{"containers":[{"name":"nginx","resources":{"requests":{"memory":"10Mi"},"limits":{"memory":"10Mi"}}}]}}' --subresource=resize &
+    kubectl patch pod nginx-2 -p '{"spec":{"containers":[{"name":"nginx","resources":{"requests":{"memory":"10Mi"},"limits":{"memory":"10Mi"}}}]}}' --subresource=resize &
+    kubectl patch pod nginx-3 -p '{"spec":{"containers":[{"name":"nginx","resources":{"requests":{"memory":"10Mi"},"limits":{"memory":"10Mi"}}}]}}' --subresource=resize &
 
     echo "waiting for resize to succeed"
     start_ns=$(date +%s%N)
-    wait_for_resize_to_finish "3Gi"
+    wait_for_resize_to_finish "5Gi"
     end_ns=$(date +%s%N)
     duration_ns=$((end_ns - start_ns))
     duration_ms=$((duration_ns / 1000000))
