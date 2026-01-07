@@ -4,39 +4,47 @@ POD_NAME="spring-petclinic-rest"
 CONTAINER_NAME="petclinic-rest-api"
 
 wait_for_resize_to_finish() {
-    local local_expected_cpu=$1
-    echo "Waiting for container '$CONTAINER_NAME' in pod '$POD_NAME' to have CPU request of '$expected_cpu'..."
-     
+    local local_expected_cpu=$1 # e.g., "200m"
+    
+    # Convert K8s CPU units (m) to cgroup v2 quota
+    # 1000m (1 core) = 100000 quota | 100m = 10000 quota
+    local expected_quota
+    if [[ "$local_expected_cpu" == *m ]]; then
+        expected_quota=$(( ${local_expected_cpu%m} * 100 ))
+    else
+        expected_quota=$(( local_expected_cpu * 100000 ))
+    fi
+
+    echo "Waiting for container '$CONTAINER_NAME' in pod '$POD_NAME' to enforce CPU quota of '$expected_quota' ($local_expected_cpu)..."
+    echo "---------------------------------------------------------"
+
     while true; do
-        actual_cpu=$(kubectl get pod "$POD_NAME" --output=json | jq -r "if .kind == \"Pod\" then . else .object end | .status.containerStatuses[]? | select(.name == \"$CONTAINER_NAME\") | .resources.requests.cpu? // \"query_failed\"")
-        if [ "$actual_cpu" = "$local_expected_cpu" ]; then
-            echo "Watching pod '$POD_NAME' for container '$CONTAINER_NAME' to have CPU request of '$local_expected_cpu'."
-            echo "---------------------------------------------------------"
+        # Execute check inside the container
+        # We target cpu.max for cgroup v2 (GKE 1.26+) or cpu.cfs_quota_us for v1
+        raw_output=$(kubectl exec "$POD_NAME" -c "$CONTAINER_NAME" -- cat /sys/fs/cgroup/cpu.max 2>/dev/null)
+        actual_quota=$(echo "$raw_output" | cut -d' ' -f1)
+
+        if [ "$actual_quota" = "$expected_quota" ]; then
             echo "Current Time: $(date)"
-            echo "SUCCESS: Container resources are updated."
-            echo "Pod: $POD_NAME"
-            echo "Container: $CONTAINER_NAME"
-            echo "Expected CPU: $local_expected_cpu"
-            echo "Actual CPU:   $actual_cpu"
+            echo "SUCCESS: Kernel cgroup limits updated."
+            echo "Pod: $POD_NAME | Container: $CONTAINER_NAME"
+            echo "Expected Quota: $expected_quota"
+            echo "Actual Quota:   $actual_quota"
             echo "---------------------------------------------------------"
-            break # Exit the 'while read' loop
+            break
         else
-            echo "Watching pod '$POD_NAME' for container '$CONTAINER_NAME' to have CPU request of '$local_expected_cpu'."
-            echo "Press [Ctrl+C] to stop..."
-            echo "---------------------------------------------------------"
             echo "Current Time: $(date)"
-            echo "STATUS: Waiting for resource update..."
-            echo "Pod: $POD_NAME"
-            echo "Container: $CONTAINER_NAME"
-            echo "Expected CPU: $local_expected_cpu"
-            echo "Actual CPU:   $actual_cpu (Waiting...)"
+            echo "STATUS: Waiting for Kubelet/CRI to update cgroups..."
+            echo "Expected Quota: $expected_quota"
+            echo "Actual Quota:   ${actual_quota:-"connecting..."} (Waiting...)"
+            echo "---------------------------------------------------------"
         fi
     done
     
     echo "Watch finished for $POD_NAME."
 }
 
-for i in {1..3} 
+for i in {1..9} 
 do
 
     echo "increasing CPU 1000m -> 1150m"
