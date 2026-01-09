@@ -1,0 +1,523 @@
+Starting Manual Cgroup Benchmark (100 iterations)...
+Path: /sys/fs/cgroup/kubepods.slice/kubepods-pod481f9a8d_0b81_4370_a39c_745612eec9d5.slice
+-----------------------------------------------------------------------
+RESOURCE   | TYPE      | MICROSECONDS | MILLISECONDS
+-----------------------------------------------------------------------
+Iteration 1: CPU Up   |    11000 μs |   11.000 ms
+Iteration 1: CPU Down |    11000 μs |   11.000 ms
+Iteration 1: MEM Up   |    12000 μs |   12.000 ms
+Iteration 1: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 2: CPU Up   |    12000 μs |   12.000 ms
+Iteration 2: CPU Down |    11000 μs |   11.000 ms
+Iteration 2: MEM Up   |    11000 μs |   11.000 ms
+Iteration 2: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 3: CPU Up   |    11000 μs |   11.000 ms
+Iteration 3: CPU Down |    12000 μs |   12.000 ms
+Iteration 3: MEM Up   |    11000 μs |   11.000 ms
+Iteration 3: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 4: CPU Up   |    11000 μs |   11.000 ms
+Iteration 4: CPU Down |    12000 μs |   12.000 ms
+Iteration 4: MEM Up   |    11000 μs |   11.000 ms
+Iteration 4: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 5: CPU Up   |    12000 μs |   12.000 ms
+Iteration 5: CPU Down |    12000 μs |   12.000 ms
+Iteration 5: MEM Up   |    12000 μs |   12.000 ms
+Iteration 5: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 6: CPU Up   |    12000 μs |   12.000 ms
+Iteration 6: CPU Down |    12000 μs |   12.000 ms
+Iteration 6: MEM Up   |    12000 μs |   12.000 ms
+Iteration 6: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 7: CPU Up   |    14000 μs |   14.000 ms
+Iteration 7: CPU Down |    11000 μs |   11.000 ms
+Iteration 7: MEM Up   |    11000 μs |   11.000 ms
+Iteration 7: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 8: CPU Up   |    12000 μs |   12.000 ms
+Iteration 8: CPU Down |    11000 μs |   11.000 ms
+Iteration 8: MEM Up   |    11000 μs |   11.000 ms
+Iteration 8: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 9: CPU Up   |    12000 μs |   12.000 ms
+Iteration 9: CPU Down |    11000 μs |   11.000 ms
+Iteration 9: MEM Up   |    11000 μs |   11.000 ms
+Iteration 9: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 10: CPU Up   |    12000 μs |   12.000 ms
+Iteration 10: CPU Down |    11000 μs |   11.000 ms
+Iteration 10: MEM Up   |    12000 μs |   12.000 ms
+Iteration 10: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 11: CPU Up   |    11000 μs |   11.000 ms
+Iteration 11: CPU Down |    11000 μs |   11.000 ms
+Iteration 11: MEM Up   |    11000 μs |   11.000 ms
+Iteration 11: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 12: CPU Up   |    12000 μs |   12.000 ms
+Iteration 12: CPU Down |    12000 μs |   12.000 ms
+Iteration 12: MEM Up   |    12000 μs |   12.000 ms
+Iteration 12: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 13: CPU Up   |    12000 μs |   12.000 ms
+Iteration 13: CPU Down |    11000 μs |   11.000 ms
+Iteration 13: MEM Up   |    12000 μs |   12.000 ms
+Iteration 13: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 14: CPU Up   |    11000 μs |   11.000 ms
+Iteration 14: CPU Down |    12000 μs |   12.000 ms
+Iteration 14: MEM Up   |    11000 μs |   11.000 ms
+Iteration 14: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 15: CPU Up   |    12000 μs |   12.000 ms
+Iteration 15: CPU Down |    12000 μs |   12.000 ms
+Iteration 15: MEM Up   |    12000 μs |   12.000 ms
+Iteration 15: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 16: CPU Up   |    12000 μs |   12.000 ms
+Iteration 16: CPU Down |    11000 μs |   11.000 ms
+Iteration 16: MEM Up   |    11000 μs |   11.000 ms
+Iteration 16: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 17: CPU Up   |    12000 μs |   12.000 ms
+Iteration 17: CPU Down |    11000 μs |   11.000 ms
+Iteration 17: MEM Up   |    11000 μs |   11.000 ms
+Iteration 17: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 18: CPU Up   |    12000 μs |   12.000 ms
+Iteration 18: CPU Down |    11000 μs |   11.000 ms
+Iteration 18: MEM Up   |    11000 μs |   11.000 ms
+Iteration 18: MEM Down |    13000 μs |   13.000 ms
+-----------------------------------------------------------------------
+Iteration 19: CPU Up   |    11000 μs |   11.000 ms
+Iteration 19: CPU Down |    11000 μs |   11.000 ms
+Iteration 19: MEM Up   |    12000 μs |   12.000 ms
+Iteration 19: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 20: CPU Up   |    13000 μs |   13.000 ms
+Iteration 20: CPU Down |    11000 μs |   11.000 ms
+Iteration 20: MEM Up   |    12000 μs |   12.000 ms
+Iteration 20: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 21: CPU Up   |    11000 μs |   11.000 ms
+Iteration 21: CPU Down |    11000 μs |   11.000 ms
+Iteration 21: MEM Up   |    12000 μs |   12.000 ms
+Iteration 21: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 22: CPU Up   |    12000 μs |   12.000 ms
+Iteration 22: CPU Down |    11000 μs |   11.000 ms
+Iteration 22: MEM Up   |    12000 μs |   12.000 ms
+Iteration 22: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 23: CPU Up   |    13000 μs |   13.000 ms
+Iteration 23: CPU Down |    11000 μs |   11.000 ms
+Iteration 23: MEM Up   |    11000 μs |   11.000 ms
+Iteration 23: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 24: CPU Up   |    12000 μs |   12.000 ms
+Iteration 24: CPU Down |    12000 μs |   12.000 ms
+Iteration 24: MEM Up   |    12000 μs |   12.000 ms
+Iteration 24: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 25: CPU Up   |    12000 μs |   12.000 ms
+Iteration 25: CPU Down |    12000 μs |   12.000 ms
+Iteration 25: MEM Up   |    13000 μs |   13.000 ms
+Iteration 25: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 26: CPU Up   |    12000 μs |   12.000 ms
+Iteration 26: CPU Down |    14000 μs |   14.000 ms
+Iteration 26: MEM Up   |    13000 μs |   13.000 ms
+Iteration 26: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 27: CPU Up   |    12000 μs |   12.000 ms
+Iteration 27: CPU Down |    12000 μs |   12.000 ms
+Iteration 27: MEM Up   |    13000 μs |   13.000 ms
+Iteration 27: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 28: CPU Up   |    12000 μs |   12.000 ms
+Iteration 28: CPU Down |    12000 μs |   12.000 ms
+Iteration 28: MEM Up   |    12000 μs |   12.000 ms
+Iteration 28: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 29: CPU Up   |    11000 μs |   11.000 ms
+Iteration 29: CPU Down |    12000 μs |   12.000 ms
+Iteration 29: MEM Up   |    13000 μs |   13.000 ms
+Iteration 29: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 30: CPU Up   |    12000 μs |   12.000 ms
+Iteration 30: CPU Down |    11000 μs |   11.000 ms
+Iteration 30: MEM Up   |    12000 μs |   12.000 ms
+Iteration 30: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 31: CPU Up   |    12000 μs |   12.000 ms
+Iteration 31: CPU Down |    11000 μs |   11.000 ms
+Iteration 31: MEM Up   |    11000 μs |   11.000 ms
+Iteration 31: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 32: CPU Up   |    12000 μs |   12.000 ms
+Iteration 32: CPU Down |    12000 μs |   12.000 ms
+Iteration 32: MEM Up   |    12000 μs |   12.000 ms
+Iteration 32: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 33: CPU Up   |    12000 μs |   12.000 ms
+Iteration 33: CPU Down |    12000 μs |   12.000 ms
+Iteration 33: MEM Up   |    11000 μs |   11.000 ms
+Iteration 33: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 34: CPU Up   |    12000 μs |   12.000 ms
+Iteration 34: CPU Down |    11000 μs |   11.000 ms
+Iteration 34: MEM Up   |    12000 μs |   12.000 ms
+Iteration 34: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 35: CPU Up   |    11000 μs |   11.000 ms
+Iteration 35: CPU Down |    11000 μs |   11.000 ms
+Iteration 35: MEM Up   |    11000 μs |   11.000 ms
+Iteration 35: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 36: CPU Up   |    11000 μs |   11.000 ms
+Iteration 36: CPU Down |    12000 μs |   12.000 ms
+Iteration 36: MEM Up   |    11000 μs |   11.000 ms
+Iteration 36: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 37: CPU Up   |    11000 μs |   11.000 ms
+Iteration 37: CPU Down |    11000 μs |   11.000 ms
+Iteration 37: MEM Up   |    11000 μs |   11.000 ms
+Iteration 37: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 38: CPU Up   |    12000 μs |   12.000 ms
+Iteration 38: CPU Down |    12000 μs |   12.000 ms
+Iteration 38: MEM Up   |    11000 μs |   11.000 ms
+Iteration 38: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 39: CPU Up   |    11000 μs |   11.000 ms
+Iteration 39: CPU Down |    12000 μs |   12.000 ms
+Iteration 39: MEM Up   |    11000 μs |   11.000 ms
+Iteration 39: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 40: CPU Up   |    12000 μs |   12.000 ms
+Iteration 40: CPU Down |    11000 μs |   11.000 ms
+Iteration 40: MEM Up   |    11000 μs |   11.000 ms
+Iteration 40: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 41: CPU Up   |    11000 μs |   11.000 ms
+Iteration 41: CPU Down |    11000 μs |   11.000 ms
+Iteration 41: MEM Up   |    12000 μs |   12.000 ms
+Iteration 41: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 42: CPU Up   |    12000 μs |   12.000 ms
+Iteration 42: CPU Down |    11000 μs |   11.000 ms
+Iteration 42: MEM Up   |    12000 μs |   12.000 ms
+Iteration 42: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 43: CPU Up   |    12000 μs |   12.000 ms
+Iteration 43: CPU Down |    12000 μs |   12.000 ms
+Iteration 43: MEM Up   |    11000 μs |   11.000 ms
+Iteration 43: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 44: CPU Up   |    11000 μs |   11.000 ms
+Iteration 44: CPU Down |    11000 μs |   11.000 ms
+Iteration 44: MEM Up   |    12000 μs |   12.000 ms
+Iteration 44: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 45: CPU Up   |    12000 μs |   12.000 ms
+Iteration 45: CPU Down |    11000 μs |   11.000 ms
+Iteration 45: MEM Up   |    11000 μs |   11.000 ms
+Iteration 45: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 46: CPU Up   |    11000 μs |   11.000 ms
+Iteration 46: CPU Down |    12000 μs |   12.000 ms
+Iteration 46: MEM Up   |    11000 μs |   11.000 ms
+Iteration 46: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 47: CPU Up   |    11000 μs |   11.000 ms
+Iteration 47: CPU Down |    11000 μs |   11.000 ms
+Iteration 47: MEM Up   |    11000 μs |   11.000 ms
+Iteration 47: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 48: CPU Up   |    11000 μs |   11.000 ms
+Iteration 48: CPU Down |    12000 μs |   12.000 ms
+Iteration 48: MEM Up   |    11000 μs |   11.000 ms
+Iteration 48: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 49: CPU Up   |    12000 μs |   12.000 ms
+Iteration 49: CPU Down |    11000 μs |   11.000 ms
+Iteration 49: MEM Up   |    11000 μs |   11.000 ms
+Iteration 49: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 50: CPU Up   |    12000 μs |   12.000 ms
+Iteration 50: CPU Down |    12000 μs |   12.000 ms
+Iteration 50: MEM Up   |    11000 μs |   11.000 ms
+Iteration 50: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 51: CPU Up   |    12000 μs |   12.000 ms
+Iteration 51: CPU Down |    11000 μs |   11.000 ms
+Iteration 51: MEM Up   |    11000 μs |   11.000 ms
+Iteration 51: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 52: CPU Up   |    12000 μs |   12.000 ms
+Iteration 52: CPU Down |    12000 μs |   12.000 ms
+Iteration 52: MEM Up   |    12000 μs |   12.000 ms
+Iteration 52: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 53: CPU Up   |    11000 μs |   11.000 ms
+Iteration 53: CPU Down |    12000 μs |   12.000 ms
+Iteration 53: MEM Up   |    12000 μs |   12.000 ms
+Iteration 53: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 54: CPU Up   |    11000 μs |   11.000 ms
+Iteration 54: CPU Down |    11000 μs |   11.000 ms
+Iteration 54: MEM Up   |    11000 μs |   11.000 ms
+Iteration 54: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 55: CPU Up   |    12000 μs |   12.000 ms
+Iteration 55: CPU Down |    12000 μs |   12.000 ms
+Iteration 55: MEM Up   |    12000 μs |   12.000 ms
+Iteration 55: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 56: CPU Up   |    11000 μs |   11.000 ms
+Iteration 56: CPU Down |    11000 μs |   11.000 ms
+Iteration 56: MEM Up   |    11000 μs |   11.000 ms
+Iteration 56: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 57: CPU Up   |    12000 μs |   12.000 ms
+Iteration 57: CPU Down |    12000 μs |   12.000 ms
+Iteration 57: MEM Up   |    12000 μs |   12.000 ms
+Iteration 57: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 58: CPU Up   |    13000 μs |   13.000 ms
+Iteration 58: CPU Down |    12000 μs |   12.000 ms
+Iteration 58: MEM Up   |    11000 μs |   11.000 ms
+Iteration 58: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 59: CPU Up   |    12000 μs |   12.000 ms
+Iteration 59: CPU Down |    11000 μs |   11.000 ms
+Iteration 59: MEM Up   |    14000 μs |   14.000 ms
+Iteration 59: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 60: CPU Up   |    11000 μs |   11.000 ms
+Iteration 60: CPU Down |    12000 μs |   12.000 ms
+Iteration 60: MEM Up   |    12000 μs |   12.000 ms
+Iteration 60: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 61: CPU Up   |    12000 μs |   12.000 ms
+Iteration 61: CPU Down |    12000 μs |   12.000 ms
+Iteration 61: MEM Up   |    12000 μs |   12.000 ms
+Iteration 61: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 62: CPU Up   |    12000 μs |   12.000 ms
+Iteration 62: CPU Down |    12000 μs |   12.000 ms
+Iteration 62: MEM Up   |    12000 μs |   12.000 ms
+Iteration 62: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 63: CPU Up   |    12000 μs |   12.000 ms
+Iteration 63: CPU Down |    11000 μs |   11.000 ms
+Iteration 63: MEM Up   |    11000 μs |   11.000 ms
+Iteration 63: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 64: CPU Up   |    12000 μs |   12.000 ms
+Iteration 64: CPU Down |    11000 μs |   11.000 ms
+Iteration 64: MEM Up   |    11000 μs |   11.000 ms
+Iteration 64: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 65: CPU Up   |    12000 μs |   12.000 ms
+Iteration 65: CPU Down |    11000 μs |   11.000 ms
+Iteration 65: MEM Up   |    11000 μs |   11.000 ms
+Iteration 65: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 66: CPU Up   |    12000 μs |   12.000 ms
+Iteration 66: CPU Down |    11000 μs |   11.000 ms
+Iteration 66: MEM Up   |    11000 μs |   11.000 ms
+Iteration 66: MEM Down |    10000 μs |   10.000 ms
+-----------------------------------------------------------------------
+Iteration 67: CPU Up   |    11000 μs |   11.000 ms
+Iteration 67: CPU Down |    11000 μs |   11.000 ms
+Iteration 67: MEM Up   |    12000 μs |   12.000 ms
+Iteration 67: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 68: CPU Up   |    11000 μs |   11.000 ms
+Iteration 68: CPU Down |    12000 μs |   12.000 ms
+Iteration 68: MEM Up   |    11000 μs |   11.000 ms
+Iteration 68: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 69: CPU Up   |    12000 μs |   12.000 ms
+Iteration 69: CPU Down |    11000 μs |   11.000 ms
+Iteration 69: MEM Up   |    12000 μs |   12.000 ms
+Iteration 69: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 70: CPU Up   |    11000 μs |   11.000 ms
+Iteration 70: CPU Down |    12000 μs |   12.000 ms
+Iteration 70: MEM Up   |    11000 μs |   11.000 ms
+Iteration 70: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 71: CPU Up   |    11000 μs |   11.000 ms
+Iteration 71: CPU Down |    11000 μs |   11.000 ms
+Iteration 71: MEM Up   |    11000 μs |   11.000 ms
+Iteration 71: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 72: CPU Up   |    12000 μs |   12.000 ms
+Iteration 72: CPU Down |    11000 μs |   11.000 ms
+Iteration 72: MEM Up   |    11000 μs |   11.000 ms
+Iteration 72: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 73: CPU Up   |    11000 μs |   11.000 ms
+Iteration 73: CPU Down |    11000 μs |   11.000 ms
+Iteration 73: MEM Up   |    11000 μs |   11.000 ms
+Iteration 73: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 74: CPU Up   |    12000 μs |   12.000 ms
+Iteration 74: CPU Down |    11000 μs |   11.000 ms
+Iteration 74: MEM Up   |    12000 μs |   12.000 ms
+Iteration 74: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 75: CPU Up   |    11000 μs |   11.000 ms
+Iteration 75: CPU Down |    12000 μs |   12.000 ms
+Iteration 75: MEM Up   |    11000 μs |   11.000 ms
+Iteration 75: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 76: CPU Up   |    12000 μs |   12.000 ms
+Iteration 76: CPU Down |    11000 μs |   11.000 ms
+Iteration 76: MEM Up   |    11000 μs |   11.000 ms
+Iteration 76: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 77: CPU Up   |    11000 μs |   11.000 ms
+Iteration 77: CPU Down |    11000 μs |   11.000 ms
+Iteration 77: MEM Up   |    11000 μs |   11.000 ms
+Iteration 77: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 78: CPU Up   |    12000 μs |   12.000 ms
+Iteration 78: CPU Down |    11000 μs |   11.000 ms
+Iteration 78: MEM Up   |    11000 μs |   11.000 ms
+Iteration 78: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 79: CPU Up   |    11000 μs |   11.000 ms
+Iteration 79: CPU Down |    13000 μs |   13.000 ms
+Iteration 79: MEM Up   |    12000 μs |   12.000 ms
+Iteration 79: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 80: CPU Up   |    11000 μs |   11.000 ms
+Iteration 80: CPU Down |    12000 μs |   12.000 ms
+Iteration 80: MEM Up   |    11000 μs |   11.000 ms
+Iteration 80: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 81: CPU Up   |    12000 μs |   12.000 ms
+Iteration 81: CPU Down |    11000 μs |   11.000 ms
+Iteration 81: MEM Up   |    12000 μs |   12.000 ms
+Iteration 81: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 82: CPU Up   |    12000 μs |   12.000 ms
+Iteration 82: CPU Down |    11000 μs |   11.000 ms
+Iteration 82: MEM Up   |    12000 μs |   12.000 ms
+Iteration 82: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 83: CPU Up   |    14000 μs |   14.000 ms
+Iteration 83: CPU Down |    12000 μs |   12.000 ms
+Iteration 83: MEM Up   |    11000 μs |   11.000 ms
+Iteration 83: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 84: CPU Up   |    11000 μs |   11.000 ms
+Iteration 84: CPU Down |    11000 μs |   11.000 ms
+Iteration 84: MEM Up   |    12000 μs |   12.000 ms
+Iteration 84: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 85: CPU Up   |    11000 μs |   11.000 ms
+Iteration 85: CPU Down |    11000 μs |   11.000 ms
+Iteration 85: MEM Up   |    11000 μs |   11.000 ms
+Iteration 85: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 86: CPU Up   |    12000 μs |   12.000 ms
+Iteration 86: CPU Down |    11000 μs |   11.000 ms
+Iteration 86: MEM Up   |    11000 μs |   11.000 ms
+Iteration 86: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 87: CPU Up   |    12000 μs |   12.000 ms
+Iteration 87: CPU Down |    12000 μs |   12.000 ms
+Iteration 87: MEM Up   |    11000 μs |   11.000 ms
+Iteration 87: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 88: CPU Up   |    12000 μs |   12.000 ms
+Iteration 88: CPU Down |    12000 μs |   12.000 ms
+Iteration 88: MEM Up   |    12000 μs |   12.000 ms
+Iteration 88: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 89: CPU Up   |    12000 μs |   12.000 ms
+Iteration 89: CPU Down |    12000 μs |   12.000 ms
+Iteration 89: MEM Up   |    11000 μs |   11.000 ms
+Iteration 89: MEM Down |    10000 μs |   10.000 ms
+-----------------------------------------------------------------------
+Iteration 90: CPU Up   |    11000 μs |   11.000 ms
+Iteration 90: CPU Down |    12000 μs |   12.000 ms
+Iteration 90: MEM Up   |    11000 μs |   11.000 ms
+Iteration 90: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 91: CPU Up   |    12000 μs |   12.000 ms
+Iteration 91: CPU Down |    11000 μs |   11.000 ms
+Iteration 91: MEM Up   |    12000 μs |   12.000 ms
+Iteration 91: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 92: CPU Up   |    11000 μs |   11.000 ms
+Iteration 92: CPU Down |    11000 μs |   11.000 ms
+Iteration 92: MEM Up   |    11000 μs |   11.000 ms
+Iteration 92: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 93: CPU Up   |    12000 μs |   12.000 ms
+Iteration 93: CPU Down |    11000 μs |   11.000 ms
+Iteration 93: MEM Up   |    11000 μs |   11.000 ms
+Iteration 93: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 94: CPU Up   |    12000 μs |   12.000 ms
+Iteration 94: CPU Down |    12000 μs |   12.000 ms
+Iteration 94: MEM Up   |    11000 μs |   11.000 ms
+Iteration 94: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 95: CPU Up   |    12000 μs |   12.000 ms
+Iteration 95: CPU Down |    12000 μs |   12.000 ms
+Iteration 95: MEM Up   |    11000 μs |   11.000 ms
+Iteration 95: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Iteration 96: CPU Up   |    12000 μs |   12.000 ms
+Iteration 96: CPU Down |    12000 μs |   12.000 ms
+Iteration 96: MEM Up   |    12000 μs |   12.000 ms
+Iteration 96: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 97: CPU Up   |    12000 μs |   12.000 ms
+Iteration 97: CPU Down |    11000 μs |   11.000 ms
+Iteration 97: MEM Up   |    11000 μs |   11.000 ms
+Iteration 97: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 98: CPU Up   |    12000 μs |   12.000 ms
+Iteration 98: CPU Down |    11000 μs |   11.000 ms
+Iteration 98: MEM Up   |    11000 μs |   11.000 ms
+Iteration 98: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 99: CPU Up   |    11000 μs |   11.000 ms
+Iteration 99: CPU Down |    11000 μs |   11.000 ms
+Iteration 99: MEM Up   |    12000 μs |   12.000 ms
+Iteration 99: MEM Down |    11000 μs |   11.000 ms
+-----------------------------------------------------------------------
+Iteration 100: CPU Up   |    12000 μs |   12.000 ms
+Iteration 100: CPU Down |    11000 μs |   11.000 ms
+Iteration 100: MEM Up   |    11000 μs |   11.000 ms
+Iteration 100: MEM Down |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+
+=======================================================================
+FINAL KERNEL LATENCY RESULTS
+=======================================================================
+RESOURCE   | TYPE      | METRIC | MICROSECONDS | MILLISECONDS
+-----------------------------------------------------------------------
+CPU        | Upscale   | p50    |    12000 μs |   12.000 ms
+CPU        | Upscale   | p90    |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+CPU        | Downscale | p50    |    11000 μs |   11.000 ms
+CPU        | Downscale | p90    |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Memory     | Upscale   | p50    |    11000 μs |   11.000 ms
+Memory     | Upscale   | p90    |    12000 μs |   12.000 ms
+-----------------------------------------------------------------------
+Memory     | Downscale | p50    |    11000 μs |   11.000 ms
+Memory     | Downscale | p90    |    12000 μs |   12.000 ms
+=======================================================================
