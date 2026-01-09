@@ -44,9 +44,27 @@ wait_for_resize_to_finish() {
     echo "Watch finished for $POD_NAME."
 }
 
-for i in {1..9} 
-do
+upscale_durations=()
+downscale_durations=()
 
+# Helper function to calculate percentiles
+calculate_percentile() {
+    local p=$1
+    shift
+    local sorted=($(printf '%s\n' "$@" | sort -n))
+    local count=${#sorted[@]}
+    if [ "$count" -eq 0 ]; then echo "0"; return; fi
+    # Calculate index (0-based)
+    local index=$(python3 -c "import math; print(max(0, math.ceil($p / 100 * $count) - 1))")
+    echo "${sorted[$index]}"
+}
+
+for i in {1..300} 
+do
+    echo "---------------------------------------------------------"
+    echo "Iteration $i/300"
+
+    # --- UPSCALE ---
     echo "increasing CPU 1000m -> 1150m"
     kubectl patch pod "$POD_NAME" \
     -p '{"spec":{"containers":[{"name":"'"$CONTAINER_NAME"'","resources":{"requests":{"cpu":"1150m"},"limits":{"cpu":"1150m"}}}]}}' --subresource=resize
@@ -55,19 +73,40 @@ do
     start_ns=$(date +%s%N)
     wait_for_resize_to_finish "1150m"
     end_ns=$(date +%s%N)
-    duration_ns=$((end_ns - start_ns))
-    duration_ms=$((duration_ns / 1000000))
+    
+    duration_ms=$(( (end_ns - start_ns) / 1000000 ))
+    upscale_durations+=($duration_ms)
     echo "upscale resize succeeded after $duration_ms ms"
 
+    sleep 0.3
+
+    # --- DOWNSCALE ---
     echo "decreasing CPU 1150m -> 1000m"
     kubectl patch pod "$POD_NAME" \
     -p '{"spec":{"containers":[{"name":"'"$CONTAINER_NAME"'","resources":{"requests":{"cpu":"1000m"},"limits":{"cpu":"1000m"}}}]}}' --subresource=resize
 
     echo "waiting for resize to succeed"
     start_ns=$(date +%s%N)
-    wait_for_resize_to_finish "1"
+    wait_for_resize_to_finish "1000m"
     end_ns=$(date +%s%N)
-    duration_ns=$((end_ns - start_ns))
-    duration_ms=$((duration_ns / 1000000))
+    
+    duration_ms=$(( (end_ns - start_ns) / 1000000 ))
+    downscale_durations+=($duration_ms)
     echo "downscale resize succeeded after $duration_ms ms"
+
+    sleep 0.3
 done
+
+# --- FINAL RESULTS ---
+echo ""
+echo "========================================================="
+echo "FINAL BENCHMARK RESULTS (100 Iterations)"
+echo "========================================================="
+echo "UPSCALE (1000m -> 1150m):"
+echo "  p50: $(calculate_percentile 50 "${upscale_durations[@]}") ms"
+echo "  p90: $(calculate_percentile 90 "${upscale_durations[@]}") ms"
+echo ""
+echo "DOWNSCALE (1150m -> 1000m):"
+echo "  p50: $(calculate_percentile 50 "${downscale_durations[@]}") ms"
+echo "  p90: $(calculate_percentile 90 "${downscale_durations[@]}") ms"
+echo "========================================================="

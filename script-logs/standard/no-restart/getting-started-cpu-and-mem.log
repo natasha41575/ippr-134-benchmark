@@ -1,0 +1,3612 @@
+---------------------------------------------------------
+Iteration 1/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 991 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 417 ms
+---------------------------------------------------------
+Iteration 2/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1573 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1326 ms
+---------------------------------------------------------
+Iteration 3/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 380 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1817 ms
+---------------------------------------------------------
+Iteration 4/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1431 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 396 ms
+---------------------------------------------------------
+Iteration 5/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1703 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 464 ms
+---------------------------------------------------------
+Iteration 6/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1677 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 822 ms
+---------------------------------------------------------
+Iteration 7/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2338 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 427 ms
+---------------------------------------------------------
+Iteration 8/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1914 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1275 ms
+---------------------------------------------------------
+Iteration 9/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 781 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1389 ms
+---------------------------------------------------------
+Iteration 10/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 763 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2531 ms
+---------------------------------------------------------
+Iteration 11/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 402 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1592 ms
+---------------------------------------------------------
+Iteration 12/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 761 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1690 ms
+---------------------------------------------------------
+Iteration 13/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1415 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 467 ms
+---------------------------------------------------------
+Iteration 14/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1731 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1860 ms
+---------------------------------------------------------
+Iteration 15/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1436 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1193 ms
+---------------------------------------------------------
+Iteration 16/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 804 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2385 ms
+---------------------------------------------------------
+Iteration 17/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 819 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2404 ms
+---------------------------------------------------------
+Iteration 18/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 415 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1711 ms
+---------------------------------------------------------
+Iteration 19/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 449 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1570 ms
+---------------------------------------------------------
+Iteration 20/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 511 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1545 ms
+---------------------------------------------------------
+Iteration 21/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 790 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1804 ms
+---------------------------------------------------------
+Iteration 22/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1493 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1223 ms
+---------------------------------------------------------
+Iteration 23/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 811 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1480 ms
+---------------------------------------------------------
+Iteration 24/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 834 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2485 ms
+---------------------------------------------------------
+Iteration 25/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1689 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1211 ms
+---------------------------------------------------------
+Iteration 26/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 766 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1415 ms
+---------------------------------------------------------
+Iteration 27/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 829 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2672 ms
+---------------------------------------------------------
+Iteration 28/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1364 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 407 ms
+---------------------------------------------------------
+Iteration 29/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1677 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 577 ms
+---------------------------------------------------------
+Iteration 30/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1532 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 510 ms
+---------------------------------------------------------
+Iteration 31/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1735 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 462 ms
+---------------------------------------------------------
+Iteration 32/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2655 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1243 ms
+---------------------------------------------------------
+Iteration 33/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 460 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1655 ms
+---------------------------------------------------------
+Iteration 34/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 846 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2175 ms
+---------------------------------------------------------
+Iteration 35/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 902 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2797 ms
+---------------------------------------------------------
+Iteration 36/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 919 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 417 ms
+---------------------------------------------------------
+Iteration 37/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1764 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1606 ms
+---------------------------------------------------------
+Iteration 38/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1641 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1774 ms
+---------------------------------------------------------
+Iteration 39/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1286 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1817 ms
+---------------------------------------------------------
+Iteration 40/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1111 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 870 ms
+---------------------------------------------------------
+Iteration 41/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2279 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 442 ms
+---------------------------------------------------------
+Iteration 42/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1847 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 462 ms
+---------------------------------------------------------
+Iteration 43/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1797 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2113 ms
+---------------------------------------------------------
+Iteration 44/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1301 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 888 ms
+---------------------------------------------------------
+Iteration 45/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 456 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1815 ms
+---------------------------------------------------------
+Iteration 46/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1594 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1493 ms
+---------------------------------------------------------
+Iteration 47/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1450 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1505 ms
+---------------------------------------------------------
+Iteration 48/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 521 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2057 ms
+---------------------------------------------------------
+Iteration 49/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1169 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1090 ms
+---------------------------------------------------------
+Iteration 50/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 481 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1761 ms
+---------------------------------------------------------
+Iteration 51/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1664 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1525 ms
+---------------------------------------------------------
+Iteration 52/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1789 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 971 ms
+---------------------------------------------------------
+Iteration 53/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 950 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2017 ms
+---------------------------------------------------------
+Iteration 54/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 938 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2139 ms
+---------------------------------------------------------
+Iteration 55/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 553 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1977 ms
+---------------------------------------------------------
+Iteration 56/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1520 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 982 ms
+---------------------------------------------------------
+Iteration 57/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 571 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1482 ms
+---------------------------------------------------------
+Iteration 58/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 493 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1959 ms
+---------------------------------------------------------
+Iteration 59/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1381 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1466 ms
+---------------------------------------------------------
+Iteration 60/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1386 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 586 ms
+---------------------------------------------------------
+Iteration 61/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1494 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 489 ms
+---------------------------------------------------------
+Iteration 62/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1777 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1443 ms
+---------------------------------------------------------
+Iteration 63/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1390 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 478 ms
+---------------------------------------------------------
+Iteration 64/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1595 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 918 ms
+---------------------------------------------------------
+Iteration 65/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2564 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1206 ms
+---------------------------------------------------------
+Iteration 66/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 516 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1582 ms
+---------------------------------------------------------
+Iteration 67/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 940 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2470 ms
+---------------------------------------------------------
+Iteration 68/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1606 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1324 ms
+---------------------------------------------------------
+Iteration 69/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 737 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2254 ms
+---------------------------------------------------------
+Iteration 70/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 603 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1559 ms
+---------------------------------------------------------
+Iteration 71/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 526 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1567 ms
+---------------------------------------------------------
+Iteration 72/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 952 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2404 ms
+---------------------------------------------------------
+Iteration 73/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1497 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 450 ms
+---------------------------------------------------------
+Iteration 74/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1753 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1300 ms
+---------------------------------------------------------
+Iteration 75/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 894 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2391 ms
+---------------------------------------------------------
+Iteration 76/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1690 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1534 ms
+---------------------------------------------------------
+Iteration 77/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2317 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 550 ms
+---------------------------------------------------------
+Iteration 78/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1073 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2504 ms
+---------------------------------------------------------
+Iteration 79/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1072 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 522 ms
+---------------------------------------------------------
+Iteration 80/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1891 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1578 ms
+---------------------------------------------------------
+Iteration 81/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1777 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1008 ms
+---------------------------------------------------------
+Iteration 82/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 484 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1819 ms
+---------------------------------------------------------
+Iteration 83/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1165 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 416 ms
+---------------------------------------------------------
+Iteration 84/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1743 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 546 ms
+---------------------------------------------------------
+Iteration 85/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1789 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2040 ms
+---------------------------------------------------------
+Iteration 86/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 906 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 529 ms
+---------------------------------------------------------
+Iteration 87/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1665 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1384 ms
+---------------------------------------------------------
+Iteration 88/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 554 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1855 ms
+---------------------------------------------------------
+Iteration 89/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1352 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 467 ms
+---------------------------------------------------------
+Iteration 90/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2221 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1261 ms
+---------------------------------------------------------
+Iteration 91/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1535 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1113 ms
+---------------------------------------------------------
+Iteration 92/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 996 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2367 ms
+---------------------------------------------------------
+Iteration 93/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1492 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 560 ms
+---------------------------------------------------------
+Iteration 94/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2043 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1089 ms
+---------------------------------------------------------
+Iteration 95/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 561 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2078 ms
+---------------------------------------------------------
+Iteration 96/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 952 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 932 ms
+---------------------------------------------------------
+Iteration 97/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2316 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 422 ms
+---------------------------------------------------------
+Iteration 98/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1774 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1724 ms
+---------------------------------------------------------
+Iteration 99/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1484 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1602 ms
+---------------------------------------------------------
+Iteration 100/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1417 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 496 ms
+---------------------------------------------------------
+Iteration 101/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 517 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1805 ms
+---------------------------------------------------------
+Iteration 102/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1436 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2149 ms
+---------------------------------------------------------
+Iteration 103/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1101 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1842 ms
+---------------------------------------------------------
+Iteration 104/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1042 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1247 ms
+---------------------------------------------------------
+Iteration 105/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1529 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1295 ms
+---------------------------------------------------------
+Iteration 106/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 385 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2162 ms
+---------------------------------------------------------
+Iteration 107/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1137 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 458 ms
+---------------------------------------------------------
+Iteration 108/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1698 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 987 ms
+---------------------------------------------------------
+Iteration 109/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2284 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1333 ms
+---------------------------------------------------------
+Iteration 110/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 632 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1760 ms
+---------------------------------------------------------
+Iteration 111/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1029 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 914 ms
+---------------------------------------------------------
+Iteration 112/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 20932 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 479 ms
+---------------------------------------------------------
+Iteration 113/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1219 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1415 ms
+---------------------------------------------------------
+Iteration 114/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 452 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2690 ms
+---------------------------------------------------------
+Iteration 115/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 902 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 872 ms
+---------------------------------------------------------
+Iteration 116/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2619 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1783 ms
+---------------------------------------------------------
+Iteration 117/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1440 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1420 ms
+---------------------------------------------------------
+Iteration 118/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1350 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 540 ms
+---------------------------------------------------------
+Iteration 119/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1712 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1292 ms
+---------------------------------------------------------
+Iteration 120/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 917 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2631 ms
+---------------------------------------------------------
+Iteration 121/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1413 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2665 ms
+---------------------------------------------------------
+Iteration 122/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 456 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 869 ms
+---------------------------------------------------------
+Iteration 123/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 398 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1876 ms
+---------------------------------------------------------
+Iteration 124/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1244 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 950 ms
+---------------------------------------------------------
+Iteration 125/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2450 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1639 ms
+---------------------------------------------------------
+Iteration 126/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1419 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1500 ms
+---------------------------------------------------------
+Iteration 127/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1337 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 432 ms
+---------------------------------------------------------
+Iteration 128/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1857 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1285 ms
+---------------------------------------------------------
+Iteration 129/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 913 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2235 ms
+---------------------------------------------------------
+Iteration 130/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 566 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1380 ms
+---------------------------------------------------------
+Iteration 131/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 956 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2625 ms
+---------------------------------------------------------
+Iteration 132/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1410 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1662 ms
+---------------------------------------------------------
+Iteration 133/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1393 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1731 ms
+---------------------------------------------------------
+Iteration 134/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1633 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1030 ms
+---------------------------------------------------------
+Iteration 135/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 805 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2639 ms
+---------------------------------------------------------
+Iteration 136/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1493 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1643 ms
+---------------------------------------------------------
+Iteration 137/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1381 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1377 ms
+---------------------------------------------------------
+Iteration 138/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 409 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1744 ms
+---------------------------------------------------------
+Iteration 139/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 554 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1510 ms
+---------------------------------------------------------
+Iteration 140/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 482 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1993 ms
+---------------------------------------------------------
+Iteration 141/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1342 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1611 ms
+---------------------------------------------------------
+Iteration 142/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1654 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1551 ms
+---------------------------------------------------------
+Iteration 143/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1507 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1145 ms
+---------------------------------------------------------
+Iteration 144/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 995 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2163 ms
+---------------------------------------------------------
+Iteration 145/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 796 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2338 ms
+---------------------------------------------------------
+Iteration 146/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 516 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1733 ms
+---------------------------------------------------------
+Iteration 147/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1330 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 857 ms
+---------------------------------------------------------
+Iteration 148/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2412 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 599 ms
+---------------------------------------------------------
+Iteration 149/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2239 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1193 ms
+---------------------------------------------------------
+Iteration 150/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2103 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1286 ms
+---------------------------------------------------------
+Iteration 151/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 846 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2637 ms
+---------------------------------------------------------
+Iteration 152/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1480 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1321 ms
+---------------------------------------------------------
+Iteration 153/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 467 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2244 ms
+---------------------------------------------------------
+Iteration 154/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 979 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 513 ms
+---------------------------------------------------------
+Iteration 155/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1784 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1655 ms
+---------------------------------------------------------
+Iteration 156/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1385 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1436 ms
+---------------------------------------------------------
+Iteration 157/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1413 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 420 ms
+---------------------------------------------------------
+Iteration 158/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2221 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1198 ms
+---------------------------------------------------------
+Iteration 159/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1376 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 403 ms
+---------------------------------------------------------
+Iteration 160/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1896 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 397 ms
+---------------------------------------------------------
+Iteration 161/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1366 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1808 ms
+---------------------------------------------------------
+Iteration 162/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 441 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1524 ms
+---------------------------------------------------------
+Iteration 163/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 428 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1692 ms
+---------------------------------------------------------
+Iteration 164/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 418 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1762 ms
+---------------------------------------------------------
+Iteration 165/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 409 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1680 ms
+---------------------------------------------------------
+Iteration 166/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 383 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1674 ms
+---------------------------------------------------------
+Iteration 167/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 937 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2142 ms
+---------------------------------------------------------
+Iteration 168/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 473 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1696 ms
+---------------------------------------------------------
+Iteration 169/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 408 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1947 ms
+---------------------------------------------------------
+Iteration 170/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1243 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1043 ms
+---------------------------------------------------------
+Iteration 171/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 3613 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 431 ms
+---------------------------------------------------------
+Iteration 172/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1254 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 389 ms
+---------------------------------------------------------
+Iteration 173/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1975 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1476 ms
+---------------------------------------------------------
+Iteration 174/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1385 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 450 ms
+---------------------------------------------------------
+Iteration 175/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1516 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1060 ms
+---------------------------------------------------------
+Iteration 176/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2296 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1359 ms
+---------------------------------------------------------
+Iteration 177/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 517 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1762 ms
+---------------------------------------------------------
+Iteration 178/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1330 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 871 ms
+---------------------------------------------------------
+Iteration 179/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2406 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1017 ms
+---------------------------------------------------------
+Iteration 180/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2273 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1335 ms
+---------------------------------------------------------
+Iteration 181/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1759 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1305 ms
+---------------------------------------------------------
+Iteration 182/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 397 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1881 ms
+---------------------------------------------------------
+Iteration 183/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1261 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 918 ms
+---------------------------------------------------------
+Iteration 184/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2686 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1268 ms
+---------------------------------------------------------
+Iteration 185/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 397 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1741 ms
+---------------------------------------------------------
+Iteration 186/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 399 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1799 ms
+---------------------------------------------------------
+Iteration 187/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1364 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 570 ms
+---------------------------------------------------------
+Iteration 188/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2043 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1419 ms
+---------------------------------------------------------
+Iteration 189/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1323 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 417 ms
+---------------------------------------------------------
+Iteration 190/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1609 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 941 ms
+---------------------------------------------------------
+Iteration 191/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2558 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1187 ms
+---------------------------------------------------------
+Iteration 192/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 551 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1963 ms
+---------------------------------------------------------
+Iteration 193/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1187 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 803 ms
+---------------------------------------------------------
+Iteration 194/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2151 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 790 ms
+---------------------------------------------------------
+Iteration 195/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2721 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1204 ms
+---------------------------------------------------------
+Iteration 196/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 894 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2179 ms
+---------------------------------------------------------
+Iteration 197/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 447 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1729 ms
+---------------------------------------------------------
+Iteration 198/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 473 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1674 ms
+---------------------------------------------------------
+Iteration 199/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 533 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1744 ms
+---------------------------------------------------------
+Iteration 200/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1277 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 443 ms
+---------------------------------------------------------
+Iteration 201/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1436 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 868 ms
+---------------------------------------------------------
+Iteration 202/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2221 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 843 ms
+---------------------------------------------------------
+Iteration 203/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2461 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 408 ms
+---------------------------------------------------------
+Iteration 204/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1584 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 487 ms
+---------------------------------------------------------
+Iteration 205/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1665 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 418 ms
+---------------------------------------------------------
+Iteration 206/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1809 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1265 ms
+---------------------------------------------------------
+Iteration 207/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 965 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2268 ms
+---------------------------------------------------------
+Iteration 208/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 693 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1574 ms
+---------------------------------------------------------
+Iteration 209/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1589 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1602 ms
+---------------------------------------------------------
+Iteration 210/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1288 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 391 ms
+---------------------------------------------------------
+Iteration 211/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1752 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1281 ms
+---------------------------------------------------------
+Iteration 212/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1061 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2217 ms
+---------------------------------------------------------
+Iteration 213/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 868 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2132 ms
+---------------------------------------------------------
+Iteration 214/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1208 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2082 ms
+---------------------------------------------------------
+Iteration 215/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 984 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2355 ms
+---------------------------------------------------------
+Iteration 216/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1350 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 468 ms
+---------------------------------------------------------
+Iteration 217/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1700 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1331 ms
+---------------------------------------------------------
+Iteration 218/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 826 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2626 ms
+---------------------------------------------------------
+Iteration 219/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1445 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1626 ms
+---------------------------------------------------------
+Iteration 220/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1478 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1384 ms
+---------------------------------------------------------
+Iteration 221/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2257 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 923 ms
+---------------------------------------------------------
+Iteration 222/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 448 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2018 ms
+---------------------------------------------------------
+Iteration 223/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1508 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1561 ms
+---------------------------------------------------------
+Iteration 224/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1631 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1443 ms
+---------------------------------------------------------
+Iteration 225/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1362 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 545 ms
+---------------------------------------------------------
+Iteration 226/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2737 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1339 ms
+---------------------------------------------------------
+Iteration 227/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 751 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2288 ms
+---------------------------------------------------------
+Iteration 228/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 459 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1899 ms
+---------------------------------------------------------
+Iteration 229/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1445 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1941 ms
+---------------------------------------------------------
+Iteration 230/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 834 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 472 ms
+---------------------------------------------------------
+Iteration 231/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1944 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1608 ms
+---------------------------------------------------------
+Iteration 232/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1358 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1536 ms
+---------------------------------------------------------
+Iteration 233/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1407 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1594 ms
+---------------------------------------------------------
+Iteration 234/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1376 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1575 ms
+---------------------------------------------------------
+Iteration 235/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1726 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1282 ms
+---------------------------------------------------------
+Iteration 236/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 498 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 3146 ms
+---------------------------------------------------------
+Iteration 237/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1129 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1556 ms
+---------------------------------------------------------
+Iteration 238/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1344 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 473 ms
+---------------------------------------------------------
+Iteration 239/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1688 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1383 ms
+---------------------------------------------------------
+Iteration 240/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 928 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2612 ms
+---------------------------------------------------------
+Iteration 241/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1343 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1415 ms
+---------------------------------------------------------
+Iteration 242/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1443 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 481 ms
+---------------------------------------------------------
+Iteration 243/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1881 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1401 ms
+---------------------------------------------------------
+Iteration 244/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1286 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 682 ms
+---------------------------------------------------------
+Iteration 245/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2070 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1124 ms
+---------------------------------------------------------
+Iteration 246/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1871 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1024 ms
+---------------------------------------------------------
+Iteration 247/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 798 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1836 ms
+---------------------------------------------------------
+Iteration 248/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1240 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 401 ms
+---------------------------------------------------------
+Iteration 249/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1664 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 667 ms
+---------------------------------------------------------
+Iteration 250/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1707 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1209 ms
+---------------------------------------------------------
+Iteration 251/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 935 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2587 ms
+---------------------------------------------------------
+Iteration 252/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1339 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 466 ms
+---------------------------------------------------------
+Iteration 253/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2190 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1004 ms
+---------------------------------------------------------
+Iteration 254/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1298 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 828 ms
+---------------------------------------------------------
+Iteration 255/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2603 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1280 ms
+---------------------------------------------------------
+Iteration 256/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 634 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1830 ms
+---------------------------------------------------------
+Iteration 257/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1763 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1042 ms
+---------------------------------------------------------
+Iteration 258/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 936 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2211 ms
+---------------------------------------------------------
+Iteration 259/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 866 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2540 ms
+---------------------------------------------------------
+Iteration 260/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1429 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1580 ms
+---------------------------------------------------------
+Iteration 261/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1873 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1309 ms
+---------------------------------------------------------
+Iteration 262/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1339 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 406 ms
+---------------------------------------------------------
+Iteration 263/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1883 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1401 ms
+---------------------------------------------------------
+Iteration 264/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1539 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1239 ms
+---------------------------------------------------------
+Iteration 265/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1078 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2355 ms
+---------------------------------------------------------
+Iteration 266/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1084 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 633 ms
+---------------------------------------------------------
+Iteration 267/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2538 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1122 ms
+---------------------------------------------------------
+Iteration 268/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 679 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2314 ms
+---------------------------------------------------------
+Iteration 269/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 748 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1403 ms
+---------------------------------------------------------
+Iteration 270/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1498 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1955 ms
+---------------------------------------------------------
+Iteration 271/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1227 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1415 ms
+---------------------------------------------------------
+Iteration 272/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1337 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 552 ms
+---------------------------------------------------------
+Iteration 273/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2021 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1201 ms
+---------------------------------------------------------
+Iteration 274/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 479 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1740 ms
+---------------------------------------------------------
+Iteration 275/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1426 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 504 ms
+---------------------------------------------------------
+Iteration 276/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1824 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1566 ms
+---------------------------------------------------------
+Iteration 277/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2090 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 912 ms
+---------------------------------------------------------
+Iteration 278/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1502 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1380 ms
+---------------------------------------------------------
+Iteration 279/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1510 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1429 ms
+---------------------------------------------------------
+Iteration 280/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 550 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1634 ms
+---------------------------------------------------------
+Iteration 281/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1699 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1275 ms
+---------------------------------------------------------
+Iteration 282/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1390 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 462 ms
+---------------------------------------------------------
+Iteration 283/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2031 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1483 ms
+---------------------------------------------------------
+Iteration 284/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1428 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1567 ms
+---------------------------------------------------------
+Iteration 285/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2929 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 898 ms
+---------------------------------------------------------
+Iteration 286/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1376 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1624 ms
+---------------------------------------------------------
+Iteration 287/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1242 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 430 ms
+---------------------------------------------------------
+Iteration 288/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1953 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1555 ms
+---------------------------------------------------------
+Iteration 289/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2419 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 419 ms
+---------------------------------------------------------
+Iteration 290/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 406 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1775 ms
+---------------------------------------------------------
+Iteration 291/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1407 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 441 ms
+---------------------------------------------------------
+Iteration 292/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2053 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1312 ms
+---------------------------------------------------------
+Iteration 293/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1755 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1526 ms
+---------------------------------------------------------
+Iteration 294/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1178 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 468 ms
+---------------------------------------------------------
+Iteration 295/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1761 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1612 ms
+---------------------------------------------------------
+Iteration 296/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1167 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 569 ms
+---------------------------------------------------------
+Iteration 297/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2323 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 923 ms
+---------------------------------------------------------
+Iteration 298/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 2528 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1491 ms
+---------------------------------------------------------
+Iteration 299/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1520 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1184 ms
+---------------------------------------------------------
+Iteration 300/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/getting-started patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 1058 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/getting-started patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2161 ms
+
+=========================================================
+FINAL COMBINED BENCHMARK RESULTS (300 Iterations)
+=========================================================
+UPSCALE (1000m/2Gi -> 1150m/3Gi):
+  p50: 1366 ms
+  p90: 2221 ms
+
+DOWNSCALE (1150m/3Gi -> 1000m/2Gi):
+  p50: 1403 ms
+  p90: 2235 ms
+=========================================================
