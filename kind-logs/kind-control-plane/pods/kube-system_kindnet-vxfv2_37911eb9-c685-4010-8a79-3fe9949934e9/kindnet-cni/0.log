@@ -1,0 +1,24 @@
+2026-01-05T18:08:48.462010376Z stderr F I0105 18:08:48.461803       1 main.go:390] probe TCP address kind-control-plane:6443
+2026-01-05T18:08:48.463287356Z stderr F I0105 18:08:48.463180       1 main.go:109] connected to apiserver: https://kind-control-plane:6443
+2026-01-05T18:08:48.559672663Z stderr F I0105 18:08:48.559513       1 main.go:139] hostIP = 192.168.8.2
+2026-01-05T18:08:48.559706933Z stderr F podIP = 192.168.8.2
+2026-01-05T18:08:48.559756903Z stderr F I0105 18:08:48.559645       1 main.go:148] setting mtu 1500 for CNI 
+2026-01-05T18:08:48.559829323Z stderr F I0105 18:08:48.559665       1 main.go:178] kindnetd IP family: "ipv4"
+2026-01-05T18:08:48.559842223Z stderr F I0105 18:08:48.559768       1 main.go:182] noMask IPv4 subnets: [10.244.0.0/16]
+2026-01-05T18:08:48.96172828Z stderr F time="2026-01-05T18:08:48Z" level=info msg="Created plugin 10-kube-network-policies (kindnetd, handles RunPodSandbox,RemovePodSandbox)"
+2026-01-05T18:08:48.96337063Z stderr F I0105 18:08:48.961878       1 controller.go:377] "Starting controller" name="kube-network-policies"
+2026-01-05T18:08:48.96339194Z stderr F I0105 18:08:48.963044       1 controller.go:381] "Waiting for informer caches to sync"
+2026-01-05T18:08:48.96340254Z stderr F I0105 18:08:48.963062       1 shared_informer.go:350] "Waiting for caches to sync" controller="kube-network-policies"
+2026-01-05T18:08:48.96493936Z stderr F time="2026-01-05T18:08:48Z" level=info msg="Registering plugin 10-kube-network-policies..."
+2026-01-05T18:08:49.061997827Z stderr F time="2026-01-05T18:08:49Z" level=info msg="Configuring plugin 10-kube-network-policies for runtime containerd/v2.1.1..."
+2026-01-05T18:08:49.062023297Z stderr F time="2026-01-05T18:08:49Z" level=info msg="Started plugin 10-kube-network-policies..."
+2026-01-05T18:08:49.160270974Z stderr F I0105 18:08:49.160122       1 nri.go:56] Synchronized state with the runtime (6 pods, 6 containers)...
+2026-01-05T18:08:49.364032937Z stderr F I0105 18:08:49.363890       1 shared_informer.go:357] "Caches are synced" controller="kube-network-policies"
+2026-01-05T18:08:49.364057977Z stderr F I0105 18:08:49.363919       1 metrics.go:72] Registering metrics
+2026-01-05T18:08:49.364074897Z stderr F I0105 18:08:49.363989       1 controller.go:711] "Syncing nftables rules"
+2026-01-05T18:08:58.9632089Z stderr F I0105 18:08:58.963056       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-05T18:08:58.9632436Z stderr F I0105 18:08:58.963111       1 main.go:301] handling current node
+2026-01-05T18:09:08.964414402Z stderr F I0105 18:09:08.964275       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-05T18:09:08.964436292Z stderr F I0105 18:09:08.964310       1 main.go:301] handling current node
+2026-01-05T18:09:18.968323887Z stderr F I0105 18:09:18.968161       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-05T18:09:18.968363567Z stderr F I0105 18:09:18.968197       1 main.go:301] handling current node

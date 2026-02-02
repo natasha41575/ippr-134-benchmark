@@ -1,0 +1,4 @@
+2026-01-14T16:10:22.963529687Z stdout F /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+2026-01-14T16:10:22.963562977Z stdout F /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+2026-01-14T16:10:22.966173147Z stdout F /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+2026-01-14T16:10:22.995571286Z stdout F 10-listen-on-ipv6-by-default.sh: info: Getting the checksum of /etc/nginx/conf.d/default.conf

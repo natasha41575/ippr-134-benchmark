@@ -1,0 +1,4 @@
+2026-01-05T18:09:01.417245242Z stderr F time="2026-01-05T18:09:01Z" level=debug msg="Applied config: {\"nodePathMap\":[{\"node\":\"DEFAULT_PATH_FOR_NON_LISTED_NODES\",\"paths\":[\"/var/local-path-provisioner\"]}],\"storageClassConfigs\":null}" 
+2026-01-05T18:09:01.417420092Z stderr F time="2026-01-05T18:09:01Z" level=debug msg="Provisioner started" 
+2026-01-05T18:09:01.417437812Z stderr F I0105 18:09:01.417370       1 controller.go:824] "Starting provisioner controller" component="rancher.io/local-path_local-path-provisioner-5764d48875-chgt8_45d4eeed-468f-45dd-83d8-b4c8d80dcf80"
+2026-01-05T18:09:01.518399899Z stderr F I0105 18:09:01.518255       1 controller.go:873] "Started provisioner controller" component="rancher.io/local-path_local-path-provisioner-5764d48875-chgt8_45d4eeed-468f-45dd-83d8-b4c8d80dcf80"

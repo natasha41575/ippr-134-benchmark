@@ -1,0 +1,70 @@
+2026-02-02T22:38:37.743761731Z stdout F 
+2026-02-02T22:38:37.743860901Z stdout F   .   ____          _            __ _ _
+2026-02-02T22:38:37.743872421Z stdout F  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2026-02-02T22:38:37.743881091Z stdout F ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2026-02-02T22:38:37.743888701Z stdout F  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2026-02-02T22:38:37.743896311Z stdout F   '  |____| .__|_| |_|_| |_\__, | / / / /
+2026-02-02T22:38:37.743904041Z stdout F  =========|_|==============|___/=/_/_/_/
+2026-02-02T22:38:37.743911481Z stdout F 
+2026-02-02T22:38:37.745312181Z stdout F  :: Spring Boot ::                (v4.0.2)
+2026-02-02T22:38:37.745328831Z stdout F 
+2026-02-02T22:38:37.972162864Z stdout F INFO  PetClinicApplication - Starting PetClinicApplication using Java 17.0.17 with PID 1 (/app/classes started by root in /)
+2026-02-02T22:38:37.972444264Z stdout F DEBUG PetClinicApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-02T22:38:37.975839134Z stdout F INFO  PetClinicApplication - The following 2 profiles are active: "h2", "spring-data-jpa"
+2026-02-02T22:38:39.77606717Z stdout F INFO  Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-02-02T22:38:43.658991735Z stdout F INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-02T22:38:44.255660717Z stdout F INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 496 ms. Found 7 JPA repository interfaces.
+2026-02-02T22:38:47.267831037Z stdout F INFO  TomcatWebServer - Tomcat initialized with port 9966 (http)
+2026-02-02T22:38:47.355743364Z stdout F INFO  Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9966"]
+2026-02-02T22:38:47.355773644Z stdout F INFO  StandardService - Starting service [Tomcat]
+2026-02-02T22:38:47.355782944Z stdout F INFO  StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-02T22:38:47.660130245Z stdout F INFO  WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 9405 ms
+2026-02-02T22:38:48.662349436Z stdout F INFO  HikariDataSource - HikariPool-1 - Starting...
+2026-02-02T22:38:49.562512099Z stdout F INFO  HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:petclinic user=SA
+2026-02-02T22:38:49.563651019Z stdout F INFO  HikariDataSource - HikariPool-1 - Start completed.
+2026-02-02T22:38:50.169286701Z stdout F INFO  jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-02T22:38:50.454086002Z stdout F INFO  core - HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-02-02T22:38:52.333468706Z stdout F INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-02T22:38:52.449545173Z stdout F WARN  deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-02T22:38:52.467403462Z stdout F INFO  pooling - HHH10001005: Database info:
+2026-02-02T22:38:52.467433272Z stdout F 	Database JDBC URL [jdbc:h2:mem:petclinic]
+2026-02-02T22:38:52.468068172Z stdout F 	Database driver: H2 JDBC Driver
+2026-02-02T22:38:52.468085902Z stdout F 	Database dialect: H2Dialect
+2026-02-02T22:38:52.468094002Z stdout F 	Database version: 2.4.240
+2026-02-02T22:38:52.468101762Z stdout F 	Default catalog/schema: PETCLINIC/PUBLIC
+2026-02-02T22:38:52.468109242Z stdout F 	Autocommit mode: undefined/unknown
+2026-02-02T22:38:52.468117352Z stdout F 	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+2026-02-02T22:38:52.468125522Z stdout F 	JDBC fetch size: 100
+2026-02-02T22:38:52.468133742Z stdout F 	Pool: DataSourceConnectionProvider
+2026-02-02T22:38:52.468142192Z stdout F 	Minimum pool size: undefined/unknown
+2026-02-02T22:38:52.468150262Z stdout F 	Maximum pool size: undefined/unknown
+2026-02-02T22:38:54.460452683Z stdout F INFO  core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-02T22:38:54.597825639Z stdout F Hibernate: alter table if exists owners alter column first_name set data type varchar(255)
+2026-02-02T22:38:54.59788531Z stdout F Hibernate: alter table if exists owners alter column last_name set data type varchar(255)
+2026-02-02T22:38:54.597894879Z stdout F Hibernate: alter table if exists owners alter column city set data type varchar(255)
+2026-02-02T22:38:54.59790323Z stdout F Hibernate: alter table if exists owners alter column telephone set data type varchar(255)
+2026-02-02T22:38:54.59791117Z stdout F Hibernate: alter table if exists pets alter column name set data type varchar(255)
+2026-02-02T22:38:54.59791865Z stdout F Hibernate: alter table if exists roles alter column role set data type varchar(255)
+2026-02-02T22:38:54.597925959Z stdout F Hibernate: alter table if exists roles alter column username set data type varchar(255)
+2026-02-02T22:38:54.597933419Z stdout F Hibernate: alter table if exists specialties alter column name set data type varchar(255)
+2026-02-02T22:38:54.59794077Z stdout F Hibernate: alter table if exists types alter column name set data type varchar(255)
+2026-02-02T22:38:54.597947759Z stdout F Hibernate: alter table if exists users alter column username set data type varchar(255)
+2026-02-02T22:38:54.59795485Z stdout F Hibernate: alter table if exists vets alter column first_name set data type varchar(255)
+2026-02-02T22:38:54.597961999Z stdout F Hibernate: alter table if exists vets alter column last_name set data type varchar(255)
+2026-02-02T22:38:54.597969039Z stdout F Hibernate: alter table if exists roles drop constraint if exists UKgbujo9d06xbax50ht1lakf6v0
+2026-02-02T22:38:54.59797665Z stdout F Hibernate: alter table if exists roles add constraint UKgbujo9d06xbax50ht1lakf6v0 unique (username, role)
+2026-02-02T22:38:54.642017898Z stdout F INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T22:38:55.050384556Z stdout F INFO  QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-02T22:38:59.65507476Z stdout F WARN  UserDetailsServiceAutoConfiguration - 
+2026-02-02T22:38:59.65514957Z stdout F 
+2026-02-02T22:38:59.6551616Z stdout F Using generated security password: 52969020-5bad-4518-9cbe-51cf3276cd58
+2026-02-02T22:38:59.65517051Z stdout F 
+2026-02-02T22:38:59.65517915Z stdout F This generated password is for development use only. Your security configuration must be updated before running your application in production.
+2026-02-02T22:38:59.65518714Z stdout F 
+2026-02-02T22:38:59.66319908Z stdout F INFO  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-02-02T22:39:03.562994514Z stdout F INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-02-02T22:39:03.865743305Z stdout F INFO  Http11NioProtocol - Starting ProtocolHandler ["http-nio-9966"]
+2026-02-02T22:39:03.962700203Z stdout F INFO  TomcatWebServer - Tomcat started on port 9966 (http) with context path '/petclinic'
+2026-02-02T22:39:04.0508626Z stdout F INFO  PetClinicApplication - Started PetClinicApplication in 27.155 seconds (process running for 28.728)
+2026-02-02T22:39:04.248309444Z stdout F WARN  SpringDocAppInitializer - SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-02-02T22:39:04.248569904Z stdout F WARN  SpringDocAppInitializer - SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'

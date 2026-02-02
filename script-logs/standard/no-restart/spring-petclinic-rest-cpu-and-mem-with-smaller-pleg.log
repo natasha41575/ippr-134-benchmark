@@ -1,0 +1,3612 @@
+---------------------------------------------------------
+Iteration 1/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 568 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 446 ms
+---------------------------------------------------------
+Iteration 2/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 452 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 412 ms
+---------------------------------------------------------
+Iteration 3/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 443 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 1154 ms
+---------------------------------------------------------
+Iteration 4/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 469 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 543 ms
+---------------------------------------------------------
+Iteration 5/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 414 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 437 ms
+---------------------------------------------------------
+Iteration 6/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 394 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 435 ms
+---------------------------------------------------------
+Iteration 7/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 468 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 425 ms
+---------------------------------------------------------
+Iteration 8/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 329 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 338 ms
+---------------------------------------------------------
+Iteration 9/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 340 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 2481 ms
+---------------------------------------------------------
+Iteration 10/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 301 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 332 ms
+---------------------------------------------------------
+Iteration 11/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 293 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 297 ms
+---------------------------------------------------------
+Iteration 12/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 314 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 303 ms
+---------------------------------------------------------
+Iteration 13/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 296 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 285 ms
+---------------------------------------------------------
+Iteration 14/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 298 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 305 ms
+---------------------------------------------------------
+Iteration 15/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 294 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 320 ms
+---------------------------------------------------------
+Iteration 16/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 302 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 321 ms
+---------------------------------------------------------
+Iteration 17/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 322 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 295 ms
+---------------------------------------------------------
+Iteration 18/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 324 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 362 ms
+---------------------------------------------------------
+Iteration 19/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 303 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 321 ms
+---------------------------------------------------------
+Iteration 20/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 331 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 317 ms
+---------------------------------------------------------
+Iteration 21/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 349 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 359 ms
+---------------------------------------------------------
+Iteration 22/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 364 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 350 ms
+---------------------------------------------------------
+Iteration 23/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 371 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 379 ms
+---------------------------------------------------------
+Iteration 24/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 388 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 389 ms
+---------------------------------------------------------
+Iteration 25/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 371 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 372 ms
+---------------------------------------------------------
+Iteration 26/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 364 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 373 ms
+---------------------------------------------------------
+Iteration 27/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 360 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 353 ms
+---------------------------------------------------------
+Iteration 28/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 351 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 375 ms
+---------------------------------------------------------
+Iteration 29/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 360 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 348 ms
+---------------------------------------------------------
+Iteration 30/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 387 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 370 ms
+---------------------------------------------------------
+Iteration 31/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 346 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 370 ms
+---------------------------------------------------------
+Iteration 32/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 364 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 354 ms
+---------------------------------------------------------
+Iteration 33/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 362 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 357 ms
+---------------------------------------------------------
+Iteration 34/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 370 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 344 ms
+---------------------------------------------------------
+Iteration 35/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 351 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 372 ms
+---------------------------------------------------------
+Iteration 36/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 363 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 382 ms
+---------------------------------------------------------
+Iteration 37/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 397 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 377 ms
+---------------------------------------------------------
+Iteration 38/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 344 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 355 ms
+---------------------------------------------------------
+Iteration 39/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 351 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 362 ms
+---------------------------------------------------------
+Iteration 40/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 370 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 364 ms
+---------------------------------------------------------
+Iteration 41/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 354 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 369 ms
+---------------------------------------------------------
+Iteration 42/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 390 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 340 ms
+---------------------------------------------------------
+Iteration 43/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 364 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 367 ms
+---------------------------------------------------------
+Iteration 44/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 376 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 350 ms
+---------------------------------------------------------
+Iteration 45/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 356 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 367 ms
+---------------------------------------------------------
+Iteration 46/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 358 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 325 ms
+---------------------------------------------------------
+Iteration 47/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 363 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 357 ms
+---------------------------------------------------------
+Iteration 48/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 334 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 357 ms
+---------------------------------------------------------
+Iteration 49/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 352 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 374 ms
+---------------------------------------------------------
+Iteration 50/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 359 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 338 ms
+---------------------------------------------------------
+Iteration 51/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 365 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 367 ms
+---------------------------------------------------------
+Iteration 52/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 382 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 363 ms
+---------------------------------------------------------
+Iteration 53/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 352 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 372 ms
+---------------------------------------------------------
+Iteration 54/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 345 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 357 ms
+---------------------------------------------------------
+Iteration 55/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 349 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 341 ms
+---------------------------------------------------------
+Iteration 56/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 349 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 357 ms
+---------------------------------------------------------
+Iteration 57/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 353 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 372 ms
+---------------------------------------------------------
+Iteration 58/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 348 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 374 ms
+---------------------------------------------------------
+Iteration 59/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 379 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 385 ms
+---------------------------------------------------------
+Iteration 60/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 350 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 346 ms
+---------------------------------------------------------
+Iteration 61/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 355 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 340 ms
+---------------------------------------------------------
+Iteration 62/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 860 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 375 ms
+---------------------------------------------------------
+Iteration 63/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 366 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 380 ms
+---------------------------------------------------------
+Iteration 64/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 352 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 353 ms
+---------------------------------------------------------
+Iteration 65/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 361 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 376 ms
+---------------------------------------------------------
+Iteration 66/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 350 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 369 ms
+---------------------------------------------------------
+Iteration 67/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 365 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 366 ms
+---------------------------------------------------------
+Iteration 68/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 349 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 370 ms
+---------------------------------------------------------
+Iteration 69/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 371 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 352 ms
+---------------------------------------------------------
+Iteration 70/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 366 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 349 ms
+---------------------------------------------------------
+Iteration 71/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 335 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 365 ms
+---------------------------------------------------------
+Iteration 72/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 359 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 363 ms
+---------------------------------------------------------
+Iteration 73/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 342 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 357 ms
+---------------------------------------------------------
+Iteration 74/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 368 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 367 ms
+---------------------------------------------------------
+Iteration 75/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 358 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 340 ms
+---------------------------------------------------------
+Iteration 76/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 353 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 380 ms
+---------------------------------------------------------
+Iteration 77/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 422 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 367 ms
+---------------------------------------------------------
+Iteration 78/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 338 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 355 ms
+---------------------------------------------------------
+Iteration 79/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 349 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 369 ms
+---------------------------------------------------------
+Iteration 80/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 343 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 360 ms
+---------------------------------------------------------
+Iteration 81/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 383 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 361 ms
+---------------------------------------------------------
+Iteration 82/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 363 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 359 ms
+---------------------------------------------------------
+Iteration 83/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 354 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 357 ms
+---------------------------------------------------------
+Iteration 84/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 377 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 347 ms
+---------------------------------------------------------
+Iteration 85/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 366 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 374 ms
+---------------------------------------------------------
+Iteration 86/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 362 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 374 ms
+---------------------------------------------------------
+Iteration 87/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 360 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 358 ms
+---------------------------------------------------------
+Iteration 88/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 352 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 348 ms
+---------------------------------------------------------
+Iteration 89/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 355 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 361 ms
+---------------------------------------------------------
+Iteration 90/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 387 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 369 ms
+---------------------------------------------------------
+Iteration 91/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 376 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 337 ms
+---------------------------------------------------------
+Iteration 92/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 357 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 361 ms
+---------------------------------------------------------
+Iteration 93/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 372 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 371 ms
+---------------------------------------------------------
+Iteration 94/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 359 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 388 ms
+---------------------------------------------------------
+Iteration 95/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 371 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 365 ms
+---------------------------------------------------------
+Iteration 96/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 396 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 358 ms
+---------------------------------------------------------
+Iteration 97/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 375 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 363 ms
+---------------------------------------------------------
+Iteration 98/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 371 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 351 ms
+---------------------------------------------------------
+Iteration 99/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 375 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 390 ms
+---------------------------------------------------------
+Iteration 100/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 372 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 373 ms
+---------------------------------------------------------
+Iteration 101/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 343 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 375 ms
+---------------------------------------------------------
+Iteration 102/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 415 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 367 ms
+---------------------------------------------------------
+Iteration 103/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 386 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 379 ms
+---------------------------------------------------------
+Iteration 104/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 341 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 348 ms
+---------------------------------------------------------
+Iteration 105/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 371 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 361 ms
+---------------------------------------------------------
+Iteration 106/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 363 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 342 ms
+---------------------------------------------------------
+Iteration 107/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 362 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 370 ms
+---------------------------------------------------------
+Iteration 108/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 390 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 370 ms
+---------------------------------------------------------
+Iteration 109/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 392 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 357 ms
+---------------------------------------------------------
+Iteration 110/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 378 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 369 ms
+---------------------------------------------------------
+Iteration 111/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 354 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 379 ms
+---------------------------------------------------------
+Iteration 112/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 377 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 411 ms
+---------------------------------------------------------
+Iteration 113/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 373 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 356 ms
+---------------------------------------------------------
+Iteration 114/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 350 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 351 ms
+---------------------------------------------------------
+Iteration 115/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 357 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 354 ms
+---------------------------------------------------------
+Iteration 116/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 355 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 344 ms
+---------------------------------------------------------
+Iteration 117/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 398 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 360 ms
+---------------------------------------------------------
+Iteration 118/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 366 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 347 ms
+---------------------------------------------------------
+Iteration 119/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 335 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 429 ms
+---------------------------------------------------------
+Iteration 120/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 367 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 374 ms
+---------------------------------------------------------
+Iteration 121/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 339 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 351 ms
+---------------------------------------------------------
+Iteration 122/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 347 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 357 ms
+---------------------------------------------------------
+Iteration 123/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 338 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 343 ms
+---------------------------------------------------------
+Iteration 124/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 889 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 345 ms
+---------------------------------------------------------
+Iteration 125/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 351 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 351 ms
+---------------------------------------------------------
+Iteration 126/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 340 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 371 ms
+---------------------------------------------------------
+Iteration 127/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 346 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 346 ms
+---------------------------------------------------------
+Iteration 128/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 365 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 344 ms
+---------------------------------------------------------
+Iteration 129/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 349 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 344 ms
+---------------------------------------------------------
+Iteration 130/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 338 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 371 ms
+---------------------------------------------------------
+Iteration 131/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 341 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 336 ms
+---------------------------------------------------------
+Iteration 132/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 363 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 353 ms
+---------------------------------------------------------
+Iteration 133/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 358 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 354 ms
+---------------------------------------------------------
+Iteration 134/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 364 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 358 ms
+---------------------------------------------------------
+Iteration 135/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 366 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 346 ms
+---------------------------------------------------------
+Iteration 136/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 339 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 365 ms
+---------------------------------------------------------
+Iteration 137/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 356 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 377 ms
+---------------------------------------------------------
+Iteration 138/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 347 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 353 ms
+---------------------------------------------------------
+Iteration 139/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 359 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 361 ms
+---------------------------------------------------------
+Iteration 140/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 358 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 343 ms
+---------------------------------------------------------
+Iteration 141/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 368 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 333 ms
+---------------------------------------------------------
+Iteration 142/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 357 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 360 ms
+---------------------------------------------------------
+Iteration 143/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 355 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 374 ms
+---------------------------------------------------------
+Iteration 144/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 363 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 361 ms
+---------------------------------------------------------
+Iteration 145/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 349 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 356 ms
+---------------------------------------------------------
+Iteration 146/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 373 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 356 ms
+---------------------------------------------------------
+Iteration 147/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 373 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 353 ms
+---------------------------------------------------------
+Iteration 148/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 388 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 344 ms
+---------------------------------------------------------
+Iteration 149/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 370 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 371 ms
+---------------------------------------------------------
+Iteration 150/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 355 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 338 ms
+---------------------------------------------------------
+Iteration 151/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 384 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 356 ms
+---------------------------------------------------------
+Iteration 152/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 352 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 365 ms
+---------------------------------------------------------
+Iteration 153/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 373 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 364 ms
+---------------------------------------------------------
+Iteration 154/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 349 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 364 ms
+---------------------------------------------------------
+Iteration 155/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 362 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 340 ms
+---------------------------------------------------------
+Iteration 156/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 353 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 385 ms
+---------------------------------------------------------
+Iteration 157/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 371 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 466 ms
+---------------------------------------------------------
+Iteration 158/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 357 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 380 ms
+---------------------------------------------------------
+Iteration 159/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 349 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 375 ms
+---------------------------------------------------------
+Iteration 160/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 352 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 364 ms
+---------------------------------------------------------
+Iteration 161/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 363 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 377 ms
+---------------------------------------------------------
+Iteration 162/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 378 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 376 ms
+---------------------------------------------------------
+Iteration 163/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 369 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 356 ms
+---------------------------------------------------------
+Iteration 164/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 357 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 369 ms
+---------------------------------------------------------
+Iteration 165/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 343 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 335 ms
+---------------------------------------------------------
+Iteration 166/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 348 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 363 ms
+---------------------------------------------------------
+Iteration 167/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 357 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 350 ms
+---------------------------------------------------------
+Iteration 168/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 350 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 345 ms
+---------------------------------------------------------
+Iteration 169/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 354 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 372 ms
+---------------------------------------------------------
+Iteration 170/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 361 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 348 ms
+---------------------------------------------------------
+Iteration 171/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 367 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 388 ms
+---------------------------------------------------------
+Iteration 172/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 341 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 400 ms
+---------------------------------------------------------
+Iteration 173/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 365 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 345 ms
+---------------------------------------------------------
+Iteration 174/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 364 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 356 ms
+---------------------------------------------------------
+Iteration 175/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 351 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 366 ms
+---------------------------------------------------------
+Iteration 176/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 344 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 364 ms
+---------------------------------------------------------
+Iteration 177/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 352 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 376 ms
+---------------------------------------------------------
+Iteration 178/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 352 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 368 ms
+---------------------------------------------------------
+Iteration 179/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 355 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 420 ms
+---------------------------------------------------------
+Iteration 180/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 410 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 384 ms
+---------------------------------------------------------
+Iteration 181/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 425 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 348 ms
+---------------------------------------------------------
+Iteration 182/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 373 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 357 ms
+---------------------------------------------------------
+Iteration 183/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 380 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 367 ms
+---------------------------------------------------------
+Iteration 184/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 361 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 368 ms
+---------------------------------------------------------
+Iteration 185/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 347 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 344 ms
+---------------------------------------------------------
+Iteration 186/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 348 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 371 ms
+---------------------------------------------------------
+Iteration 187/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 338 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 351 ms
+---------------------------------------------------------
+Iteration 188/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 352 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 359 ms
+---------------------------------------------------------
+Iteration 189/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 361 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 346 ms
+---------------------------------------------------------
+Iteration 190/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 320 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 350 ms
+---------------------------------------------------------
+Iteration 191/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 349 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 346 ms
+---------------------------------------------------------
+Iteration 192/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 339 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 359 ms
+---------------------------------------------------------
+Iteration 193/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 347 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 361 ms
+---------------------------------------------------------
+Iteration 194/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 327 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 343 ms
+---------------------------------------------------------
+Iteration 195/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 344 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 339 ms
+---------------------------------------------------------
+Iteration 196/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 356 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 363 ms
+---------------------------------------------------------
+Iteration 197/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 330 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 369 ms
+---------------------------------------------------------
+Iteration 198/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 388 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 334 ms
+---------------------------------------------------------
+Iteration 199/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 362 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 359 ms
+---------------------------------------------------------
+Iteration 200/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 349 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 374 ms
+---------------------------------------------------------
+Iteration 201/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 363 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 352 ms
+---------------------------------------------------------
+Iteration 202/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 342 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 366 ms
+---------------------------------------------------------
+Iteration 203/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 354 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 339 ms
+---------------------------------------------------------
+Iteration 204/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 332 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 365 ms
+---------------------------------------------------------
+Iteration 205/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 351 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 350 ms
+---------------------------------------------------------
+Iteration 206/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 339 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 346 ms
+---------------------------------------------------------
+Iteration 207/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 343 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 347 ms
+---------------------------------------------------------
+Iteration 208/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 375 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 388 ms
+---------------------------------------------------------
+Iteration 209/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 348 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 351 ms
+---------------------------------------------------------
+Iteration 210/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 374 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 358 ms
+---------------------------------------------------------
+Iteration 211/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 338 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 362 ms
+---------------------------------------------------------
+Iteration 212/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 348 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 341 ms
+---------------------------------------------------------
+Iteration 213/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 354 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 345 ms
+---------------------------------------------------------
+Iteration 214/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 354 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 362 ms
+---------------------------------------------------------
+Iteration 215/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 346 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 352 ms
+---------------------------------------------------------
+Iteration 216/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 360 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 353 ms
+---------------------------------------------------------
+Iteration 217/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 352 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 388 ms
+---------------------------------------------------------
+Iteration 218/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 337 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 368 ms
+---------------------------------------------------------
+Iteration 219/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 377 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 331 ms
+---------------------------------------------------------
+Iteration 220/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 358 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 371 ms
+---------------------------------------------------------
+Iteration 221/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 358 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 339 ms
+---------------------------------------------------------
+Iteration 222/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 340 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 349 ms
+---------------------------------------------------------
+Iteration 223/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 355 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 346 ms
+---------------------------------------------------------
+Iteration 224/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 372 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 377 ms
+---------------------------------------------------------
+Iteration 225/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 417 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 356 ms
+---------------------------------------------------------
+Iteration 226/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 350 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 347 ms
+---------------------------------------------------------
+Iteration 227/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 348 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 363 ms
+---------------------------------------------------------
+Iteration 228/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 353 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 349 ms
+---------------------------------------------------------
+Iteration 229/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 367 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 341 ms
+---------------------------------------------------------
+Iteration 230/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 368 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 350 ms
+---------------------------------------------------------
+Iteration 231/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 371 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 350 ms
+---------------------------------------------------------
+Iteration 232/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 370 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 358 ms
+---------------------------------------------------------
+Iteration 233/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 342 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 352 ms
+---------------------------------------------------------
+Iteration 234/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 363 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 354 ms
+---------------------------------------------------------
+Iteration 235/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 358 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 363 ms
+---------------------------------------------------------
+Iteration 236/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 347 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 363 ms
+---------------------------------------------------------
+Iteration 237/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 342 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 354 ms
+---------------------------------------------------------
+Iteration 238/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 341 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 363 ms
+---------------------------------------------------------
+Iteration 239/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 389 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 363 ms
+---------------------------------------------------------
+Iteration 240/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 360 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 367 ms
+---------------------------------------------------------
+Iteration 241/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 423 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 348 ms
+---------------------------------------------------------
+Iteration 242/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 376 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 338 ms
+---------------------------------------------------------
+Iteration 243/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 348 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 347 ms
+---------------------------------------------------------
+Iteration 244/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 369 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 343 ms
+---------------------------------------------------------
+Iteration 245/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 381 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 368 ms
+---------------------------------------------------------
+Iteration 246/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 346 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 332 ms
+---------------------------------------------------------
+Iteration 247/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 294 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 322 ms
+---------------------------------------------------------
+Iteration 248/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 303 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 303 ms
+---------------------------------------------------------
+Iteration 249/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 319 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 285 ms
+---------------------------------------------------------
+Iteration 250/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 299 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 310 ms
+---------------------------------------------------------
+Iteration 251/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 327 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 315 ms
+---------------------------------------------------------
+Iteration 252/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 308 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 297 ms
+---------------------------------------------------------
+Iteration 253/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 308 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 297 ms
+---------------------------------------------------------
+Iteration 254/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 301 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 322 ms
+---------------------------------------------------------
+Iteration 255/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 283 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 312 ms
+---------------------------------------------------------
+Iteration 256/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 304 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 286 ms
+---------------------------------------------------------
+Iteration 257/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 314 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 289 ms
+---------------------------------------------------------
+Iteration 258/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 308 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 279 ms
+---------------------------------------------------------
+Iteration 259/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 306 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 304 ms
+---------------------------------------------------------
+Iteration 260/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 295 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 294 ms
+---------------------------------------------------------
+Iteration 261/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 291 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 298 ms
+---------------------------------------------------------
+Iteration 262/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 316 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 289 ms
+---------------------------------------------------------
+Iteration 263/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 315 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 290 ms
+---------------------------------------------------------
+Iteration 264/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 290 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 298 ms
+---------------------------------------------------------
+Iteration 265/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 313 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 305 ms
+---------------------------------------------------------
+Iteration 266/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 308 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 300 ms
+---------------------------------------------------------
+Iteration 267/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 294 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 321 ms
+---------------------------------------------------------
+Iteration 268/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 314 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 290 ms
+---------------------------------------------------------
+Iteration 269/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 411 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 289 ms
+---------------------------------------------------------
+Iteration 270/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 301 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 311 ms
+---------------------------------------------------------
+Iteration 271/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 295 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 288 ms
+---------------------------------------------------------
+Iteration 272/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 313 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 298 ms
+---------------------------------------------------------
+Iteration 273/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 297 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 314 ms
+---------------------------------------------------------
+Iteration 274/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 315 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 315 ms
+---------------------------------------------------------
+Iteration 275/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 306 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 304 ms
+---------------------------------------------------------
+Iteration 276/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 303 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 302 ms
+---------------------------------------------------------
+Iteration 277/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 293 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 297 ms
+---------------------------------------------------------
+Iteration 278/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 303 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 317 ms
+---------------------------------------------------------
+Iteration 279/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 302 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 312 ms
+---------------------------------------------------------
+Iteration 280/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 307 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 293 ms
+---------------------------------------------------------
+Iteration 281/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 320 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 289 ms
+---------------------------------------------------------
+Iteration 282/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 313 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 333 ms
+---------------------------------------------------------
+Iteration 283/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 311 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 289 ms
+---------------------------------------------------------
+Iteration 284/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 300 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 301 ms
+---------------------------------------------------------
+Iteration 285/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 296 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 270 ms
+---------------------------------------------------------
+Iteration 286/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 319 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 297 ms
+---------------------------------------------------------
+Iteration 287/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 287 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 297 ms
+---------------------------------------------------------
+Iteration 288/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 310 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 292 ms
+---------------------------------------------------------
+Iteration 289/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 278 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 306 ms
+---------------------------------------------------------
+Iteration 290/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 305 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 300 ms
+---------------------------------------------------------
+Iteration 291/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 290 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 324 ms
+---------------------------------------------------------
+Iteration 292/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 286 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 302 ms
+---------------------------------------------------------
+Iteration 293/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 299 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 300 ms
+---------------------------------------------------------
+Iteration 294/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 304 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 311 ms
+---------------------------------------------------------
+Iteration 295/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 328 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 288 ms
+---------------------------------------------------------
+Iteration 296/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 303 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 310 ms
+---------------------------------------------------------
+Iteration 297/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 318 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 317 ms
+---------------------------------------------------------
+Iteration 298/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 320 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 332 ms
+---------------------------------------------------------
+Iteration 299/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 294 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 295 ms
+---------------------------------------------------------
+Iteration 300/300
+increasing CPU 1000m -> 1150m and mem 2Gi -> 3Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 115000 and Mem: 3221225472 (3Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+upscale resize succeeded after 296 ms
+decreasing CPU 1150m -> 1000m and mem 3Gi -> 2Gi
+pod/spring-petclinic-rest patched
+Waiting for CPU: 100000 and Mem: 2147483648 (2Gi)...
+SUCCESS: Both CPU and Memory cgroups updated.
+downscale resize succeeded after 302 ms
+
+=========================================================
+FINAL COMBINED BENCHMARK RESULTS (300 Iterations)
+=========================================================
+UPSCALE (1000m/2Gi -> 1150m/3Gi):
+  p50: 353 ms
+  p90: 383 ms
+
+DOWNSCALE (1150m/3Gi -> 1000m/2Gi):
+  p50: 354 ms
+  p90: 377 ms
+=========================================================

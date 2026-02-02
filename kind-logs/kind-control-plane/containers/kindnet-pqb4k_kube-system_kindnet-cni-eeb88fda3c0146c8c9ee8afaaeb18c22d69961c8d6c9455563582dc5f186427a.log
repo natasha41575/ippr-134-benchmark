@@ -1,0 +1,42 @@
+2026-01-14T16:02:17.691736446Z stderr F I0114 16:02:17.691515       1 main.go:390] probe TCP address kind-control-plane:6443
+2026-01-14T16:02:17.692989046Z stderr F I0114 16:02:17.692897       1 main.go:109] connected to apiserver: https://kind-control-plane:6443
+2026-01-14T16:02:17.693151286Z stderr F I0114 16:02:17.693063       1 main.go:139] hostIP = 192.168.8.2
+2026-01-14T16:02:17.693166296Z stderr F podIP = 192.168.8.2
+2026-01-14T16:02:17.693257336Z stderr F I0114 16:02:17.693183       1 main.go:148] setting mtu 1500 for CNI 
+2026-01-14T16:02:17.693272806Z stderr F I0114 16:02:17.693202       1 main.go:178] kindnetd IP family: "ipv4"
+2026-01-14T16:02:17.693281986Z stderr F I0114 16:02:17.693225       1 main.go:182] noMask IPv4 subnets: [10.244.0.0/16]
+2026-01-14T16:02:18.187752083Z stderr F time="2026-01-14T16:02:18Z" level=info msg="Created plugin 10-kube-network-policies (kindnetd, handles RunPodSandbox,RemovePodSandbox)"
+2026-01-14T16:02:18.188659523Z stderr F I0114 16:02:18.188547       1 controller.go:377] "Starting controller" name="kube-network-policies"
+2026-01-14T16:02:18.188722183Z stderr F I0114 16:02:18.188664       1 controller.go:381] "Waiting for informer caches to sync"
+2026-01-14T16:02:18.188812523Z stderr F I0114 16:02:18.188753       1 shared_informer.go:350] "Waiting for caches to sync" controller="kube-network-policies"
+2026-01-14T16:02:18.188968573Z stderr F time="2026-01-14T16:02:18Z" level=info msg="Registering plugin 10-kube-network-policies..."
+2026-01-14T16:02:18.387065658Z stderr F time="2026-01-14T16:02:18Z" level=info msg="Configuring plugin 10-kube-network-policies for runtime containerd/v2.1.1..."
+2026-01-14T16:02:18.387706588Z stderr F time="2026-01-14T16:02:18Z" level=info msg="Started plugin 10-kube-network-policies..."
+2026-01-14T16:02:18.585262003Z stderr F I0114 16:02:18.585146       1 shared_informer.go:357] "Caches are synced" controller="kube-network-policies"
+2026-01-14T16:02:18.585289212Z stderr F I0114 16:02:18.585179       1 metrics.go:72] Registering metrics
+2026-01-14T16:02:18.585309903Z stderr F I0114 16:02:18.585248       1 controller.go:711] "Syncing nftables rules"
+2026-01-14T16:02:18.587192292Z stderr F I0114 16:02:18.587097       1 nri.go:56] Synchronized state with the runtime (6 pods, 6 containers)...
+2026-01-14T16:02:28.188961449Z stderr F I0114 16:02:28.188829       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-14T16:02:28.189006158Z stderr F I0114 16:02:28.188876       1 main.go:301] handling current node
+2026-01-14T16:02:38.189546976Z stderr F I0114 16:02:38.189407       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-14T16:02:38.189574266Z stderr F I0114 16:02:38.189443       1 main.go:301] handling current node
+2026-01-14T16:02:48.194570163Z stderr F I0114 16:02:48.194426       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-14T16:02:48.194602583Z stderr F I0114 16:02:48.194462       1 main.go:301] handling current node
+2026-01-14T16:02:58.191265622Z stderr F I0114 16:02:58.191131       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-14T16:02:58.191292632Z stderr F I0114 16:02:58.191160       1 main.go:301] handling current node
+2026-01-14T16:03:08.192461392Z stderr F I0114 16:03:08.192311       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-14T16:03:08.192500572Z stderr F I0114 16:03:08.192346       1 main.go:301] handling current node
+2026-01-14T16:03:18.188755171Z stderr F I0114 16:03:18.188491       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-14T16:03:18.188779741Z stderr F I0114 16:03:18.188529       1 main.go:301] handling current node
+2026-01-14T16:03:28.188656773Z stderr F I0114 16:03:28.188509       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-14T16:03:28.188689933Z stderr F I0114 16:03:28.188553       1 main.go:301] handling current node
+2026-01-14T16:03:38.189242345Z stderr F I0114 16:03:38.189110       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-14T16:03:38.189287545Z stderr F I0114 16:03:38.189146       1 main.go:301] handling current node
+2026-01-14T16:03:48.18856841Z stderr F I0114 16:03:48.188409       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-14T16:03:48.18860267Z stderr F I0114 16:03:48.188447       1 main.go:301] handling current node
+2026-01-14T16:03:58.193706564Z stderr F I0114 16:03:58.193565       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-14T16:03:58.193737775Z stderr F I0114 16:03:58.193596       1 main.go:301] handling current node
+2026-01-14T16:04:08.188544069Z stderr F I0114 16:04:08.188412       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-14T16:04:08.188589199Z stderr F I0114 16:04:08.188452       1 main.go:301] handling current node
+2026-01-14T16:04:18.188752186Z stderr F I0114 16:04:18.188580       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-14T16:04:18.188793966Z stderr F I0114 16:04:18.188616       1 main.go:301] handling current node

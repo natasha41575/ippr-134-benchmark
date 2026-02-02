@@ -1,0 +1,676 @@
+2026-01-27T19:29:22.554886554Z stderr F I0127 19:29:22.554635       1 main.go:390] probe TCP address kind-control-plane:6443
+2026-01-27T19:29:22.556721334Z stderr F I0127 19:29:22.556605       1 main.go:109] connected to apiserver: https://kind-control-plane:6443
+2026-01-27T19:29:22.556922304Z stderr F I0127 19:29:22.556831       1 main.go:139] hostIP = 192.168.8.2
+2026-01-27T19:29:22.556933334Z stderr F podIP = 192.168.8.2
+2026-01-27T19:29:22.557058944Z stderr F I0127 19:29:22.556964       1 main.go:148] setting mtu 1500 for CNI 
+2026-01-27T19:29:22.557070174Z stderr F I0127 19:29:22.556987       1 main.go:178] kindnetd IP family: "ipv4"
+2026-01-27T19:29:22.557078214Z stderr F I0127 19:29:22.557012       1 main.go:182] noMask IPv4 subnets: [10.244.0.0/16]
+2026-01-27T19:29:23.060053356Z stderr F time="2026-01-27T19:29:23Z" level=info msg="Created plugin 10-kube-network-policies (kindnetd, handles RunPodSandbox,RemovePodSandbox)"
+2026-01-27T19:29:23.061024416Z stderr F I0127 19:29:23.060876       1 controller.go:377] "Starting controller" name="kube-network-policies"
+2026-01-27T19:29:23.061912796Z stderr F I0127 19:29:23.061756       1 controller.go:381] "Waiting for informer caches to sync"
+2026-01-27T19:29:23.061930596Z stderr F I0127 19:29:23.061799       1 shared_informer.go:350] "Waiting for caches to sync" controller="kube-network-policies"
+2026-01-27T19:29:23.155185595Z stderr F time="2026-01-27T19:29:23Z" level=info msg="Registering plugin 10-kube-network-policies..."
+2026-01-27T19:29:23.256899003Z stderr F time="2026-01-27T19:29:23Z" level=info msg="Configuring plugin 10-kube-network-policies for runtime containerd/v2.1.1..."
+2026-01-27T19:29:23.256938473Z stderr F time="2026-01-27T19:29:23Z" level=info msg="Started plugin 10-kube-network-policies..."
+2026-01-27T19:29:23.553594318Z stderr F I0127 19:29:23.553475       1 nri.go:56] Synchronized state with the runtime (6 pods, 6 containers)...
+2026-01-27T19:29:23.562836978Z stderr F I0127 19:29:23.562710       1 shared_informer.go:357] "Caches are synced" controller="kube-network-policies"
+2026-01-27T19:29:23.562863288Z stderr F I0127 19:29:23.562732       1 metrics.go:72] Registering metrics
+2026-01-27T19:29:23.562873588Z stderr F I0127 19:29:23.562770       1 controller.go:711] "Syncing nftables rules"
+2026-01-27T19:29:33.063951223Z stderr F I0127 19:29:33.063777       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:29:33.063981763Z stderr F I0127 19:29:33.063835       1 main.go:301] handling current node
+2026-01-27T19:29:43.064147128Z stderr F I0127 19:29:43.064006       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:29:43.064186798Z stderr F I0127 19:29:43.064039       1 main.go:301] handling current node
+2026-01-27T19:29:53.069082334Z stderr F I0127 19:29:53.068958       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:29:53.069112774Z stderr F I0127 19:29:53.068999       1 main.go:301] handling current node
+2026-01-27T19:30:03.060473978Z stderr F I0127 19:30:03.060328       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:30:03.060511748Z stderr F I0127 19:30:03.060360       1 main.go:301] handling current node
+2026-01-27T19:30:13.061945741Z stderr F I0127 19:30:13.061825       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:30:13.061986011Z stderr F I0127 19:30:13.061864       1 main.go:301] handling current node
+2026-01-27T19:30:23.061106816Z stderr F I0127 19:30:23.060896       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:30:23.061144586Z stderr F I0127 19:30:23.060946       1 main.go:301] handling current node
+2026-01-27T19:30:33.068157535Z stderr F I0127 19:30:33.068027       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:30:33.068187995Z stderr F I0127 19:30:33.068065       1 main.go:301] handling current node
+2026-01-27T19:30:43.066581266Z stderr F I0127 19:30:43.066432       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:30:43.066613766Z stderr F I0127 19:30:43.066479       1 main.go:301] handling current node
+2026-01-27T19:30:53.060820385Z stderr F I0127 19:30:53.060647       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:30:53.060863255Z stderr F I0127 19:30:53.060690       1 main.go:301] handling current node
+2026-01-27T19:31:03.061268404Z stderr F I0127 19:31:03.061127       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:31:03.061316134Z stderr F I0127 19:31:03.061159       1 main.go:301] handling current node
+2026-01-27T19:31:13.065262591Z stderr F I0127 19:31:13.065136       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:31:13.065292871Z stderr F I0127 19:31:13.065169       1 main.go:301] handling current node
+2026-01-27T19:31:23.060270526Z stderr F I0127 19:31:23.060136       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:31:23.060309536Z stderr F I0127 19:31:23.060171       1 main.go:301] handling current node
+2026-01-27T19:31:33.060339541Z stderr F I0127 19:31:33.060185       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:31:33.060376352Z stderr F I0127 19:31:33.060234       1 main.go:301] handling current node
+2026-01-27T19:31:43.068142347Z stderr F I0127 19:31:43.068020       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:31:43.068234567Z stderr F I0127 19:31:43.068054       1 main.go:301] handling current node
+2026-01-27T19:31:53.060577263Z stderr F I0127 19:31:53.060384       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:31:53.060615153Z stderr F I0127 19:31:53.060421       1 main.go:301] handling current node
+2026-01-27T19:32:03.060201435Z stderr F I0127 19:32:03.060096       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:32:03.060237745Z stderr F I0127 19:32:03.060133       1 main.go:301] handling current node
+2026-01-27T19:32:13.06818255Z stderr F I0127 19:32:13.068048       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:32:13.06822208Z stderr F I0127 19:32:13.068083       1 main.go:301] handling current node
+2026-01-27T19:32:23.060616903Z stderr F I0127 19:32:23.060461       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:32:23.060661803Z stderr F I0127 19:32:23.060499       1 main.go:301] handling current node
+2026-01-27T19:32:33.067129985Z stderr F I0127 19:32:33.066995       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:32:33.067155796Z stderr F I0127 19:32:33.067026       1 main.go:301] handling current node
+2026-01-27T19:32:43.068556678Z stderr F I0127 19:32:43.068435       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:32:43.068588088Z stderr F I0127 19:32:43.068474       1 main.go:301] handling current node
+2026-01-27T19:32:53.068163169Z stderr F I0127 19:32:53.068032       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:32:53.068193619Z stderr F I0127 19:32:53.068072       1 main.go:301] handling current node
+2026-01-27T19:33:03.06401611Z stderr F I0127 19:33:03.063861       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:33:03.064109339Z stderr F I0127 19:33:03.063892       1 main.go:301] handling current node
+2026-01-27T19:33:13.068258031Z stderr F I0127 19:33:13.068064       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:33:13.068301601Z stderr F I0127 19:33:13.068109       1 main.go:301] handling current node
+2026-01-27T19:33:23.06764332Z stderr F I0127 19:33:23.067524       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:33:23.06767657Z stderr F I0127 19:33:23.067559       1 main.go:301] handling current node
+2026-01-27T19:33:33.060846907Z stderr F I0127 19:33:33.060689       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:33:33.060879367Z stderr F I0127 19:33:33.060735       1 main.go:301] handling current node
+2026-01-27T19:33:43.068106933Z stderr F I0127 19:33:43.067995       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:33:43.068161764Z stderr F I0127 19:33:43.068032       1 main.go:301] handling current node
+2026-01-27T19:33:53.060688059Z stderr F I0127 19:33:53.060563       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:33:53.060712799Z stderr F I0127 19:33:53.060594       1 main.go:301] handling current node
+2026-01-27T19:34:03.064034497Z stderr F I0127 19:34:03.063840       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:34:03.064066047Z stderr F I0127 19:34:03.063887       1 main.go:301] handling current node
+2026-01-27T19:34:13.061807164Z stderr F I0127 19:34:13.061607       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:34:13.061865624Z stderr F I0127 19:34:13.061690       1 main.go:301] handling current node
+2026-01-27T19:34:23.068122141Z stderr F I0127 19:34:23.067984       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:34:23.068155281Z stderr F I0127 19:34:23.068014       1 main.go:301] handling current node
+2026-01-27T19:34:33.060883197Z stderr F I0127 19:34:33.060751       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:34:33.060923177Z stderr F I0127 19:34:33.060795       1 main.go:301] handling current node
+2026-01-27T19:34:43.068437741Z stderr F I0127 19:34:43.068288       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:34:43.06847663Z stderr F I0127 19:34:43.068323       1 main.go:301] handling current node
+2026-01-27T19:34:53.068139185Z stderr F I0127 19:34:53.067988       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:34:53.068182955Z stderr F I0127 19:34:53.068029       1 main.go:301] handling current node
+2026-01-27T19:35:03.068124859Z stderr F I0127 19:35:03.067998       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:35:03.068153319Z stderr F I0127 19:35:03.068030       1 main.go:301] handling current node
+2026-01-27T19:35:13.061115531Z stderr F I0127 19:35:13.060976       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:35:13.061152421Z stderr F I0127 19:35:13.061018       1 main.go:301] handling current node
+2026-01-27T19:35:23.066636835Z stderr F I0127 19:35:23.066497       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:35:23.066674344Z stderr F I0127 19:35:23.066537       1 main.go:301] handling current node
+2026-01-27T19:35:33.067980716Z stderr F I0127 19:35:33.067812       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:35:33.068023525Z stderr F I0127 19:35:33.067843       1 main.go:301] handling current node
+2026-01-27T19:35:43.066264487Z stderr F I0127 19:35:43.066131       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:35:43.066303507Z stderr F I0127 19:35:43.066166       1 main.go:301] handling current node
+2026-01-27T19:35:53.06101706Z stderr F I0127 19:35:53.060873       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:35:53.06105392Z stderr F I0127 19:35:53.060905       1 main.go:301] handling current node
+2026-01-27T19:36:03.06016597Z stderr F I0127 19:36:03.060059       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:36:03.06020697Z stderr F I0127 19:36:03.060100       1 main.go:301] handling current node
+2026-01-27T19:36:13.061262091Z stderr F I0127 19:36:13.061126       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:36:13.061293241Z stderr F I0127 19:36:13.061167       1 main.go:301] handling current node
+2026-01-27T19:36:23.060443181Z stderr F I0127 19:36:23.060301       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:36:23.060477941Z stderr F I0127 19:36:23.060333       1 main.go:301] handling current node
+2026-01-27T19:36:33.064328601Z stderr F I0127 19:36:33.064183       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:36:33.064363051Z stderr F I0127 19:36:33.064219       1 main.go:301] handling current node
+2026-01-27T19:36:43.063820602Z stderr F I0127 19:36:43.063663       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:36:43.063853542Z stderr F I0127 19:36:43.063697       1 main.go:301] handling current node
+2026-01-27T19:36:53.060911081Z stderr F I0127 19:36:53.060763       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:36:53.060945441Z stderr F I0127 19:36:53.060814       1 main.go:301] handling current node
+2026-01-27T19:37:03.06018918Z stderr F I0127 19:37:03.060058       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:37:03.06022262Z stderr F I0127 19:37:03.060093       1 main.go:301] handling current node
+2026-01-27T19:37:13.060870688Z stderr F I0127 19:37:13.060750       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:37:13.060902108Z stderr F I0127 19:37:13.060803       1 main.go:301] handling current node
+2026-01-27T19:37:23.060255516Z stderr F I0127 19:37:23.060092       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:37:23.060306816Z stderr F I0127 19:37:23.060173       1 main.go:301] handling current node
+2026-01-27T19:37:33.061782296Z stderr F I0127 19:37:33.061628       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:37:33.061823386Z stderr F I0127 19:37:33.061671       1 main.go:301] handling current node
+2026-01-27T19:37:43.060968534Z stderr F I0127 19:37:43.060816       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:37:43.061013964Z stderr F I0127 19:37:43.060856       1 main.go:301] handling current node
+2026-01-27T19:37:53.060959602Z stderr F I0127 19:37:53.060825       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:37:53.061000122Z stderr F I0127 19:37:53.060856       1 main.go:301] handling current node
+2026-01-27T19:38:03.060787899Z stderr F I0127 19:38:03.060634       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:38:03.06082599Z stderr F I0127 19:38:03.060672       1 main.go:301] handling current node
+2026-01-27T19:38:13.060371917Z stderr F I0127 19:38:13.060231       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:38:13.060415327Z stderr F I0127 19:38:13.060273       1 main.go:301] handling current node
+2026-01-27T19:38:23.060198415Z stderr F I0127 19:38:23.060044       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:38:23.060241375Z stderr F I0127 19:38:23.060103       1 main.go:301] handling current node
+2026-01-27T19:38:33.068139969Z stderr F I0127 19:38:33.067999       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:38:33.068171729Z stderr F I0127 19:38:33.068030       1 main.go:301] handling current node
+2026-01-27T19:38:43.068132465Z stderr F I0127 19:38:43.067994       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:38:43.068164555Z stderr F I0127 19:38:43.068032       1 main.go:301] handling current node
+2026-01-27T19:38:53.060706909Z stderr F I0127 19:38:53.060543       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:38:53.060747279Z stderr F I0127 19:38:53.060585       1 main.go:301] handling current node
+2026-01-27T19:39:03.061702815Z stderr F I0127 19:39:03.061576       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:39:03.061738745Z stderr F I0127 19:39:03.061608       1 main.go:301] handling current node
+2026-01-27T19:39:13.06021301Z stderr F I0127 19:39:13.060058       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:39:13.06024556Z stderr F I0127 19:39:13.060090       1 main.go:301] handling current node
+2026-01-27T19:39:23.060231005Z stderr F I0127 19:39:23.060077       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:39:23.060265185Z stderr F I0127 19:39:23.060126       1 main.go:301] handling current node
+2026-01-27T19:39:33.06911962Z stderr F I0127 19:39:33.068990       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:39:33.069150091Z stderr F I0127 19:39:33.069022       1 main.go:301] handling current node
+2026-01-27T19:39:43.060291085Z stderr F I0127 19:39:43.060147       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:39:43.060329695Z stderr F I0127 19:39:43.060177       1 main.go:301] handling current node
+2026-01-27T19:39:53.06020228Z stderr F I0127 19:39:53.060066       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:39:53.0602541Z stderr F I0127 19:39:53.060108       1 main.go:301] handling current node
+2026-01-27T19:40:03.061446152Z stderr F I0127 19:40:03.061312       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:40:03.061485232Z stderr F I0127 19:40:03.061349       1 main.go:301] handling current node
+2026-01-27T19:40:13.060983934Z stderr F I0127 19:40:13.060823       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:40:13.061021454Z stderr F I0127 19:40:13.060865       1 main.go:301] handling current node
+2026-01-27T19:40:23.060191637Z stderr F I0127 19:40:23.060058       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:40:23.060231157Z stderr F I0127 19:40:23.060093       1 main.go:301] handling current node
+2026-01-27T19:40:33.061903139Z stderr F I0127 19:40:33.061765       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:40:33.061944079Z stderr F I0127 19:40:33.061811       1 main.go:301] handling current node
+2026-01-27T19:40:43.060695292Z stderr F I0127 19:40:43.060546       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:40:43.060732322Z stderr F I0127 19:40:43.060584       1 main.go:301] handling current node
+2026-01-27T19:40:53.060800023Z stderr F I0127 19:40:53.060670       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:40:53.060833523Z stderr F I0127 19:40:53.060704       1 main.go:301] handling current node
+2026-01-27T19:41:03.061044024Z stderr F I0127 19:41:03.060892       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:41:03.061080594Z stderr F I0127 19:41:03.060943       1 main.go:301] handling current node
+2026-01-27T19:41:13.060648855Z stderr F I0127 19:41:13.060511       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:41:13.060688415Z stderr F I0127 19:41:13.060549       1 main.go:301] handling current node
+2026-01-27T19:41:23.060807314Z stderr F I0127 19:41:23.060676       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:41:23.060840985Z stderr F I0127 19:41:23.060701       1 main.go:301] handling current node
+2026-01-27T19:41:33.060320357Z stderr F I0127 19:41:33.060163       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:41:33.060357937Z stderr F I0127 19:41:33.060219       1 main.go:301] handling current node
+2026-01-27T19:41:43.066109767Z stderr F I0127 19:41:43.066006       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:41:43.066149927Z stderr F I0127 19:41:43.066045       1 main.go:301] handling current node
+2026-01-27T19:41:53.061324407Z stderr F I0127 19:41:53.061183       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:41:53.061359587Z stderr F I0127 19:41:53.061220       1 main.go:301] handling current node
+2026-01-27T19:42:03.060633126Z stderr F I0127 19:42:03.060460       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:42:03.060671066Z stderr F I0127 19:42:03.060536       1 main.go:301] handling current node
+2026-01-27T19:42:13.060749586Z stderr F I0127 19:42:13.060595       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:42:13.060791566Z stderr F I0127 19:42:13.060634       1 main.go:301] handling current node
+2026-01-27T19:42:23.069026097Z stderr F I0127 19:42:23.068867       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:42:23.069065447Z stderr F I0127 19:42:23.068909       1 main.go:301] handling current node
+2026-01-27T19:42:33.061259068Z stderr F I0127 19:42:33.061124       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:42:33.061318928Z stderr F I0127 19:42:33.061156       1 main.go:301] handling current node
+2026-01-27T19:42:43.066731347Z stderr F I0127 19:42:43.066599       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:42:43.066769657Z stderr F I0127 19:42:43.066636       1 main.go:301] handling current node
+2026-01-27T19:42:53.060614278Z stderr F I0127 19:42:53.060464       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:42:53.060650108Z stderr F I0127 19:42:53.060505       1 main.go:301] handling current node
+2026-01-27T19:43:03.060219248Z stderr F I0127 19:43:03.060056       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:43:03.060251817Z stderr F I0127 19:43:03.060119       1 main.go:301] handling current node
+2026-01-27T19:43:13.061214016Z stderr F I0127 19:43:13.061068       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:43:13.061254996Z stderr F I0127 19:43:13.061132       1 main.go:301] handling current node
+2026-01-27T19:43:23.060581986Z stderr F I0127 19:43:23.060441       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:43:23.060620906Z stderr F I0127 19:43:23.060472       1 main.go:301] handling current node
+2026-01-27T19:43:33.063218915Z stderr F I0127 19:43:33.063061       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:43:33.063253245Z stderr F I0127 19:43:33.063128       1 main.go:301] handling current node
+2026-01-27T19:43:43.068155065Z stderr F I0127 19:43:43.068027       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:43:43.068196535Z stderr F I0127 19:43:43.068067       1 main.go:301] handling current node
+2026-01-27T19:43:53.061265193Z stderr F I0127 19:43:53.061115       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:43:53.061309233Z stderr F I0127 19:43:53.061150       1 main.go:301] handling current node
+2026-01-27T19:44:03.060874461Z stderr F I0127 19:44:03.060710       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:44:03.06091575Z stderr F I0127 19:44:03.060751       1 main.go:301] handling current node
+2026-01-27T19:44:13.060209159Z stderr F I0127 19:44:13.060068       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:44:13.060249049Z stderr F I0127 19:44:13.060109       1 main.go:301] handling current node
+2026-01-27T19:44:23.062038927Z stderr F I0127 19:44:23.061907       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:44:23.062088717Z stderr F I0127 19:44:23.061946       1 main.go:301] handling current node
+2026-01-27T19:44:33.064272815Z stderr F I0127 19:44:33.064134       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:44:33.064314105Z stderr F I0127 19:44:33.064165       1 main.go:301] handling current node
+2026-01-27T19:44:43.061298094Z stderr F I0127 19:44:43.061174       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:44:43.061350384Z stderr F I0127 19:44:43.061210       1 main.go:301] handling current node
+2026-01-27T19:44:53.064252619Z stderr F I0127 19:44:53.064114       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:44:53.064296649Z stderr F I0127 19:44:53.064145       1 main.go:301] handling current node
+2026-01-27T19:45:03.061528566Z stderr F I0127 19:45:03.061393       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:45:03.061569746Z stderr F I0127 19:45:03.061428       1 main.go:301] handling current node
+2026-01-27T19:45:13.061699433Z stderr F I0127 19:45:13.061530       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:45:13.061738613Z stderr F I0127 19:45:13.061586       1 main.go:301] handling current node
+2026-01-27T19:45:23.060917461Z stderr F I0127 19:45:23.060770       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:45:23.060954061Z stderr F I0127 19:45:23.060805       1 main.go:301] handling current node
+2026-01-27T19:45:33.064158798Z stderr F I0127 19:45:33.064030       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:45:33.064203188Z stderr F I0127 19:45:33.064072       1 main.go:301] handling current node
+2026-01-27T19:45:43.061680095Z stderr F I0127 19:45:43.061535       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:45:43.061725955Z stderr F I0127 19:45:43.061574       1 main.go:301] handling current node
+2026-01-27T19:45:53.068159341Z stderr F I0127 19:45:53.068029       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:45:53.068184261Z stderr F I0127 19:45:53.068064       1 main.go:301] handling current node
+2026-01-27T19:46:03.065211367Z stderr F I0127 19:46:03.065077       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:46:03.065249937Z stderr F I0127 19:46:03.065112       1 main.go:301] handling current node
+2026-01-27T19:46:13.060475314Z stderr F I0127 19:46:13.060313       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:46:13.060513894Z stderr F I0127 19:46:13.060364       1 main.go:301] handling current node
+2026-01-27T19:46:23.063000031Z stderr F I0127 19:46:23.062824       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:46:23.063044661Z stderr F I0127 19:46:23.062863       1 main.go:301] handling current node
+2026-01-27T19:46:33.061041836Z stderr F I0127 19:46:33.060919       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:46:33.061080926Z stderr F I0127 19:46:33.060959       1 main.go:301] handling current node
+2026-01-27T19:46:43.060312042Z stderr F I0127 19:46:43.060180       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:46:43.060345082Z stderr F I0127 19:46:43.060232       1 main.go:301] handling current node
+2026-01-27T19:46:53.06101297Z stderr F I0127 19:46:53.060872       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:46:53.061044Z stderr F I0127 19:46:53.060923       1 main.go:301] handling current node
+2026-01-27T19:47:03.061188566Z stderr F I0127 19:47:03.061052       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:47:03.061231546Z stderr F I0127 19:47:03.061087       1 main.go:301] handling current node
+2026-01-27T19:47:13.064322781Z stderr F I0127 19:47:13.064185       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:47:13.064358651Z stderr F I0127 19:47:13.064223       1 main.go:301] handling current node
+2026-01-27T19:47:23.060291276Z stderr F I0127 19:47:23.060174       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:47:23.060339066Z stderr F I0127 19:47:23.060207       1 main.go:301] handling current node
+2026-01-27T19:47:33.060688333Z stderr F I0127 19:47:33.060504       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:47:33.060729053Z stderr F I0127 19:47:33.060544       1 main.go:301] handling current node
+2026-01-27T19:47:43.069179438Z stderr F I0127 19:47:43.069052       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:47:43.069217808Z stderr F I0127 19:47:43.069084       1 main.go:301] handling current node
+2026-01-27T19:47:53.060690424Z stderr F I0127 19:47:53.060553       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:47:53.060732924Z stderr F I0127 19:47:53.060592       1 main.go:301] handling current node
+2026-01-27T19:48:03.064163779Z stderr F I0127 19:48:03.064027       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:48:03.064198069Z stderr F I0127 19:48:03.064058       1 main.go:301] handling current node
+2026-01-27T19:48:13.068158022Z stderr F I0127 19:48:13.068020       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:48:13.068189362Z stderr F I0127 19:48:13.068052       1 main.go:301] handling current node
+2026-01-27T19:48:23.060343504Z stderr F I0127 19:48:23.060203       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:48:23.060381574Z stderr F I0127 19:48:23.060242       1 main.go:301] handling current node
+2026-01-27T19:48:33.0641607Z stderr F I0127 19:48:33.064029       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:48:33.06419624Z stderr F I0127 19:48:33.064060       1 main.go:301] handling current node
+2026-01-27T19:48:43.061014945Z stderr F I0127 19:48:43.060868       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:48:43.061047085Z stderr F I0127 19:48:43.060909       1 main.go:301] handling current node
+2026-01-27T19:48:53.064165105Z stderr F I0127 19:48:53.064041       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:48:53.064201805Z stderr F I0127 19:48:53.064090       1 main.go:301] handling current node
+2026-01-27T19:49:03.062059002Z stderr F I0127 19:49:03.061905       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:49:03.062100471Z stderr F I0127 19:49:03.061963       1 main.go:301] handling current node
+2026-01-27T19:49:13.068133276Z stderr F I0127 19:49:13.068010       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:49:13.068172386Z stderr F I0127 19:49:13.068042       1 main.go:301] handling current node
+2026-01-27T19:49:23.064130323Z stderr F I0127 19:49:23.063996       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:49:23.064160983Z stderr F I0127 19:49:23.064029       1 main.go:301] handling current node
+2026-01-27T19:49:33.06386844Z stderr F I0127 19:49:33.063748       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:49:33.06390046Z stderr F I0127 19:49:33.063780       1 main.go:301] handling current node
+2026-01-27T19:49:43.063416133Z stderr F I0127 19:49:43.063281       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:49:43.063457353Z stderr F I0127 19:49:43.063317       1 main.go:301] handling current node
+2026-01-27T19:49:53.061264602Z stderr F I0127 19:49:53.061133       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:49:53.061304042Z stderr F I0127 19:49:53.061169       1 main.go:301] handling current node
+2026-01-27T19:50:03.064766708Z stderr F I0127 19:50:03.064601       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:50:03.064813738Z stderr F I0127 19:50:03.064635       1 main.go:301] handling current node
+2026-01-27T19:50:13.06815822Z stderr F I0127 19:50:13.068022       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:50:13.06819323Z stderr F I0127 19:50:13.068054       1 main.go:301] handling current node
+2026-01-27T19:50:23.064249248Z stderr F I0127 19:50:23.064044       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:50:23.064287468Z stderr F I0127 19:50:23.064081       1 main.go:301] handling current node
+2026-01-27T19:50:33.06413632Z stderr F I0127 19:50:33.064011       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:50:33.06417032Z stderr F I0127 19:50:33.064051       1 main.go:301] handling current node
+2026-01-27T19:50:43.063756051Z stderr F I0127 19:50:43.063614       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:50:43.063795641Z stderr F I0127 19:50:43.063647       1 main.go:301] handling current node
+2026-01-27T19:50:53.060765596Z stderr F I0127 19:50:53.060630       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:50:53.060793086Z stderr F I0127 19:50:53.060663       1 main.go:301] handling current node
+2026-01-27T19:51:03.063299066Z stderr F I0127 19:51:03.063180       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:51:03.063332696Z stderr F I0127 19:51:03.063208       1 main.go:301] handling current node
+2026-01-27T19:51:13.06362117Z stderr F I0127 19:51:13.063497       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:51:13.06367057Z stderr F I0127 19:51:13.063540       1 main.go:301] handling current node
+2026-01-27T19:51:23.061955279Z stderr F I0127 19:51:23.061765       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:51:23.062009339Z stderr F I0127 19:51:23.061810       1 main.go:301] handling current node
+2026-01-27T19:51:33.061090985Z stderr F I0127 19:51:33.060916       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:51:33.061129285Z stderr F I0127 19:51:33.060957       1 main.go:301] handling current node
+2026-01-27T19:51:43.063162306Z stderr F I0127 19:51:43.063029       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:51:43.063197326Z stderr F I0127 19:51:43.063069       1 main.go:301] handling current node
+2026-01-27T19:51:53.060504682Z stderr F I0127 19:51:53.060339       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:51:53.060543502Z stderr F I0127 19:51:53.060385       1 main.go:301] handling current node
+2026-01-27T19:52:03.068167621Z stderr F I0127 19:52:03.068037       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:52:03.068204551Z stderr F I0127 19:52:03.068076       1 main.go:301] handling current node
+2026-01-27T19:52:13.064301606Z stderr F I0127 19:52:13.064179       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:52:13.064341896Z stderr F I0127 19:52:13.064208       1 main.go:301] handling current node
+2026-01-27T19:52:23.060851695Z stderr F I0127 19:52:23.060703       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:52:23.060894004Z stderr F I0127 19:52:23.060739       1 main.go:301] handling current node
+2026-01-27T19:52:33.065508418Z stderr F I0127 19:52:33.065371       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:52:33.065538958Z stderr F I0127 19:52:33.065421       1 main.go:301] handling current node
+2026-01-27T19:52:43.064148767Z stderr F I0127 19:52:43.064026       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:52:43.064182897Z stderr F I0127 19:52:43.064055       1 main.go:301] handling current node
+2026-01-27T19:52:53.061787329Z stderr F I0127 19:52:53.061641       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:52:53.06182812Z stderr F I0127 19:52:53.061681       1 main.go:301] handling current node
+2026-01-27T19:53:03.064154677Z stderr F I0127 19:53:03.064034       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:53:03.064186786Z stderr F I0127 19:53:03.064069       1 main.go:301] handling current node
+2026-01-27T19:53:13.066596006Z stderr F I0127 19:53:13.066470       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:53:13.066627616Z stderr F I0127 19:53:13.066503       1 main.go:301] handling current node
+2026-01-27T19:53:23.060268142Z stderr F I0127 19:53:23.060122       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:53:23.060303812Z stderr F I0127 19:53:23.060169       1 main.go:301] handling current node
+2026-01-27T19:53:33.061237652Z stderr F I0127 19:53:33.061063       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:53:33.061275952Z stderr F I0127 19:53:33.061125       1 main.go:301] handling current node
+2026-01-27T19:53:43.060301344Z stderr F I0127 19:53:43.060147       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:53:43.060342664Z stderr F I0127 19:53:43.060196       1 main.go:301] handling current node
+2026-01-27T19:53:53.060642271Z stderr F I0127 19:53:53.060497       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:53:53.060681181Z stderr F I0127 19:53:53.060559       1 main.go:301] handling current node
+2026-01-27T19:54:03.068155851Z stderr F I0127 19:54:03.068034       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:54:03.068190781Z stderr F I0127 19:54:03.068075       1 main.go:301] handling current node
+2026-01-27T19:54:13.060706026Z stderr F I0127 19:54:13.060558       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:54:13.060746676Z stderr F I0127 19:54:13.060596       1 main.go:301] handling current node
+2026-01-27T19:54:23.061849925Z stderr F I0127 19:54:23.061694       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:54:23.061905455Z stderr F I0127 19:54:23.061731       1 main.go:301] handling current node
+2026-01-27T19:54:33.061208116Z stderr F I0127 19:54:33.061060       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:54:33.061255676Z stderr F I0127 19:54:33.061114       1 main.go:301] handling current node
+2026-01-27T19:54:43.06414771Z stderr F I0127 19:54:43.064009       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:54:43.064173581Z stderr F I0127 19:54:43.064048       1 main.go:301] handling current node
+2026-01-27T19:54:53.061089839Z stderr F I0127 19:54:53.060927       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:54:53.061128659Z stderr F I0127 19:54:53.060990       1 main.go:301] handling current node
+2026-01-27T19:55:03.06179227Z stderr F I0127 19:55:03.061655       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:55:03.061834221Z stderr F I0127 19:55:03.061689       1 main.go:301] handling current node
+2026-01-27T19:55:13.066360465Z stderr F I0127 19:55:13.066238       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:55:13.066393515Z stderr F I0127 19:55:13.066274       1 main.go:301] handling current node
+2026-01-27T19:55:23.062439392Z stderr F I0127 19:55:23.062321       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:55:23.062470752Z stderr F I0127 19:55:23.062349       1 main.go:301] handling current node
+2026-01-27T19:55:33.060270044Z stderr F I0127 19:55:33.060127       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:55:33.060306164Z stderr F I0127 19:55:33.060171       1 main.go:301] handling current node
+2026-01-27T19:55:43.064285919Z stderr F I0127 19:55:43.064157       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:55:43.064324029Z stderr F I0127 19:55:43.064189       1 main.go:301] handling current node
+2026-01-27T19:55:53.060225897Z stderr F I0127 19:55:53.060077       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:55:53.060252437Z stderr F I0127 19:55:53.060120       1 main.go:301] handling current node
+2026-01-27T19:56:03.065089817Z stderr F I0127 19:56:03.064955       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:56:03.065120317Z stderr F I0127 19:56:03.064985       1 main.go:301] handling current node
+2026-01-27T19:56:13.060674601Z stderr F I0127 19:56:13.060542       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:56:13.060700121Z stderr F I0127 19:56:13.060577       1 main.go:301] handling current node
+2026-01-27T19:56:23.062581907Z stderr F I0127 19:56:23.062448       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:56:23.062612967Z stderr F I0127 19:56:23.062481       1 main.go:301] handling current node
+2026-01-27T19:56:33.061982717Z stderr F I0127 19:56:33.061442       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:56:33.062019267Z stderr F I0127 19:56:33.061482       1 main.go:301] handling current node
+2026-01-27T19:56:43.064255689Z stderr F I0127 19:56:43.064085       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:56:43.064285549Z stderr F I0127 19:56:43.064115       1 main.go:301] handling current node
+2026-01-27T19:56:53.061122574Z stderr F I0127 19:56:53.060942       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:56:53.061145734Z stderr F I0127 19:56:53.060998       1 main.go:301] handling current node
+2026-01-27T19:57:03.060226622Z stderr F I0127 19:57:03.060078       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:57:03.060264152Z stderr F I0127 19:57:03.060116       1 main.go:301] handling current node
+2026-01-27T19:57:13.061148451Z stderr F I0127 19:57:13.060998       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:57:13.061198931Z stderr F I0127 19:57:13.061088       1 main.go:301] handling current node
+2026-01-27T19:57:23.060749575Z stderr F I0127 19:57:23.060599       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:57:23.060781125Z stderr F I0127 19:57:23.060630       1 main.go:301] handling current node
+2026-01-27T19:57:33.060883139Z stderr F I0127 19:57:33.060716       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:57:33.060918079Z stderr F I0127 19:57:33.060762       1 main.go:301] handling current node
+2026-01-27T19:57:43.061181487Z stderr F I0127 19:57:43.061034       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:57:43.061222707Z stderr F I0127 19:57:43.061086       1 main.go:301] handling current node
+2026-01-27T19:57:53.061075856Z stderr F I0127 19:57:53.060930       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:57:53.061109496Z stderr F I0127 19:57:53.060967       1 main.go:301] handling current node
+2026-01-27T19:58:03.061301888Z stderr F I0127 19:58:03.061160       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:58:03.061341788Z stderr F I0127 19:58:03.061211       1 main.go:301] handling current node
+2026-01-27T19:58:13.064145464Z stderr F I0127 19:58:13.064020       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:58:13.064178834Z stderr F I0127 19:58:13.064056       1 main.go:301] handling current node
+2026-01-27T19:58:23.060638272Z stderr F I0127 19:58:23.060506       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:58:23.060671592Z stderr F I0127 19:58:23.060542       1 main.go:301] handling current node
+2026-01-27T19:58:33.060248022Z stderr F I0127 19:58:33.060085       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:58:33.060280782Z stderr F I0127 19:58:33.060127       1 main.go:301] handling current node
+2026-01-27T19:58:43.061841384Z stderr F I0127 19:58:43.061700       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:58:43.061885614Z stderr F I0127 19:58:43.061741       1 main.go:301] handling current node
+2026-01-27T19:58:53.060232917Z stderr F I0127 19:58:53.060084       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:58:53.060268717Z stderr F I0127 19:58:53.060126       1 main.go:301] handling current node
+2026-01-27T19:59:03.060223643Z stderr F I0127 19:59:03.060078       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:59:03.060255752Z stderr F I0127 19:59:03.060109       1 main.go:301] handling current node
+2026-01-27T19:59:13.061763261Z stderr F I0127 19:59:13.061624       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:59:13.061806461Z stderr F I0127 19:59:13.061664       1 main.go:301] handling current node
+2026-01-27T19:59:23.06107404Z stderr F I0127 19:59:23.060940       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:59:23.06111233Z stderr F I0127 19:59:23.060975       1 main.go:301] handling current node
+2026-01-27T19:59:33.060297242Z stderr F I0127 19:59:33.060151       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:59:33.060337682Z stderr F I0127 19:59:33.060188       1 main.go:301] handling current node
+2026-01-27T19:59:43.060467347Z stderr F I0127 19:59:43.060320       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:59:43.060504737Z stderr F I0127 19:59:43.060353       1 main.go:301] handling current node
+2026-01-27T19:59:53.060930095Z stderr F I0127 19:59:53.060774       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T19:59:53.060968515Z stderr F I0127 19:59:53.060825       1 main.go:301] handling current node
+2026-01-27T20:00:03.062869104Z stderr F I0127 20:00:03.062745       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:00:03.062900744Z stderr F I0127 20:00:03.062784       1 main.go:301] handling current node
+2026-01-27T20:00:13.063317093Z stderr F I0127 20:00:13.063194       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:00:13.063370333Z stderr F I0127 20:00:13.063234       1 main.go:301] handling current node
+2026-01-27T20:00:23.060835556Z stderr F I0127 20:00:23.060695       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:00:23.060865856Z stderr F I0127 20:00:23.060734       1 main.go:301] handling current node
+2026-01-27T20:00:33.060490109Z stderr F I0127 20:00:33.060361       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:00:33.060523629Z stderr F I0127 20:00:33.060409       1 main.go:301] handling current node
+2026-01-27T20:00:43.062499703Z stderr F I0127 20:00:43.062370       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:00:43.062530094Z stderr F I0127 20:00:43.062401       1 main.go:301] handling current node
+2026-01-27T20:00:53.060189671Z stderr F I0127 20:00:53.060059       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:00:53.060227471Z stderr F I0127 20:00:53.060105       1 main.go:301] handling current node
+2026-01-27T20:01:03.060232771Z stderr F I0127 20:01:03.060058       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:01:03.06027054Z stderr F I0127 20:01:03.060113       1 main.go:301] handling current node
+2026-01-27T20:01:13.061269181Z stderr F I0127 20:01:13.061107       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:01:13.061313211Z stderr F I0127 20:01:13.061159       1 main.go:301] handling current node
+2026-01-27T20:01:23.060211961Z stderr F I0127 20:01:23.060079       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:01:23.060250801Z stderr F I0127 20:01:23.060108       1 main.go:301] handling current node
+2026-01-27T20:01:33.063519744Z stderr F I0127 20:01:33.063394       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:01:33.063548704Z stderr F I0127 20:01:33.063438       1 main.go:301] handling current node
+2026-01-27T20:01:43.0627219Z stderr F I0127 20:01:43.062534       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:01:43.06276166Z stderr F I0127 20:01:43.062593       1 main.go:301] handling current node
+2026-01-27T20:01:53.060783635Z stderr F I0127 20:01:53.060627       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:01:53.060826045Z stderr F I0127 20:01:53.060664       1 main.go:301] handling current node
+2026-01-27T20:02:03.060759165Z stderr F I0127 20:02:03.060589       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:02:03.060790056Z stderr F I0127 20:02:03.060626       1 main.go:301] handling current node
+2026-01-27T20:02:13.062096704Z stderr F I0127 20:02:13.061954       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:02:13.062129075Z stderr F I0127 20:02:13.062005       1 main.go:301] handling current node
+2026-01-27T20:02:23.060277817Z stderr F I0127 20:02:23.060145       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:02:23.060314697Z stderr F I0127 20:02:23.060175       1 main.go:301] handling current node
+2026-01-27T20:02:33.06125853Z stderr F I0127 20:02:33.061135       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:02:33.06129396Z stderr F I0127 20:02:33.061164       1 main.go:301] handling current node
+2026-01-27T20:02:43.061850216Z stderr F I0127 20:02:43.061705       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:02:43.061891676Z stderr F I0127 20:02:43.061748       1 main.go:301] handling current node
+2026-01-27T20:02:53.068140884Z stderr F I0127 20:02:53.068014       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:02:53.068176084Z stderr F I0127 20:02:53.068047       1 main.go:301] handling current node
+2026-01-27T20:03:03.068207601Z stderr F I0127 20:03:03.068044       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:03:03.068244121Z stderr F I0127 20:03:03.068083       1 main.go:301] handling current node
+2026-01-27T20:03:13.060223819Z stderr F I0127 20:03:13.060078       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:03:13.060266929Z stderr F I0127 20:03:13.060108       1 main.go:301] handling current node
+2026-01-27T20:03:23.061063227Z stderr F I0127 20:03:23.060895       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:03:23.061092697Z stderr F I0127 20:03:23.060931       1 main.go:301] handling current node
+2026-01-27T20:03:33.060923969Z stderr F I0127 20:03:33.060794       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:03:33.060957769Z stderr F I0127 20:03:33.060841       1 main.go:301] handling current node
+2026-01-27T20:03:43.062737331Z stderr F I0127 20:03:43.062605       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:03:43.062768091Z stderr F I0127 20:03:43.062642       1 main.go:301] handling current node
+2026-01-27T20:03:53.068193027Z stderr F I0127 20:03:53.068067       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:03:53.068225998Z stderr F I0127 20:03:53.068103       1 main.go:301] handling current node
+2026-01-27T20:04:03.06815799Z stderr F I0127 20:04:03.068020       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:04:03.06819323Z stderr F I0127 20:04:03.068062       1 main.go:301] handling current node
+2026-01-27T20:04:13.060377747Z stderr F I0127 20:04:13.060233       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:04:13.060413597Z stderr F I0127 20:04:13.060286       1 main.go:301] handling current node
+2026-01-27T20:04:23.060843433Z stderr F I0127 20:04:23.060691       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:04:23.060877303Z stderr F I0127 20:04:23.060723       1 main.go:301] handling current node
+2026-01-27T20:04:33.064645955Z stderr F I0127 20:04:33.064509       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:04:33.064686785Z stderr F I0127 20:04:33.064547       1 main.go:301] handling current node
+2026-01-27T20:04:43.060284247Z stderr F I0127 20:04:43.060151       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:04:43.060321367Z stderr F I0127 20:04:43.060183       1 main.go:301] handling current node
+2026-01-27T20:04:53.061590716Z stderr F I0127 20:04:53.061433       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:04:53.061642416Z stderr F I0127 20:04:53.061466       1 main.go:301] handling current node
+2026-01-27T20:05:03.068149899Z stderr F I0127 20:05:03.068023       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:05:03.068185059Z stderr F I0127 20:05:03.068060       1 main.go:301] handling current node
+2026-01-27T20:05:13.060233252Z stderr F I0127 20:05:13.060103       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:05:13.060276102Z stderr F I0127 20:05:13.060140       1 main.go:301] handling current node
+2026-01-27T20:05:23.063509816Z stderr F I0127 20:05:23.063380       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:05:23.063547026Z stderr F I0127 20:05:23.063410       1 main.go:301] handling current node
+2026-01-27T20:05:33.060313059Z stderr F I0127 20:05:33.060145       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:05:33.060349829Z stderr F I0127 20:05:33.060212       1 main.go:301] handling current node
+2026-01-27T20:05:43.061943825Z stderr F I0127 20:05:43.061768       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:05:43.061980085Z stderr F I0127 20:05:43.061820       1 main.go:301] handling current node
+2026-01-27T20:05:53.068149319Z stderr F I0127 20:05:53.068020       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:05:53.068181629Z stderr F I0127 20:05:53.068062       1 main.go:301] handling current node
+2026-01-27T20:06:03.068150795Z stderr F I0127 20:06:03.068032       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:06:03.068192335Z stderr F I0127 20:06:03.068064       1 main.go:301] handling current node
+2026-01-27T20:06:13.060215096Z stderr F I0127 20:06:13.060051       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:06:13.060249696Z stderr F I0127 20:06:13.060108       1 main.go:301] handling current node
+2026-01-27T20:06:23.068135944Z stderr F I0127 20:06:23.068003       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:06:23.068172084Z stderr F I0127 20:06:23.068033       1 main.go:301] handling current node
+2026-01-27T20:06:33.060241086Z stderr F I0127 20:06:33.060095       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:06:33.060302806Z stderr F I0127 20:06:33.060133       1 main.go:301] handling current node
+2026-01-27T20:06:43.060667315Z stderr F I0127 20:06:43.060513       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:06:43.060702815Z stderr F I0127 20:06:43.060565       1 main.go:301] handling current node
+2026-01-27T20:06:53.06693056Z stderr F I0127 20:06:53.066797       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:06:53.06696125Z stderr F I0127 20:06:53.066831       1 main.go:301] handling current node
+2026-01-27T20:07:03.061213746Z stderr F I0127 20:07:03.061041       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:07:03.061257116Z stderr F I0127 20:07:03.061072       1 main.go:301] handling current node
+2026-01-27T20:07:13.0607963Z stderr F I0127 20:07:13.060663       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:07:13.06083945Z stderr F I0127 20:07:13.060716       1 main.go:301] handling current node
+2026-01-27T20:07:23.061054504Z stderr F I0127 20:07:23.060891       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:07:23.061093314Z stderr F I0127 20:07:23.060930       1 main.go:301] handling current node
+2026-01-27T20:07:33.061240491Z stderr F I0127 20:07:33.061104       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:07:33.061279001Z stderr F I0127 20:07:33.061137       1 main.go:301] handling current node
+2026-01-27T20:07:43.060416642Z stderr F I0127 20:07:43.060282       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:07:43.060449722Z stderr F I0127 20:07:43.060323       1 main.go:301] handling current node
+2026-01-27T20:07:53.060260455Z stderr F I0127 20:07:53.060128       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:07:53.060301465Z stderr F I0127 20:07:53.060159       1 main.go:301] handling current node
+2026-01-27T20:08:03.060229427Z stderr F I0127 20:08:03.060079       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:08:03.060267967Z stderr F I0127 20:08:03.060121       1 main.go:301] handling current node
+2026-01-27T20:08:13.064320033Z stderr F I0127 20:08:13.064198       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:08:13.064351303Z stderr F I0127 20:08:13.064228       1 main.go:301] handling current node
+2026-01-27T20:08:23.060621752Z stderr F I0127 20:08:23.060477       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:08:23.060658422Z stderr F I0127 20:08:23.060512       1 main.go:301] handling current node
+2026-01-27T20:08:33.061573887Z stderr F I0127 20:08:33.061440       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:08:33.061614997Z stderr F I0127 20:08:33.061490       1 main.go:301] handling current node
+2026-01-27T20:08:43.06176978Z stderr F I0127 20:08:43.061628       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:08:43.06180258Z stderr F I0127 20:08:43.061684       1 main.go:301] handling current node
+2026-01-27T20:08:53.060919283Z stderr F I0127 20:08:53.060796       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:08:53.060967883Z stderr F I0127 20:08:53.060826       1 main.go:301] handling current node
+2026-01-27T20:09:03.064551552Z stderr F I0127 20:09:03.064420       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:09:03.064595262Z stderr F I0127 20:09:03.064460       1 main.go:301] handling current node
+2026-01-27T20:09:13.064325953Z stderr F I0127 20:09:13.064193       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:09:13.064373763Z stderr F I0127 20:09:13.064225       1 main.go:301] handling current node
+2026-01-27T20:09:23.060213709Z stderr F I0127 20:09:23.060071       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:09:23.060248189Z stderr F I0127 20:09:23.060121       1 main.go:301] handling current node
+2026-01-27T20:09:33.061135259Z stderr F I0127 20:09:33.060990       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:09:33.06117777Z stderr F I0127 20:09:33.061035       1 main.go:301] handling current node
+2026-01-27T20:09:43.065990318Z stderr F I0127 20:09:43.065867       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:09:43.066027648Z stderr F I0127 20:09:43.065898       1 main.go:301] handling current node
+2026-01-27T20:09:53.060356529Z stderr F I0127 20:09:53.060208       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:09:53.060401599Z stderr F I0127 20:09:53.060249       1 main.go:301] handling current node
+2026-01-27T20:10:03.060980052Z stderr F I0127 20:10:03.060832       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:10:03.061016812Z stderr F I0127 20:10:03.060875       1 main.go:301] handling current node
+2026-01-27T20:10:13.061302447Z stderr F I0127 20:10:13.061157       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:10:13.061342247Z stderr F I0127 20:10:13.061190       1 main.go:301] handling current node
+2026-01-27T20:10:23.061267789Z stderr F I0127 20:10:23.061113       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:10:23.061314389Z stderr F I0127 20:10:23.061152       1 main.go:301] handling current node
+2026-01-27T20:10:33.060836773Z stderr F I0127 20:10:33.060703       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:10:33.060865653Z stderr F I0127 20:10:33.060751       1 main.go:301] handling current node
+2026-01-27T20:10:43.064287666Z stderr F I0127 20:10:43.064150       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:10:43.064318466Z stderr F I0127 20:10:43.064203       1 main.go:301] handling current node
+2026-01-27T20:10:53.061060571Z stderr F I0127 20:10:53.060924       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:10:53.061104202Z stderr F I0127 20:10:53.060954       1 main.go:301] handling current node
+2026-01-27T20:11:03.062555197Z stderr F I0127 20:11:03.062427       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:11:03.062592067Z stderr F I0127 20:11:03.062461       1 main.go:301] handling current node
+2026-01-27T20:11:13.060503904Z stderr F I0127 20:11:13.060360       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:11:13.060545114Z stderr F I0127 20:11:13.060400       1 main.go:301] handling current node
+2026-01-27T20:11:23.060353621Z stderr F I0127 20:11:23.060241       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:11:23.060400381Z stderr F I0127 20:11:23.060271       1 main.go:301] handling current node
+2026-01-27T20:11:33.061250588Z stderr F I0127 20:11:33.061117       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:11:33.061288788Z stderr F I0127 20:11:33.061159       1 main.go:301] handling current node
+2026-01-27T20:11:43.062238126Z stderr F I0127 20:11:43.062114       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:11:43.062276506Z stderr F I0127 20:11:43.062164       1 main.go:301] handling current node
+2026-01-27T20:11:53.061239494Z stderr F I0127 20:11:53.061117       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:11:53.061283744Z stderr F I0127 20:11:53.061152       1 main.go:301] handling current node
+2026-01-27T20:12:03.060243863Z stderr F I0127 20:12:03.060080       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:12:03.060309363Z stderr F I0127 20:12:03.060118       1 main.go:301] handling current node
+2026-01-27T20:12:13.061190604Z stderr F I0127 20:12:13.061042       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:12:13.061221744Z stderr F I0127 20:12:13.061078       1 main.go:301] handling current node
+2026-01-27T20:12:23.061273682Z stderr F I0127 20:12:23.061154       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:12:23.061314362Z stderr F I0127 20:12:23.061183       1 main.go:301] handling current node
+2026-01-27T20:12:33.060204121Z stderr F I0127 20:12:33.060057       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:12:33.060246681Z stderr F I0127 20:12:33.060102       1 main.go:301] handling current node
+2026-01-27T20:12:43.064326732Z stderr F I0127 20:12:43.064142       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:12:43.064356812Z stderr F I0127 20:12:43.064202       1 main.go:301] handling current node
+2026-01-27T20:12:53.060996123Z stderr F I0127 20:12:53.060839       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:12:53.061034172Z stderr F I0127 20:12:53.060896       1 main.go:301] handling current node
+2026-01-27T20:13:03.060232065Z stderr F I0127 20:13:03.060068       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:13:03.060264025Z stderr F I0127 20:13:03.060105       1 main.go:301] handling current node
+2026-01-27T20:13:13.064130967Z stderr F I0127 20:13:13.063995       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:13:13.064160776Z stderr F I0127 20:13:13.064024       1 main.go:301] handling current node
+2026-01-27T20:13:23.060199249Z stderr F I0127 20:13:23.060051       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:13:23.060242189Z stderr F I0127 20:13:23.060112       1 main.go:301] handling current node
+2026-01-27T20:13:33.060178181Z stderr F I0127 20:13:33.060061       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:13:33.060215421Z stderr F I0127 20:13:33.060099       1 main.go:301] handling current node
+2026-01-27T20:13:43.065278604Z stderr F I0127 20:13:43.065144       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:13:43.065312164Z stderr F I0127 20:13:43.065173       1 main.go:301] handling current node
+2026-01-27T20:13:53.068124508Z stderr F I0127 20:13:53.067989       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:13:53.068162638Z stderr F I0127 20:13:53.068028       1 main.go:301] handling current node
+2026-01-27T20:14:03.06388719Z stderr F I0127 20:14:03.063750       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:14:03.06394453Z stderr F I0127 20:14:03.063783       1 main.go:301] handling current node
+2026-01-27T20:14:13.061279085Z stderr F I0127 20:14:13.061159       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:14:13.061321225Z stderr F I0127 20:14:13.061188       1 main.go:301] handling current node
+2026-01-27T20:14:23.0608173Z stderr F I0127 20:14:23.060653       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:14:23.06085462Z stderr F I0127 20:14:23.060689       1 main.go:301] handling current node
+2026-01-27T20:14:33.060223044Z stderr F I0127 20:14:33.060071       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:14:33.060263384Z stderr F I0127 20:14:33.060107       1 main.go:301] handling current node
+2026-01-27T20:14:43.06125Z stderr F I0127 20:14:43.061119       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:14:43.06128743Z stderr F I0127 20:14:43.061165       1 main.go:301] handling current node
+2026-01-27T20:14:53.067573363Z stderr F I0127 20:14:53.067444       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:14:53.067604163Z stderr F I0127 20:14:53.067481       1 main.go:301] handling current node
+2026-01-27T20:15:03.06173736Z stderr F I0127 20:15:03.061563       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:15:03.061777669Z stderr F I0127 20:15:03.061604       1 main.go:301] handling current node
+2026-01-27T20:15:13.061672945Z stderr F I0127 20:15:13.061531       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:15:13.061715145Z stderr F I0127 20:15:13.061586       1 main.go:301] handling current node
+2026-01-27T20:15:23.062657752Z stderr F I0127 20:15:23.062524       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:15:23.062694952Z stderr F I0127 20:15:23.062554       1 main.go:301] handling current node
+2026-01-27T20:15:33.060933629Z stderr F I0127 20:15:33.060793       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:15:33.060965518Z stderr F I0127 20:15:33.060836       1 main.go:301] handling current node
+2026-01-27T20:15:43.061210675Z stderr F I0127 20:15:43.061079       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:15:43.061243446Z stderr F I0127 20:15:43.061117       1 main.go:301] handling current node
+2026-01-27T20:15:53.067901671Z stderr F I0127 20:15:53.067756       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:15:53.067973741Z stderr F I0127 20:15:53.067787       1 main.go:301] handling current node
+2026-01-27T20:16:03.066355387Z stderr F I0127 20:16:03.066221       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:16:03.066398517Z stderr F I0127 20:16:03.066259       1 main.go:301] handling current node
+2026-01-27T20:16:13.061431306Z stderr F I0127 20:16:13.061306       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:16:13.061463976Z stderr F I0127 20:16:13.061345       1 main.go:301] handling current node
+2026-01-27T20:16:23.068151196Z stderr F I0127 20:16:23.068017       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:16:23.068184396Z stderr F I0127 20:16:23.068050       1 main.go:301] handling current node
+2026-01-27T20:16:33.063472396Z stderr F I0127 20:16:33.063355       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:16:33.063508076Z stderr F I0127 20:16:33.063385       1 main.go:301] handling current node
+2026-01-27T20:16:43.060953266Z stderr F I0127 20:16:43.060835       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:16:43.060981846Z stderr F I0127 20:16:43.060871       1 main.go:301] handling current node
+2026-01-27T20:16:53.065057275Z stderr F I0127 20:16:53.064937       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:16:53.065095335Z stderr F I0127 20:16:53.064967       1 main.go:301] handling current node
+2026-01-27T20:17:03.068140315Z stderr F I0127 20:17:03.067994       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:17:03.068174265Z stderr F I0127 20:17:03.068035       1 main.go:301] handling current node
+2026-01-27T20:17:13.064196105Z stderr F I0127 20:17:13.064085       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:17:13.064229095Z stderr F I0127 20:17:13.064123       1 main.go:301] handling current node
+2026-01-27T20:17:23.060777534Z stderr F I0127 20:17:23.060636       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:17:23.060816563Z stderr F I0127 20:17:23.060676       1 main.go:301] handling current node
+2026-01-27T20:17:33.068101214Z stderr F I0127 20:17:33.067967       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:17:33.068135384Z stderr F I0127 20:17:33.068005       1 main.go:301] handling current node
+2026-01-27T20:17:43.061216165Z stderr F I0127 20:17:43.061078       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:17:43.061252265Z stderr F I0127 20:17:43.061128       1 main.go:301] handling current node
+2026-01-27T20:17:53.068762235Z stderr F I0127 20:17:53.068632       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:17:53.068817885Z stderr F I0127 20:17:53.068670       1 main.go:301] handling current node
+2026-01-27T20:18:03.068569974Z stderr F I0127 20:18:03.068335       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:18:03.068601734Z stderr F I0127 20:18:03.068389       1 main.go:301] handling current node
+2026-01-27T20:18:13.060843186Z stderr F I0127 20:18:13.060706       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:18:13.060873717Z stderr F I0127 20:18:13.060747       1 main.go:301] handling current node
+2026-01-27T20:18:23.060677308Z stderr F I0127 20:18:23.060521       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:18:23.060716068Z stderr F I0127 20:18:23.060559       1 main.go:301] handling current node
+2026-01-27T20:18:33.067139179Z stderr F I0127 20:18:33.066995       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:18:33.067182129Z stderr F I0127 20:18:33.067027       1 main.go:301] handling current node
+2026-01-27T20:18:43.060172661Z stderr F I0127 20:18:43.060054       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:18:43.06021285Z stderr F I0127 20:18:43.060085       1 main.go:301] handling current node
+2026-01-27T20:18:53.068148621Z stderr F I0127 20:18:53.068024       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:18:53.068241141Z stderr F I0127 20:18:53.068055       1 main.go:301] handling current node
+2026-01-27T20:19:03.068129373Z stderr F I0127 20:19:03.068004       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:19:03.068160663Z stderr F I0127 20:19:03.068039       1 main.go:301] handling current node
+2026-01-27T20:19:13.060211426Z stderr F I0127 20:19:13.060075       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:19:13.060251086Z stderr F I0127 20:19:13.060111       1 main.go:301] handling current node
+2026-01-27T20:19:23.061407858Z stderr F I0127 20:19:23.061221       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:19:23.061444778Z stderr F I0127 20:19:23.061282       1 main.go:301] handling current node
+2026-01-27T20:19:33.068781542Z stderr F I0127 20:19:33.068651       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:19:33.068820592Z stderr F I0127 20:19:33.068683       1 main.go:301] handling current node
+2026-01-27T20:19:43.061231403Z stderr F I0127 20:19:43.061125       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:19:43.061264863Z stderr F I0127 20:19:43.061155       1 main.go:301] handling current node
+2026-01-27T20:19:53.060244906Z stderr F I0127 20:19:53.060082       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:19:53.060298446Z stderr F I0127 20:19:53.060124       1 main.go:301] handling current node
+2026-01-27T20:20:03.061052189Z stderr F I0127 20:20:03.060924       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:20:03.061085809Z stderr F I0127 20:20:03.060965       1 main.go:301] handling current node
+2026-01-27T20:20:13.061149711Z stderr F I0127 20:20:13.061002       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:20:13.061185951Z stderr F I0127 20:20:13.061039       1 main.go:301] handling current node
+2026-01-27T20:20:23.061448274Z stderr F I0127 20:20:23.061292       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:20:23.061481764Z stderr F I0127 20:20:23.061348       1 main.go:301] handling current node
+2026-01-27T20:20:33.060211978Z stderr F I0127 20:20:33.060062       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:20:33.060253158Z stderr F I0127 20:20:33.060124       1 main.go:301] handling current node
+2026-01-27T20:20:43.061268231Z stderr F I0127 20:20:43.061122       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:20:43.061302151Z stderr F I0127 20:20:43.061189       1 main.go:301] handling current node
+2026-01-27T20:20:53.061247615Z stderr F I0127 20:20:53.061085       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:20:53.061304115Z stderr F I0127 20:20:53.061122       1 main.go:301] handling current node
+2026-01-27T20:21:03.063058198Z stderr F I0127 20:21:03.062928       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:21:03.063093547Z stderr F I0127 20:21:03.062961       1 main.go:301] handling current node
+2026-01-27T20:21:13.060217162Z stderr F I0127 20:21:13.060092       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:21:13.060260122Z stderr F I0127 20:21:13.060135       1 main.go:301] handling current node
+2026-01-27T20:21:23.060876816Z stderr F I0127 20:21:23.060744       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:21:23.060914866Z stderr F I0127 20:21:23.060783       1 main.go:301] handling current node
+2026-01-27T20:21:33.060604631Z stderr F I0127 20:21:33.060464       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:21:33.060641311Z stderr F I0127 20:21:33.060509       1 main.go:301] handling current node
+2026-01-27T20:21:43.060604686Z stderr F I0127 20:21:43.060437       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:21:43.060631686Z stderr F I0127 20:21:43.060493       1 main.go:301] handling current node
+2026-01-27T20:21:53.060190611Z stderr F I0127 20:21:53.060064       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:21:53.060222341Z stderr F I0127 20:21:53.060107       1 main.go:301] handling current node
+2026-01-27T20:22:03.061278414Z stderr F I0127 20:22:03.061117       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:22:03.061324334Z stderr F I0127 20:22:03.061169       1 main.go:301] handling current node
+2026-01-27T20:22:13.060945456Z stderr F I0127 20:22:13.060807       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:22:13.060986936Z stderr F I0127 20:22:13.060842       1 main.go:301] handling current node
+2026-01-27T20:22:23.060704383Z stderr F I0127 20:22:23.060160       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:22:23.060737783Z stderr F I0127 20:22:23.060328       1 main.go:301] handling current node
+2026-01-27T20:22:33.060272433Z stderr F I0127 20:22:33.060145       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:22:33.060321553Z stderr F I0127 20:22:33.060187       1 main.go:301] handling current node
+2026-01-27T20:22:43.060696859Z stderr F I0127 20:22:43.060567       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:22:43.060727159Z stderr F I0127 20:22:43.060596       1 main.go:301] handling current node
+2026-01-27T20:22:53.060765169Z stderr F I0127 20:22:53.060625       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:22:53.060802649Z stderr F I0127 20:22:53.060662       1 main.go:301] handling current node
+2026-01-27T20:23:03.061367244Z stderr F I0127 20:23:03.061215       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:23:03.061418324Z stderr F I0127 20:23:03.061267       1 main.go:301] handling current node
+2026-01-27T20:23:13.060873445Z stderr F I0127 20:23:13.060712       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:23:13.060920445Z stderr F I0127 20:23:13.060748       1 main.go:301] handling current node
+2026-01-27T20:23:23.061333873Z stderr F I0127 20:23:23.061194       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:23:23.061370253Z stderr F I0127 20:23:23.061241       1 main.go:301] handling current node
+2026-01-27T20:23:33.060453868Z stderr F I0127 20:23:33.060316       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:23:33.060485208Z stderr F I0127 20:23:33.060357       1 main.go:301] handling current node
+2026-01-27T20:23:43.060869778Z stderr F I0127 20:23:43.060736       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:23:43.060908738Z stderr F I0127 20:23:43.060775       1 main.go:301] handling current node
+2026-01-27T20:23:53.060238542Z stderr F I0127 20:23:53.060101       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:23:53.060273472Z stderr F I0127 20:23:53.060138       1 main.go:301] handling current node
+2026-01-27T20:24:03.061086645Z stderr F I0127 20:24:03.060954       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:24:03.061123115Z stderr F I0127 20:24:03.060994       1 main.go:301] handling current node
+2026-01-27T20:24:13.060211564Z stderr F I0127 20:24:13.060063       1 main.go:297] Handling node with IPs: map[192.168.8.2:{}]
+2026-01-27T20:24:13.060252384Z stderr F I0127 20:24:13.060116       1 main.go:301] handling current node

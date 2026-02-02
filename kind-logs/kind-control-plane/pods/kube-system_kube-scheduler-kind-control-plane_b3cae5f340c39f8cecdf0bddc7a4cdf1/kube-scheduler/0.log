@@ -1,0 +1,171 @@
+2026-02-02T22:34:21.958516688Z stderr F I0202 22:34:21.958277       1 serving.go:386] Generated self-signed cert in-memory
+2026-02-02T22:34:24.247178772Z stderr F W0202 22:34:24.246628       1 requestheader_controller.go:204] Unable to get configmap/extension-apiserver-authentication in kube-system.  Usually fixed by 'kubectl create rolebinding -n kube-system ROLEBINDING_NAME --role=extension-apiserver-authentication-reader --serviceaccount=YOUR_NS:YOUR_SA'
+2026-02-02T22:34:24.247212361Z stderr F W0202 22:34:24.246768       1 authentication.go:397] Error looking up in-cluster authentication configuration: configmaps "extension-apiserver-authentication" is forbidden: User "system:kube-scheduler" cannot get resource "configmaps" in API group "" in the namespace "kube-system"
+2026-02-02T22:34:24.247294372Z stderr F W0202 22:34:24.246822       1 authentication.go:398] Continuing without authentication configuration. This may treat all requests as anonymous.
+2026-02-02T22:34:24.247305461Z stderr F W0202 22:34:24.246887       1 authentication.go:399] To require authentication configuration lookup to succeed, set --authentication-tolerate-lookup-failure=false
+2026-02-02T22:34:24.286706011Z stderr F I0202 22:34:24.286006       1 server.go:175] "Starting Kubernetes Scheduler" version="v1.35.0"
+2026-02-02T22:34:24.286824191Z stderr F I0202 22:34:24.286045       1 server.go:177] "Golang settings" GOGC="" GOMAXPROCS="" GOTRACEBACK=""
+2026-02-02T22:34:24.290878081Z stderr F I0202 22:34:24.290750       1 configmap_cafile_content.go:205] "Starting controller" name="client-ca::kube-system::extension-apiserver-authentication::client-ca-file"
+2026-02-02T22:34:24.291127311Z stderr F I0202 22:34:24.290989       1 shared_informer.go:371] "Waiting for caches to sync"
+2026-02-02T22:34:24.291648801Z stderr F I0202 22:34:24.291545       1 secure_serving.go:211] Serving securely on 127.0.0.1:10259
+2026-02-02T22:34:24.291919511Z stderr F I0202 22:34:24.291624       1 tlsconfig.go:243] "Starting DynamicServingCertificateController"
+2026-02-02T22:34:24.296475111Z stderr F E0202 22:34:24.296382       1 reflector.go:204] "Failed to watch" err="failed to list *v1.ConfigMap: configmaps \"extension-apiserver-authentication\" is forbidden: User \"system:kube-scheduler\" cannot list resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"" logger="UnhandledError" reflector="runtime/asm_amd64.s:1693" type="*v1.ConfigMap"
+2026-02-02T22:34:24.297306031Z stderr F E0202 22:34:24.296465       1 reflector.go:204] "Failed to watch" err="failed to list *v1.CSIStorageCapacity: csistoragecapacities.storage.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"csistoragecapacities\" in API group \"storage.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.CSIStorageCapacity"
+2026-02-02T22:34:24.297352811Z stderr F E0202 22:34:24.296533       1 reflector.go:204] "Failed to watch" err="failed to list *v1.StorageClass: storageclasses.storage.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"storageclasses\" in API group \"storage.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.StorageClass"
+2026-02-02T22:34:24.297364361Z stderr F E0202 22:34:24.296599       1 reflector.go:204] "Failed to watch" err="failed to list *v1.PersistentVolume: persistentvolumes is forbidden: User \"system:kube-scheduler\" cannot list resource \"persistentvolumes\" in API group \"\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.PersistentVolume"
+2026-02-02T22:34:24.297374151Z stderr F E0202 22:34:24.297218       1 reflector.go:204] "Failed to watch" err="failed to list *v1.PersistentVolumeClaim: persistentvolumeclaims is forbidden: User \"system:kube-scheduler\" cannot list resource \"persistentvolumeclaims\" in API group \"\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.PersistentVolumeClaim"
+2026-02-02T22:34:24.29922874Z stderr F E0202 22:34:24.299129       1 reflector.go:204] "Failed to watch" err="failed to list *v1.VolumeAttachment: volumeattachments.storage.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"volumeattachments\" in API group \"storage.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.VolumeAttachment"
+2026-02-02T22:34:24.29924342Z stderr F E0202 22:34:24.299135       1 reflector.go:204] "Failed to watch" err="failed to list *v1.Node: nodes is forbidden: User \"system:kube-scheduler\" cannot list resource \"nodes\" in API group \"\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.Node"
+2026-02-02T22:34:24.29932192Z stderr F E0202 22:34:24.299233       1 reflector.go:204] "Failed to watch" err="failed to list *v1.ReplicationController: replicationcontrollers is forbidden: User \"system:kube-scheduler\" cannot list resource \"replicationcontrollers\" in API group \"\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.ReplicationController"
+2026-02-02T22:34:24.29940064Z stderr F E0202 22:34:24.299307       1 reflector.go:204] "Failed to watch" err="failed to list *v1.StatefulSet: statefulsets.apps is forbidden: User \"system:kube-scheduler\" cannot list resource \"statefulsets\" in API group \"apps\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.StatefulSet"
+2026-02-02T22:34:24.2994505Z stderr F E0202 22:34:24.299338       1 reflector.go:204] "Failed to watch" err="failed to list *v1.Service: services is forbidden: User \"system:kube-scheduler\" cannot list resource \"services\" in API group \"\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.Service"
+2026-02-02T22:34:24.29960738Z stderr F E0202 22:34:24.299376       1 reflector.go:204] "Failed to watch" err="failed to list *v1.CSINode: csinodes.storage.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"csinodes\" in API group \"storage.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.CSINode"
+2026-02-02T22:34:24.29990072Z stderr F E0202 22:34:24.299699       1 reflector.go:204] "Failed to watch" err="failed to list *v1.ResourceClaim: resourceclaims.resource.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"resourceclaims\" in API group \"resource.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.ResourceClaim"
+2026-02-02T22:34:24.300838551Z stderr F E0202 22:34:24.300021       1 reflector.go:204] "Failed to watch" err="failed to list *v1.Pod: pods is forbidden: User \"system:kube-scheduler\" cannot list resource \"pods\" in API group \"\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.Pod"
+2026-02-02T22:34:24.30085778Z stderr F E0202 22:34:24.300424       1 reflector.go:204] "Failed to watch" err="failed to list *v1.ReplicaSet: replicasets.apps is forbidden: User \"system:kube-scheduler\" cannot list resource \"replicasets\" in API group \"apps\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.ReplicaSet"
+2026-02-02T22:34:24.30086698Z stderr F E0202 22:34:24.300473       1 reflector.go:204] "Failed to watch" err="failed to list *v1.DeviceClass: deviceclasses.resource.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"deviceclasses\" in API group \"resource.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.DeviceClass"
+2026-02-02T22:34:24.300874951Z stderr F E0202 22:34:24.300513       1 reflector.go:204] "Failed to watch" err="failed to list *v1.PodDisruptionBudget: poddisruptionbudgets.policy is forbidden: User \"system:kube-scheduler\" cannot list resource \"poddisruptionbudgets\" in API group \"policy\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.PodDisruptionBudget"
+2026-02-02T22:34:24.300892411Z stderr F E0202 22:34:24.300553       1 reflector.go:204] "Failed to watch" err="failed to list *v1.ResourceSlice: resourceslices.resource.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"resourceslices\" in API group \"resource.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.ResourceSlice"
+2026-02-02T22:34:24.30090054Z stderr F E0202 22:34:24.300645       1 reflector.go:204] "Failed to watch" err="failed to list *v1.CSIDriver: csidrivers.storage.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"csidrivers\" in API group \"storage.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.CSIDriver"
+2026-02-02T22:34:24.30099378Z stderr F E0202 22:34:24.300869       1 reflector.go:204] "Failed to watch" err="failed to list *v1.Namespace: namespaces is forbidden: User \"system:kube-scheduler\" cannot list resource \"namespaces\" in API group \"\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.Namespace"
+2026-02-02T22:34:25.169671383Z stderr F E0202 22:34:25.169514       1 reflector.go:204] "Failed to watch" err="failed to list *v1.CSIStorageCapacity: csistoragecapacities.storage.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"csistoragecapacities\" in API group \"storage.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.CSIStorageCapacity"
+2026-02-02T22:34:25.178401773Z stderr F E0202 22:34:25.178283       1 reflector.go:204] "Failed to watch" err="failed to list *v1.ResourceClaim: resourceclaims.resource.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"resourceclaims\" in API group \"resource.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.ResourceClaim"
+2026-02-02T22:34:25.208087862Z stderr F E0202 22:34:25.207913       1 reflector.go:204] "Failed to watch" err="failed to list *v1.PersistentVolumeClaim: persistentvolumeclaims is forbidden: User \"system:kube-scheduler\" cannot list resource \"persistentvolumeclaims\" in API group \"\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.PersistentVolumeClaim"
+2026-02-02T22:34:25.233055152Z stderr F E0202 22:34:25.232929       1 reflector.go:204] "Failed to watch" err="failed to list *v1.ConfigMap: configmaps \"extension-apiserver-authentication\" is forbidden: User \"system:kube-scheduler\" cannot list resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"" logger="UnhandledError" reflector="runtime/asm_amd64.s:1693" type="*v1.ConfigMap"
+2026-02-02T22:34:25.249156711Z stderr F E0202 22:34:25.248622       1 reflector.go:204] "Failed to watch" err="failed to list *v1.Node: nodes is forbidden: User \"system:kube-scheduler\" cannot list resource \"nodes\" in API group \"\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.Node"
+2026-02-02T22:34:25.251366581Z stderr F E0202 22:34:25.251270       1 reflector.go:204] "Failed to watch" err="failed to list *v1.PersistentVolume: persistentvolumes is forbidden: User \"system:kube-scheduler\" cannot list resource \"persistentvolumes\" in API group \"\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.PersistentVolume"
+2026-02-02T22:34:25.260034901Z stderr F E0202 22:34:25.259900       1 reflector.go:204] "Failed to watch" err="failed to list *v1.ReplicationController: replicationcontrollers is forbidden: User \"system:kube-scheduler\" cannot list resource \"replicationcontrollers\" in API group \"\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.ReplicationController"
+2026-02-02T22:34:25.282484Z stderr F E0202 22:34:25.282317       1 reflector.go:204] "Failed to watch" err="failed to list *v1.CSIDriver: csidrivers.storage.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"csidrivers\" in API group \"storage.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.CSIDriver"
+2026-02-02T22:34:25.33384806Z stderr F E0202 22:34:25.333699       1 reflector.go:204] "Failed to watch" err="failed to list *v1.DeviceClass: deviceclasses.resource.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"deviceclasses\" in API group \"resource.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.DeviceClass"
+2026-02-02T22:34:25.348024749Z stderr F E0202 22:34:25.347862       1 reflector.go:204] "Failed to watch" err="failed to list *v1.VolumeAttachment: volumeattachments.storage.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"volumeattachments\" in API group \"storage.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.VolumeAttachment"
+2026-02-02T22:34:25.359864209Z stderr F E0202 22:34:25.359702       1 reflector.go:204] "Failed to watch" err="failed to list *v1.Namespace: namespaces is forbidden: User \"system:kube-scheduler\" cannot list resource \"namespaces\" in API group \"\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.Namespace"
+2026-02-02T22:34:25.369624029Z stderr F E0202 22:34:25.369412       1 reflector.go:204] "Failed to watch" err="failed to list *v1.StatefulSet: statefulsets.apps is forbidden: User \"system:kube-scheduler\" cannot list resource \"statefulsets\" in API group \"apps\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.StatefulSet"
+2026-02-02T22:34:25.444639587Z stderr F E0202 22:34:25.444499       1 reflector.go:204] "Failed to watch" err="failed to list *v1.CSINode: csinodes.storage.k8s.io is forbidden: User \"system:kube-scheduler\" cannot list resource \"csinodes\" in API group \"storage.k8s.io\" at the cluster scope" logger="UnhandledError" reflector="k8s.io/client-go/informers/factory.go:161" type="*v1.CSINode"
+2026-02-02T22:34:28.292098259Z stderr F I0202 22:34:28.291564       1 shared_informer.go:378] "Caches are synced"
+2026-02-02T22:34:28.494657626Z stderr F I0202 22:34:28.494508       1 leaderelection.go:258] "Attempting to acquire leader lease..." lock="kube-system/kube-scheduler"
+2026-02-02T22:34:28.502433785Z stderr F I0202 22:34:28.502311       1 leaderelection.go:272] "Successfully acquired lease" lock="kube-system/kube-scheduler"
+050877645Z stderr F I0127 19:29:14.050751       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:14.050908445Z stderr F I0127 19:29:14.050774       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-controller-manager-kind-control-plane
+2026-01-27T19:29:14.061659265Z stderr F I0127 19:29:14.061559       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:14.061695205Z stderr F I0127 19:29:14.061641       1 eventhandlers.go:163] Pod update event received kobj kube-system/etcd-kind-control-plane
+2026-01-27T19:29:14.068805615Z stderr F I0127 19:29:14.068722       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:14.068827335Z stderr F I0127 19:29:14.068737       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-controller-manager-kind-control-plane
+2026-01-27T19:29:15.169638598Z stderr F I0127 19:29:15.169499       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:15.169668318Z stderr F I0127 19:29:15.169526       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-scheduler-kind-control-plane
+2026-01-27T19:29:15.183020598Z stderr F I0127 19:29:15.182598       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:15.183046587Z stderr F I0127 19:29:15.182623       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-scheduler-kind-control-plane
+2026-01-27T19:29:16.379291259Z stderr F I0127 19:29:16.379158       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:16.379341648Z stderr F I0127 19:29:16.379181       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-proxy-5jlp8
+2026-01-27T19:29:16.379353008Z stderr F I0127 19:29:16.379244       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:16.379362119Z stderr F I0127 19:29:16.379253       1 eventhandlers.go:163] Pod update event received kobj kube-system/kindnet-hshl9
+2026-01-27T19:29:16.396423459Z stderr F I0127 19:29:16.396256       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:16.396461308Z stderr F I0127 19:29:16.396353       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-proxy-5jlp8
+2026-01-27T19:29:16.403290058Z stderr F I0127 19:29:16.403011       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:16.403326688Z stderr F I0127 19:29:16.403097       1 eventhandlers.go:163] Pod update event received kobj kube-system/kindnet-hshl9
+2026-01-27T19:29:16.479291707Z stderr F I0127 19:29:16.479140       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:16.479324047Z stderr F I0127 19:29:16.479156       1 eventhandlers.go:163] Pod update event received kobj kube-system/coredns-7d764666f9-b8clk
+2026-01-27T19:29:16.485360997Z stderr F I0127 19:29:16.485222       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:16.485391137Z stderr F I0127 19:29:16.485250       1 eventhandlers.go:163] Pod update event received kobj kube-system/coredns-7d764666f9-znvw7
+2026-01-27T19:29:16.490566657Z stderr F I0127 19:29:16.490442       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:16.490754457Z stderr F I0127 19:29:16.490612       1 eventhandlers.go:163] Pod update event received kobj local-path-storage/local-path-provisioner-5764d48875-9tfpq
+2026-01-27T19:29:16.9714512Z stderr F I0127 19:29:16.971283       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:16.97152865Z stderr F I0127 19:29:16.971309       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-apiserver-kind-control-plane
+2026-01-27T19:29:16.9837075Z stderr F I0127 19:29:16.983542       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:16.9837356Z stderr F I0127 19:29:16.983585       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-apiserver-kind-control-plane
+2026-01-27T19:29:20.078543943Z stderr F I0127 19:29:20.077870       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:20.078566763Z stderr F I0127 19:29:20.078359       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-proxy-5jlp8
+2026-01-27T19:29:22.082404411Z stderr F I0127 19:29:22.082252       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:22.082433521Z stderr F I0127 19:29:22.082278       1 eventhandlers.go:163] Pod update event received kobj kube-system/kindnet-hshl9
+2026-01-27T19:29:23.579841288Z stderr F I0127 19:29:23.579621       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:23.579885178Z stderr F I0127 19:29:23.579669       1 eventhandlers.go:163] Pod update event received kobj kube-system/etcd-kind-control-plane
+2026-01-27T19:29:23.587360648Z stderr F I0127 19:29:23.587265       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:23.587412448Z stderr F I0127 19:29:23.587345       1 eventhandlers.go:163] Pod update event received kobj kube-system/etcd-kind-control-plane
+2026-01-27T19:29:24.056369611Z stderr F I0127 19:29:24.056237       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:24.056426871Z stderr F I0127 19:29:24.056354       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-controller-manager-kind-control-plane
+2026-01-27T19:29:24.064220081Z stderr F I0127 19:29:24.064075       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:24.06426567Z stderr F I0127 19:29:24.064167       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-controller-manager-kind-control-plane
+2026-01-27T19:29:25.174571533Z stderr F I0127 19:29:25.174422       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:25.174605264Z stderr F I0127 19:29:25.174442       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-scheduler-kind-control-plane
+2026-01-27T19:29:25.181149564Z stderr F I0127 19:29:25.181033       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:25.181173864Z stderr F I0127 19:29:25.181055       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-scheduler-kind-control-plane
+2026-01-27T19:29:26.973230976Z stderr F I0127 19:29:26.973106       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:26.973258296Z stderr F I0127 19:29:26.973133       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-apiserver-kind-control-plane
+2026-01-27T19:29:26.979892936Z stderr F I0127 19:29:26.979780       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:26.979938025Z stderr F I0127 19:29:26.979801       1 eventhandlers.go:163] Pod update event received kobj kube-system/kube-apiserver-kind-control-plane
+2026-01-27T19:29:33.135663612Z stderr F I0127 19:29:33.135494       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:33.135696392Z stderr F I0127 19:29:33.135516       1 eventhandlers.go:163] Pod update event received kobj kube-system/coredns-7d764666f9-znvw7
+2026-01-27T19:29:33.137049292Z stderr F I0127 19:29:33.136917       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:33.137077312Z stderr F I0127 19:29:33.136937       1 eventhandlers.go:163] Pod update event received kobj local-path-storage/local-path-provisioner-5764d48875-9tfpq
+2026-01-27T19:29:33.137088672Z stderr F I0127 19:29:33.136968       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:33.137099112Z stderr F I0127 19:29:33.136976       1 eventhandlers.go:163] Pod update event received kobj kube-system/coredns-7d764666f9-b8clk
+2026-01-27T19:29:33.147978402Z stderr F I0127 19:29:33.147830       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:33.148006502Z stderr F I0127 19:29:33.147853       1 eventhandlers.go:163] Pod update event received kobj kube-system/coredns-7d764666f9-znvw7
+2026-01-27T19:29:33.156632862Z stderr F I0127 19:29:33.156518       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:33.156687062Z stderr F I0127 19:29:33.156610       1 eventhandlers.go:163] Pod update event received kobj local-path-storage/local-path-provisioner-5764d48875-9tfpq
+2026-01-27T19:29:33.165271591Z stderr F I0127 19:29:33.165147       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:33.165294922Z stderr F I0127 19:29:33.165163       1 eventhandlers.go:163] Pod update event received kobj kube-system/coredns-7d764666f9-b8clk
+2026-01-27T19:29:37.12439499Z stderr F I0127 19:29:37.124270       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:37.1244355Z stderr F I0127 19:29:37.124386       1 eventhandlers.go:163] Pod update event received kobj kube-system/coredns-7d764666f9-b8clk
+2026-01-27T19:29:37.14923537Z stderr F I0127 19:29:37.148969       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:37.14926422Z stderr F I0127 19:29:37.149006       1 eventhandlers.go:163] Pod update event received kobj kube-system/coredns-7d764666f9-znvw7
+2026-01-27T19:29:38.121572005Z stderr F I0127 19:29:38.121307       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:38.121605405Z stderr F I0127 19:29:38.121442       1 eventhandlers.go:163] Pod update event received kobj local-path-storage/local-path-provisioner-5764d48875-9tfpq
+2026-01-27T19:29:38.131989855Z stderr F I0127 19:29:38.131735       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:38.132024265Z stderr F I0127 19:29:38.131762       1 eventhandlers.go:163] Pod update event received kobj kube-system/coredns-7d764666f9-znvw7
+2026-01-27T19:29:38.140198425Z stderr F I0127 19:29:38.140067       1 eventhandlers.go:150] Pod update event received
+2026-01-27T19:29:38.140420534Z stderr F I0127 19:29:38.140302       1 eventhandlers.go:163] Pod update event received kobj kube-system/coredns-7d764666f9-b8clk
+2026-01-27T19:56:42.461259113Z stderr F E0127 19:56:42.461074       1 leaderelection.go:449] "Failed to update lease optimistically, falling back to slow path" err="Put \"https://192.168.8.2:6443/apis/coordination.k8s.io/v1/namespaces/kube-system/leases/kube-scheduler?timeout=5s\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)" lock="kube-system/kube-scheduler"
+2026-01-27T20:21:34.28240227Z stderr F I0127 20:21:34.282191       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:21:34.2824352Z stderr F I0127 20:21:34.282217       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:21:34.29439802Z stderr F I0127 20:21:34.294138       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:21:34.29442457Z stderr F I0127 20:21:34.294165       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:21:47.58293929Z stderr F I0127 20:21:47.582780       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:21:47.58304325Z stderr F I0127 20:21:47.582895       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:22:46.069886812Z stderr F I0127 20:22:46.069726       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:22:46.069921372Z stderr F I0127 20:22:46.069748       1 eventhandlers.go:163] Pod update event received kobj default/nginx-2
+2026-01-27T20:22:46.081801463Z stderr F I0127 20:22:46.081662       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:22:46.081828823Z stderr F I0127 20:22:46.081691       1 eventhandlers.go:163] Pod update event received kobj default/nginx-2
+2026-01-27T20:22:48.694906688Z stderr F I0127 20:22:48.694786       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:22:48.694941778Z stderr F I0127 20:22:48.694814       1 eventhandlers.go:163] Pod update event received kobj default/nginx-2
+2026-01-27T20:23:36.447300643Z stderr F I0127 20:23:36.447142       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:23:36.447348913Z stderr F I0127 20:23:36.447176       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:23:36.455585863Z stderr F I0127 20:23:36.455486       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:23:36.455623063Z stderr F I0127 20:23:36.455571       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:23:36.455703083Z stderr F I0127 20:23:36.455639       1 eventhandlers.go:189] Pod default/nginx is pending for resizing; reason: Deferred
+2026-01-27T20:23:36.456126323Z stderr F I0127 20:23:36.456011       1 schedule_one.go:1099] "Pod has been assigned to node. Abort adding it back to queue." pod="default/nginx" node="kind-control-plane"
+2026-01-27T20:23:36.461661553Z stderr F I0127 20:23:36.461549       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:23:36.461684433Z stderr F I0127 20:23:36.461568       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:23:36.461697313Z stderr F I0127 20:23:36.461620       1 eventhandlers.go:189] Pod default/nginx is pending for resizing; reason: Deferred
+2026-01-27T20:23:36.461883053Z stderr F I0127 20:23:36.461811       1 schedule_one.go:1099] "Pod has been assigned to node. Abort adding it back to queue." pod="default/nginx" node="kind-control-plane"
+2026-01-27T20:23:41.048728228Z stderr F I0127 20:23:41.048565       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:23:41.048771708Z stderr F I0127 20:23:41.048596       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:23:41.048782668Z stderr F I0127 20:23:41.048686       1 eventhandlers.go:189] Pod default/nginx is pending for resizing; reason: Deferred
+2026-01-27T20:23:41.049080738Z stderr F I0127 20:23:41.048988       1 schedule_one.go:1099] "Pod has been assigned to node. Abort adding it back to queue." pod="default/nginx" node="kind-control-plane"
+2026-01-27T20:23:41.054744868Z stderr F I0127 20:23:41.054649       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:23:41.055009568Z stderr F I0127 20:23:41.054926       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:23:41.055062468Z stderr F I0127 20:23:41.054981       1 eventhandlers.go:189] Pod default/nginx is pending for resizing; reason: Deferred
+2026-01-27T20:23:41.055377038Z stderr F I0127 20:23:41.055266       1 schedule_one.go:1099] "Pod has been assigned to node. Abort adding it back to queue." pod="default/nginx" node="kind-control-plane"
+2026-01-27T20:23:51.045934717Z stderr F I0127 20:23:51.045806       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:23:51.045964897Z stderr F I0127 20:23:51.045833       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:23:51.045982037Z stderr F I0127 20:23:51.045909       1 eventhandlers.go:189] Pod default/nginx is pending for resizing; reason: Deferred
+2026-01-27T20:23:51.046338607Z stderr F I0127 20:23:51.046239       1 schedule_one.go:1099] "Pod has been assigned to node. Abort adding it back to queue." pod="default/nginx" node="kind-control-plane"
+2026-01-27T20:23:51.052074588Z stderr F I0127 20:23:51.051976       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:23:51.052113448Z stderr F I0127 20:23:51.051997       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:23:51.052137237Z stderr F I0127 20:23:51.052057       1 eventhandlers.go:189] Pod default/nginx is pending for resizing; reason: Deferred
+2026-01-27T20:23:51.053591738Z stderr F I0127 20:23:51.052712       1 schedule_one.go:1099] "Pod has been assigned to node. Abort adding it back to queue." pod="default/nginx" node="kind-control-plane"
+2026-01-27T20:24:01.04665712Z stderr F I0127 20:24:01.046490       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:24:01.0467066Z stderr F I0127 20:24:01.046517       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:24:01.04672827Z stderr F I0127 20:24:01.046623       1 eventhandlers.go:189] Pod default/nginx is pending for resizing; reason: Deferred
+2026-01-27T20:24:01.04703536Z stderr F I0127 20:24:01.046931       1 schedule_one.go:1099] "Pod has been assigned to node. Abort adding it back to queue." pod="default/nginx" node="kind-control-plane"
+2026-01-27T20:24:01.052696661Z stderr F I0127 20:24:01.052560       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:24:01.052721621Z stderr F I0127 20:24:01.052589       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:24:01.052750291Z stderr F I0127 20:24:01.052664       1 eventhandlers.go:189] Pod default/nginx is pending for resizing; reason: Deferred
+2026-01-27T20:24:01.053119261Z stderr F I0127 20:24:01.053007       1 schedule_one.go:1099] "Pod has been assigned to node. Abort adding it back to queue." pod="default/nginx" node="kind-control-plane"
+2026-01-27T20:24:11.047092583Z stderr F I0127 20:24:11.046953       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:24:11.047128493Z stderr F I0127 20:24:11.046982       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:24:11.047153503Z stderr F I0127 20:24:11.047079       1 eventhandlers.go:189] Pod default/nginx is pending for resizing; reason: Deferred
+2026-01-27T20:24:11.047488623Z stderr F I0127 20:24:11.047400       1 schedule_one.go:1099] "Pod has been assigned to node. Abort adding it back to queue." pod="default/nginx" node="kind-control-plane"
+2026-01-27T20:24:11.053509153Z stderr F I0127 20:24:11.053400       1 eventhandlers.go:150] Pod update event received
+2026-01-27T20:24:11.053535193Z stderr F I0127 20:24:11.053436       1 eventhandlers.go:163] Pod update event received kobj default/nginx
+2026-01-27T20:24:11.053553853Z stderr F I0127 20:24:11.053484       1 eventhandlers.go:189] Pod default/nginx is pending for resizing; reason: Deferred
+2026-01-27T20:24:11.053765403Z stderr F I0127 20:24:11.053689       1 schedule_one.go:1099] "Pod has been assigned to node. Abort adding it back to queue." pod="default/nginx" node="kind-control-plane"

@@ -1,0 +1,17 @@
+IMAGE                                             TAG                  IMAGE ID            SIZE
+docker.io/docker/getting-started                  latest               3e4394f6b72fc       21.4MB
+docker.io/kindest/kindnetd                        v20250512-df8de77b   409467f978b4a       44.4MB
+docker.io/kindest/local-path-helper               v20241212-8ac705d0   baa0d31514ee5       3.08MB
+docker.io/kindest/local-path-provisioner          v20250214-acbabc1a   bbb6209cc873b       22.5MB
+docker.io/springcommunity/spring-petclinic-rest   latest               19a2fc646e0bf       163MB
+registry.k8s.io/coredns/coredns                   v1.13.1              aa5e3ebc0dfed       23.6MB
+registry.k8s.io/etcd                              3.6.7-0              4614773525f88       22.9MB
+registry.k8s.io/kube-apiserver-amd64              v1.35.0              0993ae420c1ef       90.4MB
+registry.k8s.io/kube-apiserver                    v1.35.0              0993ae420c1ef       90.4MB
+registry.k8s.io/kube-controller-manager-amd64     v1.35.0              aedbcf639f004       76.2MB
+registry.k8s.io/kube-controller-manager           v1.35.0              aedbcf639f004       76.2MB
+registry.k8s.io/kube-proxy-amd64                  v1.35.0              8377f0274fcef       71.3MB
+registry.k8s.io/kube-proxy                        v1.35.0              8377f0274fcef       71.3MB
+registry.k8s.io/kube-scheduler-amd64              v1.35.0              08eb4dc8acecb       52.4MB
+registry.k8s.io/kube-scheduler                    v1.35.0              08eb4dc8acecb       52.4MB
+registry.k8s.io/pause                             3.10                 873ed75102791       320kB
